@@ -19,13 +19,16 @@ import random
 import math
 from collections import deque   # add with the other imports
 from collections import Counter    # for counting each node's neighbors in S
+from netrd.distance import PortraitDivergence
+from similarity_measures.directed_wwl import _check_networkx_version, wwl_similarity
+
+_check_networkx_version()
 
 def q_max(x):
             return [*np.percentile(x, [25, 50, 75]), max(x)]          # 4 values: 25th percentile, median, 75th percentile, max
 
 def min_q_max(x):
             return [min(x), *np.percentile(x, [25, 50, 75]), max(x)]  # 5 values
-
 
 class SimilarityMeasures:
     def __init__(self):
@@ -557,6 +560,7 @@ class SimilarityMeasuresCurriculum(SimilarityMeasures):
         return np.array(nx.density(G))
 
 
+    
 
 # Scoring functions for the classifier- and matching-based methods. They take the two graphs'
 # sample matrices (one row per node / community sample), so callers that already have the
@@ -603,18 +607,37 @@ class Similarity:
     def __init__(self):
         pass
 
+    # not in paper we are recreating, this is a newer thing to try
+    # IMPT only works with DAGs -- future work allowing it to work on other graphs
+    def _directed_pd(self, G1, G2):
+        # longest finite directed path across both graphs (DAG-safe)
+        D = max(nx.dag_longest_path_length(G1), nx.dag_longest_path_length(G2))
+        binedges = np.arange(0, D + 2)          # shells 0, 1, ..., D
+        # directly calculates a distance measure which we'll use as similarity. They are not quite the same, but since teh paper uses rankings with different score rankings its ok. Similarity is sorted by desc but this is sorted by asc so need 1 - score (it's a jenson-shannon divergence so it's bounded by 1)
+        return 1 - PortraitDivergence().dist(G1, G2, binedges=binedges)
+
     # claude used for metho syntax and **kwargs
-    def find_similarity(self, G1, G2, type, method: Callable[..., np.ndarray], **kwargs) -> float:
+    def find_similarity(self, G1, G2, sim_type, method: Callable[..., np.ndarray] | None = None, **kwargs) -> float:
+        # IMPT: only works with DAGs
+        # portrait compares the graphs directly, so it doesn't need a method
+        if sim_type == "portrait":
+            return self._directed_pd(G1, G2)
+        elif sim_type == "wwl":
+            return wwl_similarity(G1, G2, label_attr="course_type", h=2)
+
+        if method is None:
+            raise ValueError(f"sim_type {sim_type!r} needs a method, e.g. SimilarityMeasures().netsimile")
+
         # method is a SimilarityMeasures function, e.g. SimilarityMeasures().netsimile
         # kwargs are forwarded to method, e.g. type="in" for infomap
         # canberra needs 1-D vectors; scalar measures return 0-d arrays
         F1 = np.atleast_1d(method(G1, **kwargs))
         F2 = np.atleast_1d(method(G2, **kwargs))
 
-        if type == "svm":
+        if sim_type == "svm":
             return svm_similarity(F1, F2)
 
-        if type == "match":
+        if sim_type == "match":
             return match_similarity(F1, F2)  # already in [0, 1]
 
         # canberra is in [0, len(F)]
