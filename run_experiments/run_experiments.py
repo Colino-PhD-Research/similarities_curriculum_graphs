@@ -266,7 +266,7 @@ def load_ranking(path):
         return pickle.load(f)
 
 
-def run_references(networks, out_dir, frac, seed, references=None):
+def run_references(networks, out_dir, frac, seed, references=None, cache_dir=None):
     """One RankingComparison per reference, pickled to out_dir/rankings/<key>.pkl.
 
     references: {result key: name of the reference graph in `networks`}. Default: every
@@ -286,7 +286,11 @@ def run_references(networks, out_dir, frac, seed, references=None):
     os.makedirs(os.path.join(out_dir, "rankings"), exist_ok=True)
     results = {}
     run_start = time.perf_counter()
-    cache = FeatureCache(networks, os.path.join(out_dir, "features"))
+    # cached features are named after the graph's name, so cache_dir must only ever hold one
+    # set of graphs: the longitudinal experiment passes features/<dataset>/, because snapshot
+    # labels repeat across datasets (2009-06-05 is a day in replies, a running total in
+    # replies-cumulative)
+    cache = FeatureCache(networks, cache_dir or os.path.join(out_dir, "features"))
     for i, (key, ref) in enumerate(references.items(), 1):
         tag = f"[{key} {i}/{len(references)}]"   # which reference we're on, e.g. [amazon 2/5]
 
@@ -620,7 +624,8 @@ def run_longitudinal(datasets, original_refs, out_dir, frac=0.05, seed=0, alpha=
                 how = f"window rule ({base} reference {original})"
 
         log(f"dataset {i}/{len(datasets)}: {dataset}, reference {ref} of {len(graphs)} snapshots")
-        results.update(run_references(graphs, out_dir, frac, seed, references={dataset: ref}))
+        results.update(run_references(graphs, out_dir, frac, seed, references={dataset: ref},
+                                      cache_dir=os.path.join(out_dir, "features", dataset)))
         ref_row = {"dataset": dataset, "reference": ref, "chosen_by": how,
                    "n_snapshots": len(graphs)}
         ref_rows.append(ref_row)
