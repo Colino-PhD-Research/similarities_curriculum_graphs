@@ -559,6 +559,261 @@ class SimilarityMeasuresCurriculum(SimilarityMeasures):
         """Undirected: |E| / (|V|(|V|-1)/2). Directed: |E| / (|V|(|V|-1))."""
         return np.array(nx.density(G))
 
+    def degree(self, G):
+        """Average node degree of G (2|E| / |V| ), as a 0-d np.ndarray."""
+        return np.array(sum(d for n, d in G.degree()) / G.number_of_nodes())
+
+    def degree_directed(self, G):
+        """[mean degree m/n, std of in-degree, std of out-degree], as np.ndarray."""
+        ind = np.array([d for _, d in G.in_degree()], dtype=float)
+        outd = np.array([d for _, d in G.out_degree()], dtype=float)
+        return np.array([ind.mean(), ind.std(), outd.std()])
+
+    def transitivity_directed(self, G):
+        """Fraction of directed 2-paths A->B->C (A != C) that are closed by an edge A->C, as a 0-d np.ndarray.
+
+        On a prerequisite DAG: the share of two-step prerequisite chains where the
+        later course also lists the earlier one directly (redundant prerequisites).
+        Self-loops and parallel edges are dropped; 2-paths A->B->A are not counted.
+        """
+        G = nx.DiGraph(G)
+        G.remove_edges_from(list(nx.selfloop_edges(G)))
+        if G.number_of_edges() == 0:
+            return np.array(0.0)
+        A = nx.to_scipy_sparse_array(G, format="csr", dtype=float)
+        A2 = (A @ A).tolil()
+        A2.setdiag(0)                              # drop A->B->A (only possible with 2-cycles, e.g. co-reqs)
+        A2 = A2.tocsr()
+        paths = A2.sum()                           # number of 2-paths A->B->C
+        return np.array(A2.multiply(A).sum() / paths if paths else 0.0)
+
+    def lbd_directed(self, G):
+        """Leadership, bonding, diversity (LBD) for a directed graph, as np.ndarray of length 3.
+
+        G is made simple (parallel edges merged, self-loops removed).
+            Leadership: Freeman centralization of out-degree (or in-degree with
+                direction="in"): sum(d_max - d_i) / (n-1)^2. 1 when one course is a
+                direct prerequisite of every other course and nothing else has edges, 0 when all
+                degrees are equal. (n-1)^2 is the maximum for directed degree; the
+                undirected version uses (n-1)(n-2) because a star's leaves have degree 1.
+            Bonding: directed transitivity (see transitivity_directed): fraction of
+                2-step chains A->B->C closed by a shortcut A->C.
+            Diversity: independent dipoles, i.e. pairs of edges sharing no node with no
+                edge in either direction between them. Direction can't change whether two
+                pairs are disconnected, so this is the undirected count on the underlying
+                graph (identical for DAGs; reciprocal edges such as co-requisites count once).
+        Graphs with fewer than 2 nodes get leadership 0; diversity follows lbd (0 below 4 nodes).
+
+        """
+        if not G.is_directed():
+            raise ValueError("lbd_directed needs a directed graph; use lbd for undirected graphs")
+
+        G = nx.DiGraph(G)
+        G.remove_edges_from(list(nx.selfloop_edges(G)))
+        n = G.number_of_nodes()
+
+        def centralization(deg):
+            d = np.fromiter((k for _, k in deg), dtype=float, count=n)
+            return float((d.max() - d).sum() / (n - 1) ** 2) if n >= 2 else 0.0
+
+        bonding = float(self.transitivity_directed(G))
+        diversity = float(self.lbd(G)[2])      # lbd converts to undirected and counts dipoles
+
+        # returns both in and out degree for leadership centralization,
+        return np.array([centralization(G.out_degree()),
+                        centralization(G.in_degree()),bonding, diversity])
+
+    def _bfs_community_directed(self, G, k, rng, direction="both"):
+            """BFS along requisite edges from a random course, until k courses are visited.
+
+            direction="out": follow successors, so the set is the start course plus courses it unlocks.
+            direction="in":  follow predecessors, so the set is the start course plus its requisites.
+            direction="both": pick "out" or "in" at random for each sample.
+            Returns fewer than k courses if the start reaches fewer than k; the caller rejects those.
+            """
+            if direction == "both":
+                direction = rng.choice(("out", "in"))
+            step = G.successors if direction == "out" else G.predecessors
+
+            start = rng.choice(list(G.nodes()))
+            visited, queue = {start}, deque([start])
+            while queue and len(visited) < k:
+                nbrs = list(step(queue.popleft()))
+                rng.shuffle(nbrs)
+                for w in nbrs:
+                    if w not in visited:
+                        visited.add(w)
+                        queue.append(w)
+                        if len(visited) == k:
+                            break
+            return visited
+
+    def BFS_directed(self, G, n_samples=300, k=10, seed=0, direction="both"):
+        """BFS communities sampled along edge direction; 36 features each (see _sample_communities)."""
+        return self._sample_communities(G, self._bfs_community_directed, n_samples, k, seed,
+                                        directed=True, direction=direction)
+
+    def _sample_communities(self, G, finder, n_samples=300, k=10, seed=0, min_samples=20,
+                            directed=False, **finder_kwargs):
+        """Curriculum version of SimilarityMeasures._sample_communities: distinct communities only.
+
+        Small curricula can't supply 300 distinct size-k communities, and duplicates leak
+        across SVM folds. This keeps only distinct, connected, size-k communities and, if
+        the attempt limit is reached first, returns what it found (at least min_samples).
+
+        directed=True passes the DiGraph to finder, so sampling follows edge direction.
+        Either way, the 36 features are computed on the undirected version of the graph:
+        several of them (diameter, information centrality, spanning trees) are only
+        defined for undirected graphs.
+        Returns a matrix of shape (number found, 36), at most n_samples rows.
+        """
+        U = nx.Graph(G)
+        U.remove_edges_from(list(nx.selfloop_edges(U)))
+        if directed:
+            if not G.is_directed():
+                raise ValueError("directed sampling needs a directed graph")
+            D = nx.DiGraph(G)
+            D.remove_edges_from(list(nx.selfloop_edges(D)))
+        rng = random.Random(seed)
+
+        seen, communities = set(), []
+        for _ in range(100 * n_samples):
+            if len(communities) == n_samples:
+                break
+            community = finder(D if directed else U, k, rng, **finder_kwargs)
+            if community is None or len(community) != k:
+                continue
+            key = frozenset(community)
+            if key in seen or not nx.is_connected(U.subgraph(community)):
+                continue
+            seen.add(key)
+            communities.append(community)
+
+        if len(communities) < min_samples:
+            raise ValueError(
+                f"only {len(communities)} distinct connected communities of size {k} "
+                f"found with {finder.__name__} (need {min_samples}); try a smaller k"
+            )
+        return np.array([self._community_features(U, c) for c in communities])
+# ---------------------------------------------------------------------------
+    # Curriculum measures (not in Soundarajan et al.). Paste into
+    # SimilarityMeasuresCurriculum. Edges are assumed to point prerequisite -> course.
+    # ---------------------------------------------------------------------------
+
+    @staticmethod
+    def _curriculum_dag(G):
+        """Simple DiGraph copy of G (parallel edges merged, self-loops removed); must be acyclic."""
+        if not G.is_directed():
+            raise ValueError("curriculum measures need a directed graph (prerequisite -> course)")
+        D = nx.DiGraph(G)
+        D.remove_edges_from(list(nx.selfloop_edges(D)))
+        if not nx.is_directed_acyclic_graph(D):
+            raise ValueError(
+                "curriculum graph has a cycle (often a co-requisite coded in both directions); "
+                "keep one direction per requisite before computing curriculum measures"
+            )
+        return D
+
+    def _curricular_node_features(self, G):
+        """Curricular Analytics metrics per course (Heileman et al. 2018), shape (n, 4).
+
+        Rows follow sorted(G.nodes()). Columns:
+            0 blocking     number of courses reachable from this course (its descendants)
+            1 delay        number of courses on the longest requisite path through this course
+            2 centrality   total number of courses on all source-to-sink paths through this
+                           course, counting only paths where it is neither source nor sink
+            3 complexity   blocking + delay (the course's structural complexity)
+        G must already be a simple DAG (see _curriculum_dag).
+        """
+        order = list(nx.topological_sort(G))
+
+        # longest path, in courses, ending at v (up) and starting at v (down)
+        up, down = {}, {}
+        for v in order:
+            up[v] = 1 + max((up[u] for u in G.predecessors(v)), default=0)
+        for v in reversed(order):
+            down[v] = 1 + max((down[w] for w in G.successors(v)), default=0)
+
+        # paths from any source to v: how many (n_to) and their total course count (len_to);
+        # same for paths from v to any sink (n_from, len_from). Python ints, so no overflow.
+        n_to, len_to, n_from, len_from = {}, {}, {}, {}
+        for v in order:
+            preds = list(G.predecessors(v))
+            n_to[v] = sum(n_to[u] for u in preds) if preds else 1
+            len_to[v] = sum(len_to[u] for u in preds) + n_to[v]
+        for v in reversed(order):
+            succs = list(G.successors(v))
+            n_from[v] = sum(n_from[w] for w in succs) if succs else 1
+            len_from[v] = sum(len_from[w] for w in succs) + n_from[v]
+
+        rows = []
+        for v in sorted(G.nodes()):
+            blocking = len(nx.descendants(G, v))
+            delay = up[v] + down[v] - 1                       # v is on both halves; count it once
+            if G.in_degree(v) and G.out_degree(v):            # neither source nor sink
+                # each path = (source -> v) + (v -> sink), with v counted once
+                centrality = len_to[v] * n_from[v] + len_from[v] * n_to[v] - n_to[v] * n_from[v]
+            else:
+                centrality = 0
+            rows.append([blocking, delay, centrality, blocking + delay])
+
+        return np.array(rows, dtype=float)
+
+    def curricular_features(self, G, netsimile_type="vector", seed=0):
+        """Curricular Analytics node metrics, aggregated NetSimile-style.
+
+        "vector": shape (20,) = 4 metrics (blocking, delay, centrality, complexity)
+            x 5 aggregates (median, mean, std, skew, kurtosis), same aggregates as netsimile.
+        "svm" / "match": per-course rows for a random sample of up to 300 courses,
+            shape (min(300, n), 4).
+        """
+        if netsimile_type not in ("vector", "svm", "match"):
+            raise ValueError(f"feature type {netsimile_type} invalid. Must be vector, svm, match")
+
+        f = self._curricular_node_features(self._curriculum_dag(G))
+        if netsimile_type == "vector":
+            return np.nan_to_num(graph_signature(f), nan=0.0)   # skew/kurtosis NaN for constant columns
+        idx = random.Random(seed).sample(range(len(f)), min(300, len(f)))
+        return f[idx]
+
+    def structural_complexity(self, G):
+        """Total structural complexity of the curriculum: sum over courses of blocking + delay, as a 0-d np.ndarray."""
+        f = self._curricular_node_features(self._curriculum_dag(G))
+        return np.array(f[:, 3].sum())
+
+    def longest_path(self, G):
+        """Number of edges on the longest prerequisite chain, as a 0-d np.ndarray.
+
+        The minimum number of terms to finish is this + 1, if every requisite must be
+        completed in an earlier term.
+        """
+        return np.array(float(nx.dag_longest_path_length(self._curriculum_dag(G))))
+
+    def reachability_density(self, G):
+        """Fraction of course pairs joined by some requisite chain, in [0, 1], as a 0-d np.ndarray.
+
+        Number of pairs (u, v) with a path u -> v, divided by n(n-1)/2, the most a DAG can have.
+        """
+        D = self._curriculum_dag(G)
+        n = D.number_of_nodes()
+        if n < 2:
+            return np.array(0.0)
+        reachable = sum(len(nx.descendants(D, v)) for v in D)
+        return np.array(reachable / (n * (n - 1) / 2))
+
+    def redundancy(self, G):
+        """Fraction of requisite edges implied by other requisites, in [0, 1], as a 0-d np.ndarray.
+
+        1 - |E(transitive reduction)| / |E|: the share of edges A -> C that are redundant
+        because a longer chain A -> ... -> C already exists.
+        """
+        D = self._curriculum_dag(G)
+        m = D.number_of_edges()
+        if m == 0:
+            return np.array(0.0)
+        return np.array(1 - nx.transitive_reduction(D).number_of_edges() / m)
+
+
 
     
 
