@@ -123,19 +123,17 @@ def cross_sectional_networks(names=CROSS_SECTIONAL):
 # those are loaded); otherwise --networks just keeps those names from what it returns.
 # ---------------------------------------------------------------------------------------------
 NETWORK_SETS = {
-    "paper": cross_sectional_networks,
+    "cross_sectional": cross_sectional_networks,
     "toy": toy_networks,
 }
-
-# default output folder (under results/) per set; any other set writes to results/<its name>/
-DEFAULT_OUT = {"paper": "cross_sectional", "toy": "toy"}
 
 
 def resolve_network_set(spec):
     """Turn a --network-set value into (function, default output folder name).
-    spec is a key of NETWORK_SETS or an import path "package.module:function"."""
+    spec is a key of NETWORK_SETS or an import path "package.module:function".
+    Each set writes to results/<set name>/ (results/<function name>/ for an import path)."""
     if spec in NETWORK_SETS:
-        return NETWORK_SETS[spec], DEFAULT_OUT.get(spec, spec)
+        return NETWORK_SETS[spec], spec
     if ":" not in spec:
         raise SystemExit(f"unknown network set {spec!r}: use one of {list(NETWORK_SETS)} "
                          "or an import path like my_package.my_module:my_function")
@@ -666,7 +664,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--network-set", default=None, metavar="SET",
-                   help=f"which graphs to use: one of {list(NETWORK_SETS)} (default paper), "
+                   help=f"which graphs to use: one of {list(NETWORK_SETS)} (default cross_sectional), "
                         "or an import path like my_package.my_module:my_function that "
                         "returns {name: networkx.Graph}")
     p.add_argument("--networks", nargs="+", default=None,
@@ -675,9 +673,9 @@ def main():
                    help="shortcut for --network-set toy; with --longitudinal, one synthetic "
                         "8-snapshot series instead of the real datasets")
     p.add_argument("--out", default=None,
-                   help="subfolder of results/ to write to (default: cross_sectional for "
-                        "paper, toy for toy, otherwise the set's name; longitudinal or "
-                        "longitudinal_toy with --longitudinal)")
+                   help="subfolder of results/ to write to (default: the set's name, e.g. "
+                        "cross_sectional or toy; longitudinal or longitudinal_toy with "
+                        "--longitudinal)")
     p.add_argument("--frac", type=float, default=0.05, help="fraction of edges deleted/rewired")
     p.add_argument("--seed", type=int, default=0, help="seed for the baselines")
     p.add_argument("--alpha", type=float, default=0.1, help="significance level (paper: 0.1)")
@@ -713,7 +711,7 @@ def main():
     # each set writes to its own folder, so results from different sets never mix
     # (or get resumed as each other's)
     network_fn, default_out = resolve_network_set(
-        "toy" if args.toy else (args.network_set or "paper"))
+        "toy" if args.toy else (args.network_set or "cross_sectional"))
     out_dir = os.path.join(RESULTS_DIR, args.out or default_out)
 
     # call the network-set function, restricted to --networks if given
