@@ -441,7 +441,8 @@ def write_heatmaps(results, out_dir, alpha, method_order=METHOD_ORDER):
         # same method order (micro / mezzo / macro) in every figure so they can be compared
         order = [m for m in method_order if m in r.kendall.index]
         for kind, ax in [
-            ("kendall", plot_heatmap(r.kendall, f"{ref}: Kendall-Tau distance", order=order)),
+            ("kendall", plot_heatmap(r.kendall, f"{ref}: Kendall-Tau distance", order=order,
+                                              cmap="jet_r")),
             ("ndcg", plot_heatmap(r.ndcg, f"{ref}: nDCG", order=order)),
             # black = Kendall-Tau correlation significant at alpha (paper uses 0.1)
             ("significance", plot_significance(r, alpha, f"{ref}: significant at p={alpha}",
