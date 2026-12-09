@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import math
 import random
+import warnings
 from dataclasses import dataclass
 from itertools import combinations
 from typing import Callable, Mapping
@@ -242,9 +243,52 @@ def make_baselines(G: nx.Graph, frac: float = 0.05, seed: int = 0) -> dict[str, 
     """
     rewired = G.copy()
     nswap = max(1, math.ceil(frac * m / 2))
-    # double edge swap does "swap two edges int the graph while keeping the node degrees fixed" https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.swap.double_edge_swap.html 
-    nx.double_edge_swap(rewired, nswap=nswap, max_tries=100 * nswap, seed=seed)
+    if G.is_directed():
+        # double_edge_swap is undirected-only; see directed_double_edge_swap below
+        directed_double_edge_swap(rewired, nswap=nswap, max_tries=100 * nswap, seed=seed)
+    else:
+        # double edge swap does "swap two edges int the graph while keeping the node degrees fixed" https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.swap.double_edge_swap.html
+        nx.double_edge_swap(rewired, nswap=nswap, max_tries=100 * nswap, seed=seed)
     return {"deleted": deleted, "rewired": rewired}
+
+
+def directed_double_edge_swap(G: nx.DiGraph, nswap: int = 1, max_tries: int = 100,
+                              seed: int = 0) -> nx.DiGraph:
+    """Directed version of nx.double_edge_swap, in place: pick edges a -> b and c -> d, replace
+    them with a -> d and c -> b. Every node keeps its in- and out-degree.
+
+    A swap is rejected if it would create a self-loop, an edge that already exists, or (when G
+    starts acyclic) a directed cycle, so a prerequisite DAG stays a DAG; the curriculum
+    measures and portrait divergence need that. Edge attributes move with their tail node's
+    old edge. If max_tries runs out before nswap swaps are done, warns and keeps the swaps
+    made so far (small curricula can have very few legal swaps).
+    """
+    rng = random.Random(seed)
+    keep_acyclic = nx.is_directed_acyclic_graph(G)
+    done = tries = 0
+    while done < nswap and tries < max_tries:
+        tries += 1
+        edges = list(G.edges())
+        if len(edges) < 2:
+            break
+        (a, b), (c, d) = rng.sample(edges, 2)
+        if len({a, b, c, d}) < 4 or G.has_edge(a, d) or G.has_edge(c, b):
+            continue   # would make a self-loop / parallel edge, or is a no-op
+        attrs_ab, attrs_cd = G.edges[a, b], G.edges[c, d]
+        G.remove_edges_from([(a, b), (c, d)])
+        G.add_edge(a, d, **attrs_ab)
+        G.add_edge(c, b, **attrs_cd)
+        # a new edge u -> v closes a cycle exactly when v already reaches u
+        if keep_acyclic and (nx.has_path(G, d, a) or nx.has_path(G, b, c)):
+            G.remove_edges_from([(a, d), (c, b)])             # undo
+            G.add_edge(a, b, **attrs_ab)
+            G.add_edge(c, d, **attrs_cd)
+            continue
+        done += 1
+    if done < nswap:
+        warnings.warn(f"directed_double_edge_swap: only {done} of {nswap} swaps after "
+                      f"{tries} tries; the rewired baseline is closer to the original")
+    return G
 
 
 # hand-verified
