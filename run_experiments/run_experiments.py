@@ -22,6 +22,11 @@ Run from the repo root:
     python -m run_experiments.run_experiments --networks amazon email --out small
     python -m run_experiments.run_experiments --network-set my_package.my_module:my_function
 
+    # AI curricula (directed prerequisite graphs) with the directed / curriculum methods,
+    # WWL and portrait divergence -> results/ai_majors_directed/
+    python -m run_experiments.run_experiments --network-set ai_majors --methods directed
+    python -m run_experiments.run_experiments --network-set toy_dag --methods directed  # quick test
+
     python -m run_experiments.run_experiments --longitudinal --toy
     python -m run_experiments.run_experiments --longitudinal \\
         --reference replies=2009-06-14 --reference retweets=2009-07 --reference yahoo=2008-04-08
@@ -58,7 +63,8 @@ from load_data.load_data import load_cross_sectional_network, longitudinal_netwo
 from rankings.ranking_comparisons import (consensus_distance_table, consensus_table,
                                           cross_sectional_reference, plot_heatmap,
                                           plot_significance)
-from run_experiments.methods import FEATURE_METHODS, METHOD_ORDER, PAIRWISE_SPECS, SAMPLERS
+from load_data.load_data import load_ai_major_networks
+from run_experiments.methods import METHOD_ORDER, METHOD_SETS, PAPER
 
 # every output goes under <repo root>/results/, wherever the script is run from
 RESULTS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "results")
@@ -122,9 +128,33 @@ def cross_sectional_networks(names=CROSS_SECTIONAL):
 # If the function takes a `names` argument, --networks passes the chosen names to it (so only
 # those are loaded); otherwise --networks just keeps those names from what it returns.
 # ---------------------------------------------------------------------------------------------
+def toy_dags():
+    """Six small synthetic curricula for a quick end-to-end test of --methods directed.
+
+    Random DAGs (edges only from lower- to higher-numbered courses, so no cycles) with 25-60
+    courses, each course given a random course_type like the real graphs, so WWL has labels.
+    Seeded, so every run gives the same graphs.
+    """
+    types = ["ai_required", "ai_elective", "cs_required", "cs_elective", "math"]
+    graphs = {}
+    for i, (n, p) in enumerate([(25, 0.12), (30, 0.10), (40, 0.08), (45, 0.07),
+                                (50, 0.06), (60, 0.05)]):
+        rng = np.random.default_rng(i)
+        G = nx.DiGraph()
+        G.add_nodes_from((f"C{j:02d}", {"course_type": str(rng.choice(types))}) for j in range(n))
+        G.add_edges_from((f"C{a:02d}", f"C{b:02d}") for a in range(n) for b in range(a + 1, n)
+                         if rng.random() < p)
+        graphs[f"curriculum{i + 1}"] = G
+    return graphs
+
+
 NETWORK_SETS = {
     "cross_sectional": cross_sectional_networks,
     "toy": toy_networks,
+    # verified AI majors from the course database, one DiGraph per program, named
+    # "University:Program" (load_data.load_ai_major_networks)
+    "ai_majors": load_ai_major_networks,
+    "toy_dag": toy_dags,
 }
 
 
@@ -210,53 +240,83 @@ class FeatureCache:
             os.replace(tmp, path)   # atomic, same as the rankings
         return features, False
 
-def cached_methods(tag, cache):
-    """Versions of all 20 methods that read features from `cache`, and print a line after
-    every call: which method (i of 20), which graph it scored, how long it took, and
-    "(cached)" when no features had to be computed.
+def cached_methods(tag, cache, methods=PAPER):
+    """Versions of every method in `methods` (a MethodSet) that read features from `cache`,
+    and print a line after every call: which method (i of n), which graph it scored, how long
+    it took, and "(cached)" when no features had to be computed.
 
     Vector methods are called once on the reference and once per comparison graph; pairwise
-    (SVM / matching) methods once per comparison graph, as fn(reference, H).
+    (SVM / matching / WWL) methods once per comparison graph, as fn(reference, H). Direct
+    methods (e.g. portrait divergence) are also fn(reference, H), with nothing to cache.
+    If a method fails, the error says which method and graph it was.
     """
-    n_methods = len(FEATURE_METHODS) + len(PAIRWISE_SPECS)
+    n_methods = len(methods.names())
 
     def report(i, name, G, start, cached):
         note = " (cached)" if cached else ""
         log(f"{tag}   method {i:>2}/{n_methods} {name:<14} on {cache.name(G):<10} "
             f"{fmt_duration(time.perf_counter() - start)}{note}")
 
+    def with_context(name, G, call):
+        try:
+            return call()
+        except Exception as e:
+            raise RuntimeError(f"method {name} failed on {cache.name(G)}: {e}") from e
+
     def vector_method(i, name, fn):
         def run(G):
             start = time.perf_counter()
-            features, cached = cache.get(("vector", name), fn, G)
+            features, cached = with_context(name, G, lambda: cache.get(("vector", name), fn, G))
             report(i, name, G, start, cached)
             return features
         return run
 
     def pairwise_method(i, name, sampler_key, scorer):
-        sampler = SAMPLERS[sampler_key]
+        sampler = methods.samplers[sampler_key]
         def run(G_ref, H):
             start = time.perf_counter()
             # key on the sampler, so e.g. BFS and BFS-Dist share one set of samples per graph
             # ("samples", ...) keeps them apart from the vector methods: the NetSimile vector
             # and the NetSimile node samples are different things with the same name
-            F_ref, ref_cached = cache.get(("samples", sampler_key), sampler, G_ref)
-            F_H, h_cached = cache.get(("samples", sampler_key), sampler, H)
-            score = scorer(F_ref, F_H)   # the SVM / matching step itself always runs
+            F_ref, ref_cached = with_context(
+                name, G_ref, lambda: cache.get(("samples", sampler_key), sampler, G_ref))
+            F_H, h_cached = with_context(
+                name, H, lambda: cache.get(("samples", sampler_key), sampler, H))
+            score = with_context(name, H, lambda: scorer(F_ref, F_H))   # always runs
             report(i, name, H, start, ref_cached and h_cached)
             return score
         return run
 
+    def direct_method(i, name, fn):
+        def run(G_ref, H):
+            start = time.perf_counter()
+            score = with_context(name, H, lambda: fn(G_ref, H))
+            report(i, name, H, start, False)
+            return score
+        return run
+
+    n_feature, n_pairwise = len(methods.feature), len(methods.pairwise_specs)
     feature_methods = {name: vector_method(i, name, fn)
-                       for i, (name, fn) in enumerate(FEATURE_METHODS.items(), 1)}
+                       for i, (name, fn) in enumerate(methods.feature.items(), 1)}
     pairwise_methods = {name: pairwise_method(i, name, key, scorer)
                         for i, (name, (key, scorer))
-                        in enumerate(PAIRWISE_SPECS.items(), len(FEATURE_METHODS) + 1)}
+                        in enumerate(methods.pairwise_specs.items(), n_feature + 1)}
+    # direct methods score a pair directly, so they go in with the pairwise ones
+    pairwise_methods.update({name: direct_method(i, name, fn)
+                             for i, (name, fn)
+                             in enumerate(methods.direct.items(), n_feature + n_pairwise + 1)})
     return feature_methods, pairwise_methods
 
 
+def safe_name(name):
+    """A network name usable in a file name: anything other than letters, digits, '.', '_'
+    and '-' becomes '_', e.g. "Some University:BS in AI/ML" -> "Some_University_BS_in_AI_ML".
+    Leaves names like amazon or 2009-06-01 unchanged."""
+    return re.sub(r"[^A-Za-z0-9._-]", "_", str(name))
+
+
 def ranking_path(out_dir, key):
-    return os.path.join(out_dir, "rankings", f"{key}.pkl")
+    return os.path.join(out_dir, "rankings", f"{safe_name(key)}.pkl")
 
 
 def load_ranking(path):
@@ -264,8 +324,11 @@ def load_ranking(path):
         return pickle.load(f)
 
 
-def run_references(networks, out_dir, frac, seed, references=None, cache_dir=None):
+def run_references(networks, out_dir, frac, seed, references=None, cache_dir=None,
+                   methods=PAPER):
     """One RankingComparison per reference, pickled to out_dir/rankings/<key>.pkl.
+
+    methods: the MethodSet to score with (default: the paper's 20 methods).
 
     references: {result key: name of the reference graph in `networks`}. Default: every
     network is a reference, keyed by its own name (the cross-sectional design). The
@@ -301,14 +364,14 @@ def run_references(networks, out_dir, frac, seed, references=None, cache_dir=Non
             continue
 
         log(f"{tag} scoring {len(networks) - 1} networks + 2 baselines with "
-            f"{len(FEATURE_METHODS) + len(PAIRWISE_SPECS)} methods...")
+            f"{len(methods.names())} methods...")
         ref_start = time.perf_counter()
         # same as one iteration of ranking_comparisons.cross_sectional_experiment:
         # compare against every other network + the reference's two baselines (§5.3), then
         # scores (methods x networks) -> Kendall-Tau, p-values, nDCG, Kemeny consensus.
         # the methods read features from the shared cache and print a line per call
         cache.new_reference()   # the previous reference's baselines are never seen again
-        feature_methods, pairwise_methods = cached_methods(tag, cache)
+        feature_methods, pairwise_methods = cached_methods(tag, cache, methods)
         results[key] = cross_sectional_reference(ref, networks, feature_methods,
                                                  pairwise_methods, frac, seed)
 
@@ -357,6 +420,7 @@ def write_reference_tables(results, out_dir):
     """Per-reference outputs, one CSV each."""
     tables = {}
     for ref, r in results.items():
+        ref = safe_name(ref)   # file names only; the tables keep the real network names
         tables[f"scores_{ref}"] = r.scores                    # methods x networks, raw similarity
         tables[f"ranks_{ref}"] = r.ranks                      # methods x networks, 1 = most similar
         tables[f"kendall_{ref}"] = r.kendall                  # methods x methods, Kendall-Tau distance
@@ -369,13 +433,13 @@ def write_reference_tables(results, out_dir):
         df.to_csv(os.path.join(out_dir, "tables", f"{name}.csv"))
 
 
-def write_heatmaps(results, out_dir, alpha):
+def write_heatmaps(results, out_dir, alpha, method_order=METHOD_ORDER):
     """Kendall-Tau, nDCG and significance heatmaps for each reference, saved as PNGs."""
     fig_dir = os.path.join(out_dir, "figures")
     os.makedirs(fig_dir, exist_ok=True)
     for ref, r in results.items():
         # same method order (micro / mezzo / macro) in every figure so they can be compared
-        order = [m for m in METHOD_ORDER if m in r.kendall.index]
+        order = [m for m in method_order if m in r.kendall.index]
         for kind, ax in [
             ("kendall", plot_heatmap(r.kendall, f"{ref}: Kendall-Tau distance", order=order)),
             ("ndcg", plot_heatmap(r.ndcg, f"{ref}: nDCG", order=order)),
@@ -383,7 +447,7 @@ def write_heatmaps(results, out_dir, alpha):
             ("significance", plot_significance(r, alpha, f"{ref}: significant at p={alpha}",
                                                order=order)),
         ]:
-            ax.figure.savefig(os.path.join(fig_dir, f"{kind}_{ref}.png"), dpi=150)
+            ax.figure.savefig(os.path.join(fig_dir, f"{kind}_{safe_name(ref)}.png"), dpi=150)
             plt.close(ax.figure)   # free memory; otherwise every figure stays open
 
 
@@ -410,7 +474,7 @@ def cluster(results, out_dir, runs, min_refs, table_name="table4_recurring_clust
         print(f"[{ref}] modal tree in {freq:.1%} of {runs} runs, {n_distinct} distinct trees")
 
         ax = plot_dendrogram(Z, list(r.kendall.index), title=f"{ref} (modal tree, {freq:.1%})")
-        ax.figure.savefig(os.path.join(fig_dir, f"dendrogram_{ref}.png"), dpi=150)
+        ax.figure.savefig(os.path.join(fig_dir, f"dendrogram_{safe_name(ref)}.png"), dpi=150)
         plt.close(ax.figure)
 
         # every internal node of the tree is a cluster; count each one for this reference.
@@ -443,19 +507,38 @@ def default_min_refs(n_references):
     return max(2, round(4 / 7 * n_references))
 
 
-def analyze(results, out_dir, alpha, runs, min_refs, names=CROSS_SECTIONAL_TABLES):
+def analyze(results, out_dir, alpha, runs, min_refs, names=CROSS_SECTIONAL_TABLES,
+            method_order=METHOD_ORDER):
     """Everything after scoring: tables, heatmaps, dendrograms and recurring clusters."""
     log("writing tables")
     write_tables(results, out_dir, alpha, names)          # CSVs, Table 5, Figure 7 / 22
     log("drawing heatmaps")
-    write_heatmaps(results, out_dir, alpha)               # PNG heatmaps
+    write_heatmaps(results, out_dir, alpha, method_order) # PNG heatmaps
     log(f"clustering ({runs} runs per reference)")
     cluster(results, out_dir, runs, min_refs, table_name=names["clusters"])   # Table 4
 
 
-def run_experiment(networks, out_dir, frac=0.05, seed=0, alpha=0.1, runs=1000, min_refs=None):
+def check_directed_networks(networks):
+    """The directed method set needs every graph to be a simple DiGraph with no prerequisite
+    cycles (curriculum measures, portrait divergence and WWL all assume a DAG). Check all of
+    them before any scoring, and stop with the full list of problems instead of failing hours
+    into a run."""
+    problems = []
+    for name, G in networks.items():
+        if not G.is_directed() or G.is_multigraph():
+            problems.append(f"{name}: not a DiGraph ({type(G).__name__})")
+        elif not nx.is_directed_acyclic_graph(nx.DiGraph(G)):
+            cycle = " -> ".join(str(u) for u, _ in nx.find_cycle(G))
+            problems.append(f"{name}: has a prerequisite cycle ({cycle} -> ...)")
+    if problems:
+        raise SystemExit("--methods directed needs acyclic DiGraphs; fix or drop these "
+                         f"{len(problems)} network(s):\n  " + "\n  ".join(problems))
+
+
+def run_experiment(networks, out_dir, frac=0.05, seed=0, alpha=0.1, runs=1000, min_refs=None,
+                   methods=PAPER):
     """The whole cross-sectional pipeline on any {name: graph} dict; everything is written to
-    out_dir.
+    out_dir. methods: the MethodSet to score with (default: the paper's 20 methods).
 
     From Python, e.g.:
         from run_experiments.run_experiments import run_experiment, RESULTS_DIR
@@ -463,11 +546,15 @@ def run_experiment(networks, out_dir, frac=0.05, seed=0, alpha=0.1, runs=1000, m
     """
     if not networks:
         raise SystemExit("no networks to compare")
+    if methods.directed:
+        check_directed_networks(networks)
 
     start = time.perf_counter()
-    log(f"scoring {len(networks)} references ({', '.join(networks)})")
-    results = run_references(networks, out_dir, frac, seed)   # slow: all 20 methods
-    analyze(results, out_dir, alpha, runs, min_refs or default_min_refs(len(networks)))
+    log(f"scoring {len(networks)} references ({', '.join(networks)}) "
+        f"with {len(methods.names())} methods")
+    results = run_references(networks, out_dir, frac, seed, methods=methods)   # the slow part
+    analyze(results, out_dir, alpha, runs, min_refs or default_min_refs(len(networks)),
+            method_order=methods.order)
     log(f"finished in {fmt_duration(time.perf_counter() - start)}, wrote everything to {out_dir}/")
     return results
 
@@ -672,9 +759,14 @@ def main():
     p.add_argument("--toy", action="store_true",
                    help="shortcut for --network-set toy; with --longitudinal, one synthetic "
                         "8-snapshot series instead of the real datasets")
+    p.add_argument("--methods", default="paper", choices=list(METHOD_SETS),
+                   help="which similarity methods to run: paper (the 20 undirected methods of "
+                        "Soundarajan et al., default) or directed (directed and curriculum "
+                        "measures, WWL and portrait divergence; needs acyclic DiGraphs)")
     p.add_argument("--out", default=None,
                    help="subfolder of results/ to write to (default: the set's name, e.g. "
-                        "cross_sectional or toy; longitudinal or longitudinal_toy with "
+                        "cross_sectional or toy, plus _<methods> unless --methods paper, e.g. "
+                        "ai_majors_directed; longitudinal or longitudinal_toy with "
                         "--longitudinal)")
     p.add_argument("--frac", type=float, default=0.05, help="fraction of edges deleted/rewired")
     p.add_argument("--seed", type=int, default=0, help="seed for the baselines")
@@ -702,16 +794,20 @@ def main():
         if args.network_set or args.networks:
             p.error("--network-set / --networks don't apply with --longitudinal "
                     "(use --datasets)")
+        if args.methods != "paper":
+            p.error("--longitudinal runs only --methods paper (its snapshots are undirected)")
         run_longitudinal_cli(args)
         return
     if args.datasets or args.reference or args.auto_reference:
         p.error("--datasets / --reference / --auto-reference need --longitudinal")
 
     # ---- load the networks ----
-    # each set writes to its own folder, so results from different sets never mix
-    # (or get resumed as each other's)
+    # each (network set, method set) pair writes to its own folder, so results never mix
+    # (or get resumed as each other's): rankings/<ref>.pkl has no record of the methods used
     network_fn, default_out = resolve_network_set(
         "toy" if args.toy else (args.network_set or "cross_sectional"))
+    if args.methods != "paper":
+        default_out += f"_{args.methods}"
     out_dir = os.path.join(RESULTS_DIR, args.out or default_out)
 
     # call the network-set function, restricted to --networks if given
@@ -729,7 +825,8 @@ def main():
         raise SystemExit("need at least 2 networks to compare")
 
     # ---- run the pipeline ----
-    run_experiment(networks, out_dir, args.frac, args.seed, args.alpha, args.runs, args.min_refs)
+    run_experiment(networks, out_dir, args.frac, args.seed, args.alpha, args.runs, args.min_refs,
+                   methods=METHOD_SETS[args.methods])
 
 
 def run_longitudinal_cli(args):
