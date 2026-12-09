@@ -1,0 +1,6 @@
+,amazon,dblp,lj1,lj2,email
+0,NetSimile,NetSimile,AB,AB,d-RW-Dist
+1,d-RW-Dist,Transitivity,AB-Dist,RWR,NetSimile
+2,Transitivity,AB-Dist,BFS-Dist,IMKnown,IMKnown
+3,BFS-Dist,RW-Dist,BFS,NetSimile,IMIn&Known
+4,AB,RWR,NetSimileSVM,NetSimileSVM,BFS

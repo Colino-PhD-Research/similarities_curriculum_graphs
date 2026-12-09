@@ -1,0 +1,5 @@
+cluster,size,n_references
+"Curricular-Dist, NetSimile-Dir-Dist",2,47
+"Redundancy, Transitivity-Dir",2,33
+"Density-Dir, Reachability",2,30
+"LBD-Dir, Redundancy, Transitivity-Dir",3,33
