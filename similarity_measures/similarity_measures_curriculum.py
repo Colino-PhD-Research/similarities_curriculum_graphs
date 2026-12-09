@@ -245,7 +245,7 @@ class SimilarityMeasuresCurriculum(SimilarityMeasures):
                 2-step chains A->B->C closed by a shortcut A->C.
             Diversity: independent dipoles, i.e. pairs of edges sharing no node with no
                 edge in either direction between them. Direction can't change whether two
-                pairs are disconnected, so this is the undirected count on the underlying
+                pairs are disconnected, so this is is the undirected count on the underlying
                 graph (identical for DAGs; reciprocal edges such as co-requisites count once).
         Graphs with fewer than 2 nodes get leadership 0; diversity follows lbd (0 below 4 nodes).
         """
