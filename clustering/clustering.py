@@ -120,6 +120,17 @@ class CompleteLinkageClustering:
         trees seen, Z), where Z is one linkage matrix that produced the modal tree,
         so it can be plotted with real merge heights.
         """
+        counts, example_Z = self.sample_trees(runs)
+        return self.modal_from_samples(counts, example_Z, runs)
+
+    def sample_trees(self, runs=1000):
+        """Cluster `runs` times with random tie-breaking.
+
+        Returns (counts, example_Z): counts maps each tree signature to how many runs
+        produced it; example_Z maps it to the first linkage matrix that did. Both
+        modal_tree and cluster_frequencies are computed from this, so one set of runs
+        can feed both.
+        """
         counts = Counter()
         example_Z = {}  # signature -> first Z that produced it
         for _ in range(runs):
@@ -127,8 +138,29 @@ class CompleteLinkageClustering:
             sig = self._tree_signature(Z, self.labels)
             counts[sig] += 1
             example_Z.setdefault(sig, Z)
+        return counts, example_Z
+
+    @staticmethod
+    def modal_from_samples(counts, example_Z, runs):
+        """modal_tree's result from sample_trees' output."""
         signature, freq = counts.most_common(1)[0]
         return signature, freq / runs, len(counts), example_Z[signature]
+
+    @staticmethod
+    def cluster_frequencies(counts, runs):
+        """Fraction of runs in which each cluster appears, from sample_trees' counts.
+
+        A cluster is any group of methods some tree joins together (an internal node,
+        as a frozenset of labels). Unlike the modal tree, this does not depend on which
+        tie-break happened to win: a group every tied tree agrees on gets 1.0, a group
+        only some tie-breaks produce gets less. Returns {cluster: fraction}, including
+        the root (always 1.0); callers drop it if they don't want it.
+        """
+        freq = Counter()
+        for sig, c in counts.items():
+            for group in sig:
+                freq[group] += c
+        return {group: c / runs for group, c in freq.items()}
 
 
 
