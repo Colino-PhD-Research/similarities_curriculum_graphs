@@ -1,0 +1,6 @@
+,replies,retweets,yahoo,replies-7day,replies-3day,yahoo-7day,yahoo-4day,replies-cumulative,retweets-cumulative,yahoo-cumulative
+0,NetSimile,NetSimile,IMIn&Known,LBD,NetSimile,IMKnown,IMIn,IMIn,NetSimile,NetSimile
+1,BFS,IMKnown,IMKnown,Eigenvalues,BFS-Dist,IMIn&Known,RW,Density,IMKnown,NetSimile-Dist
+2,AB,Degree,Density,Transitivity,AB-Dist,Transitivity,IMIn&Known,IMIn&Known,Degree,Transitivity
+3,RWR-Dist,IMIn&Known,Degree,AB-Dist,RWR-Dist,AB,IMKnown,IMKnown,IMIn&Known,IMIn
+4,Transitivity,Density,NetSimile-Dist,AB,NetSimile-Dist,Degree,NetSimile,Eigenvalues,Density,Eigenvalues

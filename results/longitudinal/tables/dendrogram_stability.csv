@@ -1,0 +1,11 @@
+reference,modal_tree_freq,distinct_trees
+replies,1.0,1
+retweets,0.002,996
+yahoo,1.0,1
+replies-7day,0.016,226
+replies-3day,0.264,5
+yahoo-7day,0.003,975
+yahoo-4day,0.049,312
+replies-cumulative,0.262,4
+retweets-cumulative,0.001,1000
+yahoo-cumulative,0.142,12
