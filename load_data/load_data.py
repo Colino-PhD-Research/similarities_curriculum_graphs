@@ -1,10 +1,13 @@
 import os
 import networkx
+from utility.universal_helpers import get_verified_ai_majors
+from utility.program_structure.build_graph_from_db import build_graph
 
 """
 Main functions to use: 
     load_cross_sectional_network
     snapshots
+    load_ai_major_networks
 
 Everything else is helper
 """
@@ -43,6 +46,18 @@ def load_cross_sectional_network(network_name):
     # loaded as undirected since the similarity measures assume undirected graphs
     path = os.path.join(DATASETS_DIR, cross_sectional_files[network_name])
     return networkx.read_edgelist(path, comments="#", nodetype=int, create_using=networkx.Graph)
+
+# get AI majors and graphs
+def load_ai_major_networks():
+    graphs = {}
+
+    universities_programs = get_verified_ai_majors()
+
+    # build graph for each major
+    for university, program in universities_programs:
+        graphs[f"{university}:{program}"] = build_graph(university, program, allow_messy=True)
+
+    return graphs
 
 # use for longitudinal data
 def snapshots(source, freq="D", days=None, start=None, end=None, types=None,
