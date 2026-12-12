@@ -76,16 +76,16 @@ class SimilarityMeasuresCurriculum(SimilarityMeasures):
         f is the per-node feature matrix, shape (n_nodes, n_features).
         "vector": graph signature, 5 aggregates (mean, median, std, skew, kurtosis)
         per feature column, NaNs (e.g. skew of a constant column) set to 0.
-        "svm" / "match": per-node rows for a random sample of up to 300 nodes.
+        "svm" / "match": the full per-node matrix, one row per node, in the order of f.
+        seed is unused; it is kept so the NetSimile variants share one signature.
         """
         if type == "vector":
             # one vector per graph, compared between graphs with 1 - Canberra distance
             return np.nan_to_num(graph_signature(f), nan=0.0)
-        # "svm" / "match": keep individual nodes as samples. Seeded, so the same graph always
-        # gives the same sample. Curriculum graphs have well under 300 courses, so in practice
-        # this returns every course, in a shuffled order.
-        idx = random.Random(seed).sample(range(len(f)), min(300, len(f)))
-        return f[idx]
+        # "svm" / "match": keep individual nodes as samples. Every node is used: curriculum
+        # graphs have at most a few hundred courses, so the paper's 300-node sample would
+        # only have shuffled them.
+        return f
 
     @staticmethod
     def _check_type(type):
@@ -97,7 +97,7 @@ class SimilarityMeasuresCurriculum(SimilarityMeasures):
     # NetSimile variants
     # -----------------------------------------------------------------------------------------
     def netsimile_directed_simple(self, G, netsimile_type="vector", seed=0):
-        """netrd's 7 NetSimile features computed on a DiGraph: shape (35,) or (<=300, 7).
+        """netrd's 7 NetSimile features computed on a DiGraph: shape (35,) or (n_nodes, 7).
 
         Direction is used inconsistently: degree is in + out, neighbor features and
         egonets follow out-edges only, clustering is directed (Fagiolo).
@@ -111,7 +111,7 @@ class SimilarityMeasuresCurriculum(SimilarityMeasures):
         return self._feature_output(feature_extraction(nx.DiGraph(G)), netsimile_type, seed)
 
     def netsimile_directed(self, G, netsimile_type="vector", seed=0):
-        """Directed NetSimile, each feature split by direction: shape (60,) or (<=300, 12).
+        """Directed NetSimile, each feature split by direction: shape (60,) or (n_nodes, 12).
 
         G must be directed; parallel edges are merged and self-loops removed.
         Per-node columns (rows follow sorted(G.nodes())):
@@ -456,8 +456,8 @@ class SimilarityMeasuresCurriculum(SimilarityMeasures):
 
         "vector": shape (20,) = 4 metrics (blocking, delay, centrality, complexity)
             x 5 aggregates (mean, median, std, skew, kurtosis), same aggregates as netsimile.
-        "svm" / "match": per-course rows for a random sample of up to 300 courses,
-            shape (min(300, n), 4).
+        "svm" / "match": one row per course, every course, shape (n_courses, 4).
+        seed is unused; it is kept so the signature matches the NetSimile variants.
         """
         if netsimile_type not in ("vector", "svm", "match"):
             raise ValueError(f"feature type {netsimile_type} invalid. Must be vector, svm, match")
@@ -466,8 +466,7 @@ class SimilarityMeasuresCurriculum(SimilarityMeasures):
         # same two output kinds as _feature_output (written out here rather than reused)
         if netsimile_type == "vector":
             return np.nan_to_num(graph_signature(f), nan=0.0)   # skew/kurtosis NaN for constant columns
-        idx = random.Random(seed).sample(range(len(f)), min(300, len(f)))
-        return f[idx]
+        return f
 
     # Whole-curriculum summaries: each returns a single number (0-d array), compared between
     # curricula like the paper's Density or Transitivity.

@@ -17,13 +17,11 @@ from dataclasses import dataclass, field
 from functools import partial
 from typing import Callable
 
-import networkx as nx
 import numpy as np
-from netrd.distance import PortraitDivergence
 
 from similarity_measures.directed_wwl import similarity_from_signatures, wl_signature
-from similarity_measures.similarity_measures import (SimilarityMeasures, match_similarity,
-                                                     svm_similarity)
+from similarity_measures.similarity_measures import (Similarity, SimilarityMeasures,
+                                                     match_similarity, svm_similarity)
 from similarity_measures.similarity_measures_curriculum import SimilarityMeasuresCurriculum
 
 sm = SimilarityMeasures()
@@ -69,11 +67,19 @@ PAIRWISE_METHODS = {name: _pairwise(SAMPLERS[key], scorer)
                     for name, (key, scorer) in PAIRWISE_SPECS.items()}
 
 # fixed order for heatmaps, grouped micro / mezzo / macro as in Table 1
+#METHOD_ORDER = [
+#    "NetSimile", "NetSimileSVM", "NetSimile-Dist",
+#    "d-RW-Dist", "IMIn", "IMKnown", "IMIn&Known",
+#    "AB", "BFS", "RW", "RWR", "AB-Dist", "BFS-Dist", "RW-Dist", "RWR-Dist",
+#    "Degree", "Density", "Transitivity", "Eigenvalues", "LBD"
+#]
+
 METHOD_ORDER = [
-    "NetSimile", "NetSimileSVM", "NetSimile-Dist",
-    "d-RW-Dist", "IMIn", "IMKnown", "IMIn&Known",
-    "AB", "BFS", "RW", "RWR", "AB-Dist", "BFS-Dist", "RW-Dist", "RWR-Dist",
-    "Degree", "Density", "Transitivity", "Eigenvalues", "LBD",
+    "AB-Dist",  "RW-Dist", "RWR-Dist", "BFS-Dist",
+    "Degree", "Density",  "AB", "BFS", "d-RW-Dist", "RW", "RWR", 
+    "LBD", "NetSimile", "NetSimileSVM", "NetSimile-Dist",
+    "Eigenvalues",  "IMIn", "IMKnown", "IMIn&Known", "Transitivity",
+   
 ]
 
 
@@ -119,13 +125,12 @@ WWL_LABEL, WWL_H = "course_type", 2
 
 
 def portrait_similarity(G1, G2):
-    """1 - portrait divergence of two DAGs, in [0, 1]; same as Similarity._directed_pd.
+    """1 - portrait divergence of two DAGs, in [0, 1]; delegates to Similarity._directed_pd.
 
     Shells run from 0 to the longer of the two graphs' longest paths, so the bins depend on
     both graphs and nothing can be computed per graph ahead of time.
     """
-    D = max(nx.dag_longest_path_length(G1), nx.dag_longest_path_length(G2))
-    return 1 - PortraitDivergence().dist(G1, G2, binedges=np.arange(0, D + 2))
+    return Similarity()._directed_pd(G1, G2)
 
 
 DIRECTED_FEATURE_METHODS = {
@@ -138,7 +143,6 @@ DIRECTED_FEATURE_METHODS = {
     "StructComplexity":    smc.structural_complexity,       # sum of course complexities
     "LongestPath":         smc.longest_path,                # longest prerequisite chain
     "Reachability":        smc.reachability_density,        # share of course pairs linked by a chain
-    "Redundancy":          smc.redundancy,                  # share of implied (shortcut) edges
 }
 
 DIRECTED_SAMPLERS = {
@@ -148,11 +152,42 @@ DIRECTED_SAMPLERS = {
     "WL":            partial(wl_signature, label_attr=WWL_LABEL, h=WWL_H),
 }
 
+EQUAL_SIZE_DRAWS = 20
+
+
+def equal_size(scorer, n_draws=EQUAL_SIZE_DRAWS, seed=0):
+    """scorer(F1, F2) run on equal-size samples, averaged over n_draws subsamples.
+
+    Curricula differ a lot in size (14 to 160 courses), and both scorers are biased by unequal
+    sample counts: the SVM drifts toward predicting the larger graph for every row (which
+    scores as "indistinguishable"), and the matching gets to choose the best-fitting subset of
+    the larger graph. The paper avoids this by drawing 300 samples from every network.
+
+    Here every row of the smaller matrix is kept and m = len(smaller) rows of the larger are
+    drawn without replacement; the score is the mean over n_draws draws. Draws are seeded, so
+    a pair always gets the same score. Equal sizes are scored once, as is.
+    """
+    def scored(F1, F2):
+        F1, F2 = np.asarray(F1), np.asarray(F2)
+        if len(F1) == len(F2):
+            return scorer(F1, F2)
+        m = min(len(F1), len(F2))
+        rng = np.random.default_rng(seed)
+
+        def draw(F):
+            return F if len(F) == m else F[rng.choice(len(F), m, replace=False)]
+
+        return float(np.mean([scorer(draw(F1), draw(F2)) for _ in range(n_draws)]))
+    return scored
+
+
+# Per-course samples differ in size between curricula, so the SVM and matching scorers are
+# wrapped in equal_size; WWL compares label distributions, which are already normalized.
 DIRECTED_PAIRWISE_SPECS = {
-    "NetSimile-DirSVM":  ("NetSimile-Dir", svm_similarity),
-    "NetSimile-Dir-Dist": ("NetSimile-Dir", match_similarity),
-    "Curricular-SVM":    ("Curricular", svm_similarity),
-    "Curricular-Dist":   ("Curricular", match_similarity),
+    "NetSimile-DirSVM":  ("NetSimile-Dir", equal_size(svm_similarity)),
+    "NetSimile-Dir-Dist": ("NetSimile-Dir", equal_size(match_similarity)),
+    "Curricular-SVM":    ("Curricular", equal_size(svm_similarity)),
+    "Curricular-Dist":   ("Curricular", equal_size(match_similarity)),
     "WWL":               ("WL", similarity_from_signatures),
 }
 
@@ -168,7 +203,7 @@ DIRECTED = MethodSet(
            "Curricular", "Curricular-SVM", "Curricular-Dist",
            "WWL", "Portrait",
            "Degree-Dir", "Density-Dir", "Transitivity-Dir", "LBD-Dir",
-           "StructComplexity", "LongestPath", "Reachability", "Redundancy"],
+           "StructComplexity", "LongestPath", "Reachability"],
     directed=True,
 )
 

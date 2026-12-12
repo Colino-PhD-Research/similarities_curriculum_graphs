@@ -16,12 +16,17 @@ import pandas as pd
 from collections import Counter
 
 class CompleteLinkageClustering:
-    def __init__(self, D: np.ndarray):
+    def __init__(self, D: np.ndarray, seed=None):
         """
         Complete-linkage agglomerative clustering.
 
-        D   : (n, n) symmetric distance matrix with zero diagonal.
+        D    : (n, n) symmetric distance matrix with zero diagonal.
+        seed : seeds the random tie-breaking (anything np.random.default_rng accepts).
+               One generator is shared by every call, so repeated runs still break ties
+               differently from each other, but the whole sequence of runs is reproducible.
+               None = fresh randomness each time.
         """
+        self.rng = np.random.default_rng(seed)
         self.D = np.asarray(D, dtype=float)
         self.labels = list(D.index) if hasattr(D, "index") else list(range(len(D)))
         self.n = len(D)
@@ -55,8 +60,6 @@ class CompleteLinkageClustering:
         
         n = len(self.D)
         
-        rng = np.random.default_rng()
-
         # cluster id -> (member indices); dist[a][b] = complete-linkage distance between clusters
         members = {i: [i] for i in range(n)} # Initially each cluster starts with one member (one similarity method)
         dist = {(i, j): self.D[i, j] for i in range(n) for j in range(i + 1, n)} # distances between clusters
@@ -67,7 +70,7 @@ class CompleteLinkageClustering:
             best = min(dist.values())
             tol = 1e-12
             candidates = [pair for pair, d in dist.items() if d <= best + tol]
-            a, b = rng.choice(candidates) 
+            a, b = self.rng.choice(candidates)
             
             # --- merge them into a new cluster ---
             new = n + step
