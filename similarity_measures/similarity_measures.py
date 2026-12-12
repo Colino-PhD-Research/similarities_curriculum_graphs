@@ -513,7 +513,7 @@ def match_similarity(F1, F2):
     """
     cost = scipy.spatial.distance.cdist(F1, F2, "canberra") # step 1: 300X300 cost matrix representing the bipartite graph of all possible pairings
     rows, cols = scipy.optimize.linear_sum_assignment(cost)     # step 2: Hungarian algorithm finds the minimum-cost matching of rows to columns
-    return 1 - cost[rows, cols].mean()           # step 3: similarity = 1 - mean cost of the matched pairs, in [0, 1]
+    return 1 - cost[rows, cols].mean()           # step 3: similarity = 1 - mean cost of the matched pairs, in [1 - d, 1] for d features (Canberra sums d terms each in [0, 1]); 1 = identical
 
 
 class Similarity:

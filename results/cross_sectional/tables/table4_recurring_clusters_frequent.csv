@@ -1,0 +1,4 @@
+cluster,size,n_references,mean_fraction_of_runs,references
+"IMIn&Known, IMKnown",2,3,0.585,amazon; lj1; lj2
+"Density, LBD",2,2,0.5,dblp; email
+"Degree, Density",2,2,0.4,lj1; lj2

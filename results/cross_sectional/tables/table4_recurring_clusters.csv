@@ -1,3 +1,4 @@
-cluster,size,n_references
-"Density, LBD",2,3
-"IMIn&Known, IMKnown",2,3
+cluster,size,n_references,references
+"IMIn&Known, IMKnown",2,3,amazon; lj1; lj2
+"Degree, Density",2,2,lj1; lj2
+"Density, LBD",2,2,dblp; email

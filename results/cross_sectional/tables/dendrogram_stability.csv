@@ -1,6 +1,6 @@
 reference,modal_tree_freq,distinct_trees
 amazon,0.001,1000
-dblp,0.001,1000
-lj1,0.001,1000
-lj2,0.002,998
-email,0.005,824
+dblp,0.002,999
+lj1,0.002,999
+lj2,0.002,999
+email,0.004,822

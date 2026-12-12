@@ -453,7 +453,7 @@ def write_heatmaps(results, out_dir, alpha, method_order=METHOD_ORDER):
 
 
 def cluster(results, out_dir, runs, min_refs, table_name="table4_recurring_clusters",
-            min_freq=0.5):
+            min_freq=0.5, seed=0):
     """Cluster each reference's methods `runs` times with random tie-breaking, then write two
     versions of Table 4 from the same runs:
 
@@ -467,11 +467,15 @@ def cluster(results, out_dir, runs, min_refs, table_name="table4_recurring_clust
     tie-breaking moves around. The frequency version counts every run instead. On references
     with no ties the two agree. Also writes tables/cluster_frequencies.csv (every cluster's
     fraction of runs, per reference) and tables/dendrogram_stability.csv.
+
+    seed makes the random tie-breaking reproducible. Each reference gets its own stream,
+    derived from (seed, reference name), so its trees don't depend on which other
+    references are in the run or in what order.
     """
     fig_dir = os.path.join(out_dir, "figures")
     os.makedirs(fig_dir, exist_ok=True)
-    counts = Counter()   # cluster (frozenset of method names) -> number of references it appears in
-    frequent = Counter() # same, counting a cluster only where it's in >= min_freq of the runs
+    counts = {}          # cluster (frozenset of method names) -> references whose modal tree has it
+    frequent = {}        # same, counting a reference only where it's in >= min_freq of the runs
     rows = []            # how stable each reference's modal tree is
     freq_rows = []       # every cluster's fraction of runs, per reference
     n_clustered = 0
@@ -487,7 +491,8 @@ def cluster(results, out_dir, runs, min_refs, table_name="table4_recurring_clust
         # §4.2: cluster `runs` times with random tie-breaking, keep the most common tree
         # sig = the tree as a set of clusters, freq = fraction of runs that produced it,
         # n_distinct = how many different trees showed up, Z = linkage matrix for plotting
-        clusterer = CompleteLinkageClustering(r.kendall)
+        ref_key = int.from_bytes(hashlib.sha256(str(ref).encode()).digest()[:8], "big")
+        clusterer = CompleteLinkageClustering(r.kendall, seed=[seed, ref_key])
         trees, example_Z = clusterer.sample_trees(runs)
         sig, freq, n_distinct, Z = clusterer.modal_from_samples(trees, example_Z, runs)
         rows.append({"reference": ref, "modal_tree_freq": freq, "distinct_trees": n_distinct})
@@ -501,7 +506,9 @@ def cluster(results, out_dir, runs, min_refs, table_name="table4_recurring_clust
         # all-methods root are trivially in every tree, so skip them
         n_methods = len(r.kendall)
         nontrivial = lambda g: 1 < len(g) < n_methods
-        counts.update(g for g in sig if nontrivial(g))   # paper's version: modal tree only
+        for g in sig:                                    # paper's version: modal tree only
+            if nontrivial(g):
+                counts.setdefault(g, []).append(str(ref))
 
         # tie-robust version: how often each cluster shows up across all the runs
         for g, f in clusterer.cluster_frequencies(trees, runs).items():
@@ -510,15 +517,16 @@ def cluster(results, out_dir, runs, min_refs, table_name="table4_recurring_clust
             freq_rows.append({"reference": ref, "cluster": ", ".join(sorted(g)),
                               "size": len(g), "fraction_of_runs": f})
             if f >= min_freq:
-                frequent[g] += 1
+                frequent.setdefault(g, []).append(str(ref))
 
     # Table 4: clusters that appear in the modal tree of at least min_refs references,
     # smallest clusters first, then most common first
     table4 = pd.DataFrame(
-        [{"cluster": ", ".join(sorted(g)), "size": len(g), "n_references": c}
-         for g, c in counts.items() if c >= min_refs],
-        columns=["cluster", "size", "n_references"],
-    ).sort_values(["size", "n_references"], ascending=[True, False])
+        [{"cluster": ", ".join(sorted(g)), "size": len(g), "n_references": len(refs),
+          "references": "; ".join(refs)}
+         for g, refs in counts.items() if len(refs) >= min_refs],
+        columns=["cluster", "size", "n_references", "references"],
+    ).sort_values(["size", "n_references", "cluster"], ascending=[True, False, True])
 
     # Table 4, tie-robust: clusters in >= min_freq of the runs for >= min_refs references.
     # mean_fraction_of_runs averages over every clustered reference (0 where it never formed),
@@ -527,11 +535,13 @@ def cluster(results, out_dir, runs, min_refs, table_name="table4_recurring_clust
     mean_frac = (freq_df.groupby("cluster")["fraction_of_runs"].sum() / max(n_clustered, 1)
                  if n_clustered else pd.Series(dtype=float))
     table4_frequent = pd.DataFrame(
-        [{"cluster": ", ".join(sorted(g)), "size": len(g), "n_references": c,
-          "mean_fraction_of_runs": round(float(mean_frac[", ".join(sorted(g))]), 3)}
-         for g, c in frequent.items() if c >= min_refs],
-        columns=["cluster", "size", "n_references", "mean_fraction_of_runs"],
-    ).sort_values(["size", "n_references", "mean_fraction_of_runs"], ascending=[True, False, False])
+        [{"cluster": ", ".join(sorted(g)), "size": len(g), "n_references": len(refs),
+          "mean_fraction_of_runs": round(float(mean_frac[", ".join(sorted(g))]), 3),
+          "references": "; ".join(refs)}
+         for g, refs in frequent.items() if len(refs) >= min_refs],
+        columns=["cluster", "size", "n_references", "mean_fraction_of_runs", "references"],
+    ).sort_values(["size", "n_references", "mean_fraction_of_runs", "cluster"],
+                  ascending=[True, False, False, True])
 
     os.makedirs(os.path.join(out_dir, "tables"), exist_ok=True)
     # low modal_tree_freq / high distinct_trees means the dendrogram depends on tie-breaking
@@ -540,12 +550,15 @@ def cluster(results, out_dir, runs, min_refs, table_name="table4_recurring_clust
     table4.to_csv(os.path.join(out_dir, "tables", f"{table_name}.csv"), index=False)
     table4_frequent.to_csv(os.path.join(out_dir, "tables", f"{table_name}_frequent.csv"),
                            index=False)
-    freq_df.sort_values(["reference", "size", "fraction_of_runs"], ascending=[True, True, False]) \
+    # cluster name last: ties would otherwise come out in set-iteration order, which changes
+    # between Python processes
+    freq_df.sort_values(["reference", "size", "fraction_of_runs", "cluster"],
+                        ascending=[True, True, False, True]) \
            .to_csv(os.path.join(out_dir, "tables", "cluster_frequencies.csv"), index=False)
     print(f"\nclusters in the modal tree of >= {min_refs} references:\n",
-          table4.to_string(index=False))
+          table4.drop(columns="references").to_string(index=False))  # names are in the CSV
     print(f"\nclusters in >= {min_freq:.0%} of runs for >= {min_refs} references:\n",
-          table4_frequent.to_string(index=False))
+          table4_frequent.drop(columns="references").to_string(index=False))
 
 
 
@@ -558,7 +571,7 @@ def default_min_refs(n_references):
 
 
 def analyze(results, out_dir, alpha, runs, min_refs, names=CROSS_SECTIONAL_TABLES,
-            method_order=METHOD_ORDER, min_freq=0.5):
+            method_order=METHOD_ORDER, min_freq=0.5, seed=0):
     """Everything after scoring: tables, heatmaps, dendrograms and recurring clusters."""
     log("writing tables")
     write_tables(results, out_dir, alpha, names)          # CSVs, Table 5, Figure 7 / 22
@@ -566,7 +579,7 @@ def analyze(results, out_dir, alpha, runs, min_refs, names=CROSS_SECTIONAL_TABLE
     write_heatmaps(results, out_dir, alpha, method_order) # PNG heatmaps
     log(f"clustering ({runs} runs per reference)")
     cluster(results, out_dir, runs, min_refs, table_name=names["clusters"],
-            min_freq=min_freq)                            # Table 4, modal and frequent
+            min_freq=min_freq, seed=seed)                 # Table 4, modal and frequent
 
 
 def check_directed_networks(networks):
@@ -605,7 +618,7 @@ def run_experiment(networks, out_dir, frac=0.05, seed=0, alpha=0.1, runs=1000, m
         f"with {len(methods.names())} methods")
     results = run_references(networks, out_dir, frac, seed, methods=methods)   # the slow part
     analyze(results, out_dir, alpha, runs, min_refs or default_min_refs(len(networks)),
-            method_order=methods.order, min_freq=min_freq)
+            method_order=methods.order, min_freq=min_freq, seed=seed)
     log(f"finished in {fmt_duration(time.perf_counter() - start)}, wrote everything to {out_dir}/")
     return results
 
@@ -776,7 +789,7 @@ def run_longitudinal(datasets, original_refs, out_dir, frac=0.05, seed=0, alpha=
     references.to_csv(os.path.join(tables_dir, "references.csv"), index=False)
 
     analyze(results, out_dir, alpha, runs, min_refs or default_min_refs(len(datasets)),
-            LONGITUDINAL_TABLES, min_freq=min_freq)
+            LONGITUDINAL_TABLES, min_freq=min_freq, seed=seed)
 
     # Figure 11: top-5 overlap, as a CSV and a heatmap per dataset
     log("drawing top-5 overlap")
@@ -820,7 +833,8 @@ def main():
                         "ai_majors_directed; longitudinal or longitudinal_toy with "
                         "--longitudinal)")
     p.add_argument("--frac", type=float, default=0.05, help="fraction of edges deleted/rewired")
-    p.add_argument("--seed", type=int, default=0, help="seed for the baselines")
+    p.add_argument("--seed", type=int, default=0,
+                   help="seed for the baselines and the clustering tie-breaks")
     p.add_argument("--alpha", type=float, default=0.1, help="significance level (paper: 0.1)")
     p.add_argument("--runs", type=int, default=1000, help="clustering runs per reference")
     p.add_argument("--min-refs", type=int, default=None,

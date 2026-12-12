@@ -1,0 +1,1057 @@
+reference,cluster,size,fraction_of_runs
+amazon,"BFS, NetSimile-Dist",2,1.0
+amazon,"IMIn&Known, IMKnown",2,0.521
+amazon,"AB-Dist, LBD",2,0.502
+amazon,"Density, LBD",2,0.498
+amazon,"Degree, NetSimileSVM",2,0.469
+amazon,"Eigenvalues, IMKnown",2,0.393
+amazon,"Eigenvalues, NetSimileSVM",2,0.233
+amazon,"BFS-Dist, RW",2,0.096
+amazon,"Transitivity, d-RW-Dist",2,0.096
+amazon,"RW-Dist, RWR",2,0.095
+amazon,"BFS-Dist, RW-Dist",2,0.092
+amazon,"RWR-Dist, d-RW-Dist",2,0.092
+amazon,"AB, RW-Dist",2,0.091
+amazon,"NetSimile, RWR",2,0.089
+amazon,"AB, BFS-Dist",2,0.088
+amazon,"AB, RW",2,0.088
+amazon,"RW, d-RW-Dist",2,0.088
+amazon,"RWR-Dist, Transitivity",2,0.088
+amazon,"NetSimile, RWR-Dist",2,0.087
+amazon,"RW, RWR",2,0.087
+amazon,"RW-Dist, RWR-Dist",2,0.087
+amazon,"AB, d-RW-Dist",2,0.086
+amazon,"AB, NetSimile",2,0.084
+amazon,"RW-Dist, d-RW-Dist",2,0.084
+amazon,"AB, RWR",2,0.083
+amazon,"BFS-Dist, NetSimile",2,0.083
+amazon,"BFS-Dist, RWR",2,0.083
+amazon,"RW, RW-Dist",2,0.083
+amazon,"RW, RWR-Dist",2,0.083
+amazon,"NetSimile, RW-Dist",2,0.082
+amazon,"BFS-Dist, RWR-Dist",2,0.081
+amazon,"RWR, RWR-Dist",2,0.081
+amazon,"BFS-Dist, d-RW-Dist",2,0.08
+amazon,"NetSimile, RW",2,0.079
+amazon,"RWR, Transitivity",2,0.078
+amazon,"AB, Transitivity",2,0.077
+amazon,"NetSimile, Transitivity",2,0.077
+amazon,"RW, Transitivity",2,0.077
+amazon,"AB, RWR-Dist",2,0.076
+amazon,"BFS-Dist, Transitivity",2,0.076
+amazon,"RWR, d-RW-Dist",2,0.072
+amazon,"NetSimile, d-RW-Dist",2,0.07
+amazon,"RW-Dist, Transitivity",2,0.07
+amazon,"AB-Dist, Density, LBD",3,1.0
+amazon,"BFS, NetSimile-Dist, NetSimileSVM",3,0.298
+amazon,"Degree, Eigenvalues, NetSimileSVM",3,0.127
+amazon,"IMIn, IMIn&Known, IMKnown",3,0.078
+amazon,"Eigenvalues, IMIn&Known, IMKnown",3,0.077
+amazon,"BFS, Degree, NetSimile-Dist",3,0.036
+amazon,"Eigenvalues, IMKnown, NetSimileSVM",3,0.032
+amazon,"RW, Transitivity, d-RW-Dist",3,0.031
+amazon,"AB, BFS-Dist, RW",3,0.029
+amazon,"AB, NetSimile, RWR-Dist",3,0.028
+amazon,"AB, RW-Dist, RWR",3,0.028
+amazon,"BFS-Dist, NetSimile, RW",3,0.026
+amazon,"BFS-Dist, RWR, RWR-Dist",3,0.026
+amazon,"RW, RWR-Dist, d-RW-Dist",3,0.025
+amazon,"AB, NetSimile, d-RW-Dist",3,0.024
+amazon,"RWR-Dist, Transitivity, d-RW-Dist",3,0.024
+amazon,"AB, RW, RWR",3,0.023
+amazon,"BFS-Dist, NetSimile, Transitivity",3,0.023
+amazon,"BFS-Dist, RW-Dist, RWR",3,0.023
+amazon,"NetSimile, RW, RW-Dist",3,0.023
+amazon,"NetSimile, RW, RWR",3,0.023
+amazon,"NetSimile, RW, RWR-Dist",3,0.023
+amazon,"NetSimile, RW-Dist, Transitivity",3,0.023
+amazon,"AB, RW, d-RW-Dist",3,0.022
+amazon,"BFS-Dist, RWR, Transitivity",3,0.022
+amazon,"BFS-Dist, RW, Transitivity",3,0.021
+amazon,"NetSimile, RW-Dist, RWR",3,0.021
+amazon,"NetSimile, RW-Dist, RWR-Dist",3,0.021
+amazon,"RW, RWR-Dist, Transitivity",3,0.021
+amazon,"RW-Dist, RWR, RWR-Dist",3,0.021
+amazon,"NetSimile, RW, d-RW-Dist",3,0.02
+amazon,"NetSimile, RWR-Dist, Transitivity",3,0.02
+amazon,"NetSimile, RWR-Dist, d-RW-Dist",3,0.02
+amazon,"RW, RW-Dist, d-RW-Dist",3,0.02
+amazon,"RW-Dist, RWR, d-RW-Dist",3,0.02
+amazon,"RWR, RWR-Dist, d-RW-Dist",3,0.02
+amazon,"AB, BFS-Dist, NetSimile",3,0.019
+amazon,"AB, RWR, d-RW-Dist",3,0.019
+amazon,"BFS-Dist, RW-Dist, Transitivity",3,0.019
+amazon,"NetSimile, Transitivity, d-RW-Dist",3,0.019
+amazon,"RW-Dist, RWR-Dist, d-RW-Dist",3,0.019
+amazon,"RW-Dist, Transitivity, d-RW-Dist",3,0.019
+amazon,"AB, RW, Transitivity",3,0.018
+amazon,"AB, RW-Dist, RWR-Dist",3,0.018
+amazon,"AB, RW-Dist, d-RW-Dist",3,0.018
+amazon,"NetSimile, RW-Dist, d-RW-Dist",3,0.018
+amazon,"NetSimile, RWR, RWR-Dist",3,0.018
+amazon,"NetSimile, RWR, Transitivity",3,0.018
+amazon,"AB, NetSimile, RWR",3,0.017
+amazon,"AB, RW, RW-Dist",3,0.017
+amazon,"AB, RW, RWR-Dist",3,0.017
+amazon,"AB, RWR-Dist, d-RW-Dist",3,0.017
+amazon,"RW, RWR, RWR-Dist",3,0.017
+amazon,"AB, BFS-Dist, RW-Dist",3,0.016
+amazon,"AB, BFS-Dist, RWR-Dist",3,0.016
+amazon,"AB, RW-Dist, Transitivity",3,0.016
+amazon,"AB, RWR, Transitivity",3,0.016
+amazon,"BFS-Dist, NetSimile, RW-Dist",3,0.016
+amazon,"BFS-Dist, RW, RWR-Dist",3,0.016
+amazon,"BFS-Dist, RW, d-RW-Dist",3,0.016
+amazon,"BFS-Dist, RWR, d-RW-Dist",3,0.016
+amazon,"BFS-Dist, Transitivity, d-RW-Dist",3,0.016
+amazon,"AB, BFS-Dist, Transitivity",3,0.015
+amazon,"AB, NetSimile, RW",3,0.015
+amazon,"AB, RWR, RWR-Dist",3,0.015
+amazon,"BFS-Dist, RW, RW-Dist",3,0.015
+amazon,"BFS-Dist, RWR-Dist, d-RW-Dist",3,0.015
+amazon,"NetSimile, RW, Transitivity",3,0.015
+amazon,"AB, NetSimile, RW-Dist",3,0.014
+amazon,"BFS-Dist, NetSimile, RWR",3,0.014
+amazon,"BFS-Dist, NetSimile, RWR-Dist",3,0.014
+amazon,"BFS-Dist, RW-Dist, d-RW-Dist",3,0.014
+amazon,"NetSimile, RWR, d-RW-Dist",3,0.014
+amazon,"BFS-Dist, RW, RWR",3,0.013
+amazon,"RW, RW-Dist, RWR-Dist",3,0.013
+amazon,"RW, RWR, Transitivity",3,0.013
+amazon,"RW, RWR, d-RW-Dist",3,0.013
+amazon,"RW-Dist, RWR, Transitivity",3,0.013
+amazon,"BFS-Dist, RWR-Dist, Transitivity",3,0.012
+amazon,"RW, RW-Dist, Transitivity",3,0.012
+amazon,"RWR, RWR-Dist, Transitivity",3,0.011
+amazon,"AB, NetSimile, Transitivity",3,0.01
+amazon,"AB, RWR-Dist, Transitivity",3,0.01
+amazon,"AB, Transitivity, d-RW-Dist",3,0.01
+amazon,"RW-Dist, RWR-Dist, Transitivity",3,0.01
+amazon,"RWR, Transitivity, d-RW-Dist",3,0.01
+amazon,"BFS-Dist, NetSimile, d-RW-Dist",3,0.009
+amazon,"BFS-Dist, RW-Dist, RWR-Dist",3,0.009
+amazon,"AB, BFS-Dist, d-RW-Dist",3,0.008
+amazon,"RW, RW-Dist, RWR",3,0.007
+amazon,"AB, BFS-Dist, RWR",3,0.005
+amazon,"BFS, Degree, NetSimile-Dist, NetSimileSVM",4,0.416
+amazon,"Degree, Eigenvalues, IMKnown, NetSimileSVM",4,0.069
+amazon,"NetSimile, RW, Transitivity, d-RW-Dist",4,0.016
+amazon,"RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",4,0.016
+amazon,"AB, BFS-Dist, RW, RW-Dist",4,0.015
+amazon,"AB, RW-Dist, RWR, RWR-Dist",4,0.014
+amazon,"BFS, Eigenvalues, NetSimile-Dist, NetSimileSVM",4,0.013
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist",4,0.013
+amazon,"BFS-Dist, NetSimile, RW-Dist, RWR-Dist",4,0.012
+amazon,"RW, RWR-Dist, Transitivity, d-RW-Dist",4,0.012
+amazon,"AB, RW, RWR, d-RW-Dist",4,0.011
+amazon,"AB, RW-Dist, Transitivity, d-RW-Dist",4,0.011
+amazon,"BFS-Dist, NetSimile, RW, d-RW-Dist",4,0.011
+amazon,"BFS-Dist, NetSimile, RW-Dist, RWR",4,0.011
+amazon,"BFS-Dist, NetSimile, RW-Dist, Transitivity",4,0.011
+amazon,"BFS-Dist, RW, RWR, d-RW-Dist",4,0.011
+amazon,"RW, RWR, RWR-Dist, d-RW-Dist",4,0.011
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist",4,0.01
+amazon,"AB, NetSimile, RW, RWR-Dist",4,0.01
+amazon,"AB, NetSimile, RW-Dist, RWR-Dist",4,0.01
+amazon,"AB, NetSimile, Transitivity, d-RW-Dist",4,0.01
+amazon,"AB, RWR, Transitivity, d-RW-Dist",4,0.01
+amazon,"BFS-Dist, NetSimile, RW, RWR",4,0.01
+amazon,"NetSimile, RW, RWR, Transitivity",4,0.01
+amazon,"NetSimile, RW, RWR-Dist, Transitivity",4,0.01
+amazon,"NetSimile, RWR-Dist, Transitivity, d-RW-Dist",4,0.01
+amazon,"AB, BFS-Dist, RWR, Transitivity",4,0.009
+amazon,"AB, RW, RWR, Transitivity",4,0.009
+amazon,"AB, RW-Dist, RWR-Dist, d-RW-Dist",4,0.009
+amazon,"BFS-Dist, NetSimile, RWR, RWR-Dist",4,0.009
+amazon,"BFS-Dist, RW, RW-Dist, RWR",4,0.009
+amazon,"BFS-Dist, RW, RWR-Dist, d-RW-Dist",4,0.009
+amazon,"BFS-Dist, RW-Dist, RWR, Transitivity",4,0.009
+amazon,"BFS-Dist, RW-Dist, RWR, d-RW-Dist",4,0.009
+amazon,"NetSimile, RW, RW-Dist, d-RW-Dist",4,0.009
+amazon,"NetSimile, RW-Dist, RWR-Dist, Transitivity",4,0.009
+amazon,"RW, RWR, Transitivity, d-RW-Dist",4,0.009
+amazon,"RW-Dist, RWR, RWR-Dist, d-RW-Dist",4,0.009
+amazon,"AB, BFS-Dist, NetSimile, RW",4,0.008
+amazon,"AB, BFS-Dist, RW, RWR",4,0.008
+amazon,"AB, BFS-Dist, RW-Dist, Transitivity",4,0.008
+amazon,"AB, NetSimile, RW-Dist, RWR",4,0.008
+amazon,"AB, NetSimile, RW-Dist, Transitivity",4,0.008
+amazon,"AB, NetSimile, RW-Dist, d-RW-Dist",4,0.008
+amazon,"AB, NetSimile, RWR, d-RW-Dist",4,0.008
+amazon,"AB, RW, RWR-Dist, Transitivity",4,0.008
+amazon,"AB, RW-Dist, RWR, Transitivity",4,0.008
+amazon,"BFS-Dist, NetSimile, RWR, Transitivity",4,0.008
+amazon,"BFS-Dist, RW, RW-Dist, Transitivity",4,0.008
+amazon,"BFS-Dist, RW, RWR, RWR-Dist",4,0.008
+amazon,"BFS-Dist, RW, RWR, Transitivity",4,0.008
+amazon,"BFS-Dist, RW-Dist, RWR, RWR-Dist",4,0.008
+amazon,"BFS-Dist, RW-Dist, Transitivity, d-RW-Dist",4,0.008
+amazon,"BFS-Dist, RWR, RWR-Dist, d-RW-Dist",4,0.008
+amazon,"NetSimile, RW, RWR-Dist, d-RW-Dist",4,0.008
+amazon,"RW, RWR, RWR-Dist, Transitivity",4,0.008
+amazon,"RWR, RWR-Dist, Transitivity, d-RW-Dist",4,0.008
+amazon,"AB, BFS-Dist, NetSimile, Transitivity",4,0.007
+amazon,"AB, BFS-Dist, RW, RWR-Dist",4,0.007
+amazon,"AB, BFS-Dist, RW, d-RW-Dist",4,0.007
+amazon,"AB, BFS-Dist, RW-Dist, RWR",4,0.007
+amazon,"AB, BFS-Dist, RW-Dist, RWR-Dist",4,0.007
+amazon,"AB, BFS-Dist, RW-Dist, d-RW-Dist",4,0.007
+amazon,"AB, BFS-Dist, RWR-Dist, Transitivity",4,0.007
+amazon,"AB, NetSimile, RW, d-RW-Dist",4,0.007
+amazon,"AB, NetSimile, RWR, RWR-Dist",4,0.007
+amazon,"AB, NetSimile, RWR-Dist, Transitivity",4,0.007
+amazon,"AB, RW, RW-Dist, RWR",4,0.007
+amazon,"AB, RW, RW-Dist, RWR-Dist",4,0.007
+amazon,"AB, RW, RW-Dist, d-RW-Dist",4,0.007
+amazon,"AB, RW, RWR, RWR-Dist",4,0.007
+amazon,"AB, RWR, RWR-Dist, d-RW-Dist",4,0.007
+amazon,"BFS-Dist, NetSimile, RW, RWR-Dist",4,0.007
+amazon,"BFS-Dist, NetSimile, RW, Transitivity",4,0.007
+amazon,"BFS-Dist, NetSimile, RWR-Dist, Transitivity",4,0.007
+amazon,"BFS-Dist, NetSimile, RWR-Dist, d-RW-Dist",4,0.007
+amazon,"BFS-Dist, RW, Transitivity, d-RW-Dist",4,0.007
+amazon,"BFS-Dist, RW-Dist, RWR-Dist, Transitivity",4,0.007
+amazon,"BFS-Dist, RWR, RWR-Dist, Transitivity",4,0.007
+amazon,"NetSimile, RW-Dist, RWR, Transitivity",4,0.007
+amazon,"NetSimile, RW-Dist, RWR, d-RW-Dist",4,0.007
+amazon,"NetSimile, RW-Dist, RWR-Dist, d-RW-Dist",4,0.007
+amazon,"RW, RW-Dist, RWR, RWR-Dist",4,0.007
+amazon,"RW, RW-Dist, RWR, d-RW-Dist",4,0.007
+amazon,"AB, BFS-Dist, NetSimile, d-RW-Dist",4,0.006
+amazon,"AB, BFS-Dist, RW, Transitivity",4,0.006
+amazon,"AB, NetSimile, RW, RW-Dist",4,0.006
+amazon,"AB, NetSimile, RW, RWR",4,0.006
+amazon,"AB, NetSimile, RWR-Dist, d-RW-Dist",4,0.006
+amazon,"BFS-Dist, NetSimile, RWR, d-RW-Dist",4,0.006
+amazon,"BFS-Dist, RW, RWR-Dist, Transitivity",4,0.006
+amazon,"BFS-Dist, RW-Dist, RWR-Dist, d-RW-Dist",4,0.006
+amazon,"NetSimile, RW-Dist, RWR, RWR-Dist",4,0.006
+amazon,"RW, RW-Dist, RWR-Dist, Transitivity",4,0.006
+amazon,"RW, RW-Dist, RWR-Dist, d-RW-Dist",4,0.006
+amazon,"AB, BFS-Dist, NetSimile, RWR",4,0.005
+amazon,"AB, BFS-Dist, RWR-Dist, d-RW-Dist",4,0.005
+amazon,"AB, RW, RW-Dist, Transitivity",4,0.005
+amazon,"AB, RW, Transitivity, d-RW-Dist",4,0.005
+amazon,"AB, RW-Dist, RWR-Dist, Transitivity",4,0.005
+amazon,"BFS-Dist, NetSimile, Transitivity, d-RW-Dist",4,0.005
+amazon,"BFS-Dist, RWR, Transitivity, d-RW-Dist",4,0.005
+amazon,"BFS-Dist, RWR-Dist, Transitivity, d-RW-Dist",4,0.005
+amazon,"NetSimile, RW, RWR, RWR-Dist",4,0.005
+amazon,"NetSimile, RW, RWR, d-RW-Dist",4,0.005
+amazon,"NetSimile, RW-Dist, Transitivity, d-RW-Dist",4,0.005
+amazon,"NetSimile, RWR, RWR-Dist, d-RW-Dist",4,0.005
+amazon,"RW, RW-Dist, Transitivity, d-RW-Dist",4,0.005
+amazon,"RW-Dist, RWR, RWR-Dist, Transitivity",4,0.005
+amazon,"RW-Dist, RWR, Transitivity, d-RW-Dist",4,0.005
+amazon,"AB, BFS-Dist, NetSimile, RWR-Dist",4,0.004
+amazon,"AB, BFS-Dist, RWR, RWR-Dist",4,0.004
+amazon,"AB, BFS-Dist, RWR, d-RW-Dist",4,0.004
+amazon,"AB, BFS-Dist, Transitivity, d-RW-Dist",4,0.004
+amazon,"AB, NetSimile, RW, Transitivity",4,0.004
+amazon,"AB, NetSimile, RWR, Transitivity",4,0.004
+amazon,"AB, RW, RWR-Dist, d-RW-Dist",4,0.004
+amazon,"AB, RW-Dist, RWR, d-RW-Dist",4,0.004
+amazon,"AB, RWR, RWR-Dist, Transitivity",4,0.004
+amazon,"BFS-Dist, NetSimile, RW-Dist, d-RW-Dist",4,0.004
+amazon,"BFS-Dist, RW, RW-Dist, RWR-Dist",4,0.004
+amazon,"BFS-Dist, RW, RW-Dist, d-RW-Dist",4,0.004
+amazon,"NetSimile, RW, RW-Dist, RWR-Dist",4,0.004
+amazon,"NetSimile, RW, RW-Dist, Transitivity",4,0.004
+amazon,"NetSimile, RWR, RWR-Dist, Transitivity",4,0.004
+amazon,"NetSimile, RWR, Transitivity, d-RW-Dist",4,0.004
+amazon,"RW, RW-Dist, RWR, Transitivity",4,0.003
+amazon,"NetSimile, RW, RW-Dist, RWR",4,0.002
+amazon,"BFS, Degree, Eigenvalues, NetSimile-Dist, NetSimileSVM",5,0.046
+amazon,"AB, RW, RWR-Dist, Transitivity, d-RW-Dist",5,0.013
+amazon,"AB, NetSimile, RW-Dist, RWR-Dist, d-RW-Dist",5,0.011
+amazon,"AB, BFS-Dist, NetSimile, RWR-Dist, d-RW-Dist",5,0.01
+amazon,"AB, NetSimile, RW, RWR-Dist, d-RW-Dist",5,0.01
+amazon,"AB, NetSimile, RW-Dist, RWR, RWR-Dist",5,0.01
+amazon,"BFS-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",5,0.01
+amazon,"AB, BFS-Dist, RW-Dist, RWR, Transitivity",5,0.009
+amazon,"AB, RW, RW-Dist, RWR, d-RW-Dist",5,0.009
+amazon,"AB, RW, RWR, RWR-Dist, d-RW-Dist",5,0.009
+amazon,"BFS-Dist, NetSimile, RW-Dist, RWR-Dist, Transitivity",5,0.009
+amazon,"AB, RW, RWR, Transitivity, d-RW-Dist",5,0.008
+amazon,"AB, RWR, RWR-Dist, Transitivity, d-RW-Dist",5,0.008
+amazon,"BFS-Dist, RW, RW-Dist, RWR, d-RW-Dist",5,0.008
+amazon,"NetSimile, RWR, RWR-Dist, Transitivity, d-RW-Dist",5,0.008
+amazon,"AB, BFS-Dist, RW, RW-Dist, Transitivity",5,0.007
+amazon,"AB, BFS-Dist, RW-Dist, Transitivity, d-RW-Dist",5,0.007
+amazon,"AB, NetSimile, RW, RWR, RWR-Dist",5,0.007
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, RWR-Dist",5,0.007
+amazon,"BFS-Dist, NetSimile, RW, RWR, RWR-Dist",5,0.007
+amazon,"BFS-Dist, NetSimile, RW, RWR, d-RW-Dist",5,0.007
+amazon,"BFS-Dist, NetSimile, RW, Transitivity, d-RW-Dist",5,0.007
+amazon,"BFS-Dist, NetSimile, RW-Dist, RWR-Dist, d-RW-Dist",5,0.007
+amazon,"BFS-Dist, NetSimile, RWR, RWR-Dist, Transitivity",5,0.007
+amazon,"BFS-Dist, RW, RWR, RWR-Dist, d-RW-Dist",5,0.007
+amazon,"NetSimile, RW, RW-Dist, RWR-Dist, d-RW-Dist",5,0.007
+amazon,"NetSimile, RW, RWR-Dist, Transitivity, d-RW-Dist",5,0.007
+amazon,"AB, BFS-Dist, NetSimile, RW, RWR",5,0.006
+amazon,"AB, BFS-Dist, NetSimile, RW, Transitivity",5,0.006
+amazon,"AB, BFS-Dist, NetSimile, RW, d-RW-Dist",5,0.006
+amazon,"AB, BFS-Dist, NetSimile, Transitivity, d-RW-Dist",5,0.006
+amazon,"AB, BFS-Dist, RW-Dist, RWR, RWR-Dist",5,0.006
+amazon,"AB, BFS-Dist, RW-Dist, RWR, d-RW-Dist",5,0.006
+amazon,"AB, NetSimile, RW-Dist, RWR, Transitivity",5,0.006
+amazon,"AB, RW, RW-Dist, RWR, RWR-Dist",5,0.006
+amazon,"AB, RW, RW-Dist, RWR-Dist, Transitivity",5,0.006
+amazon,"AB, RW, RW-Dist, RWR-Dist, d-RW-Dist",5,0.006
+amazon,"AB, RW, RW-Dist, Transitivity, d-RW-Dist",5,0.006
+amazon,"BFS-Dist, NetSimile, RW-Dist, Transitivity, d-RW-Dist",5,0.006
+amazon,"NetSimile, RW-Dist, RWR, RWR-Dist, d-RW-Dist",5,0.006
+amazon,"NetSimile, RW-Dist, RWR, Transitivity, d-RW-Dist",5,0.006
+amazon,"RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",5,0.006
+amazon,"AB, BFS-Dist, NetSimile, RW, RWR-Dist",5,0.005
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, RWR-Dist",5,0.005
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, d-RW-Dist",5,0.005
+amazon,"AB, BFS-Dist, RW, RW-Dist, RWR",5,0.005
+amazon,"AB, BFS-Dist, RW, RW-Dist, d-RW-Dist",5,0.005
+amazon,"AB, BFS-Dist, RW, RWR-Dist, Transitivity",5,0.005
+amazon,"AB, BFS-Dist, RW, RWR-Dist, d-RW-Dist",5,0.005
+amazon,"AB, BFS-Dist, RW-Dist, RWR-Dist, d-RW-Dist",5,0.005
+amazon,"AB, BFS-Dist, RWR, RWR-Dist, Transitivity",5,0.005
+amazon,"AB, NetSimile, RW, RW-Dist, RWR",5,0.005
+amazon,"AB, NetSimile, RW, RW-Dist, d-RW-Dist",5,0.005
+amazon,"AB, NetSimile, RWR, RWR-Dist, d-RW-Dist",5,0.005
+amazon,"AB, RW, RWR, RWR-Dist, Transitivity",5,0.005
+amazon,"AB, RW-Dist, RWR, RWR-Dist, Transitivity",5,0.005
+amazon,"AB, RW-Dist, RWR, Transitivity, d-RW-Dist",5,0.005
+amazon,"AB, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",5,0.005
+amazon,"BFS-Dist, NetSimile, RWR-Dist, Transitivity, d-RW-Dist",5,0.005
+amazon,"BFS-Dist, RW, RW-Dist, RWR-Dist, Transitivity",5,0.005
+amazon,"BFS-Dist, RW, RWR, RWR-Dist, Transitivity",5,0.005
+amazon,"BFS-Dist, RW, RWR, Transitivity, d-RW-Dist",5,0.005
+amazon,"BFS-Dist, RW-Dist, RWR, RWR-Dist, d-RW-Dist",5,0.005
+amazon,"BFS-Dist, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",5,0.005
+amazon,"NetSimile, RW, RW-Dist, RWR, d-RW-Dist",5,0.005
+amazon,"NetSimile, RW, RW-Dist, Transitivity, d-RW-Dist",5,0.005
+amazon,"NetSimile, RW, RWR, RWR-Dist, Transitivity",5,0.005
+amazon,"NetSimile, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",5,0.005
+amazon,"RW, RWR, RWR-Dist, Transitivity, d-RW-Dist",5,0.005
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist",5,0.004
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, RWR",5,0.004
+amazon,"AB, BFS-Dist, NetSimile, RWR, d-RW-Dist",5,0.004
+amazon,"AB, BFS-Dist, RW, RWR, Transitivity",5,0.004
+amazon,"AB, BFS-Dist, RWR, RWR-Dist, d-RW-Dist",5,0.004
+amazon,"AB, NetSimile, RW, RW-Dist, RWR-Dist",5,0.004
+amazon,"AB, NetSimile, RW, RW-Dist, Transitivity",5,0.004
+amazon,"AB, NetSimile, RW, RWR, Transitivity",5,0.004
+amazon,"AB, NetSimile, RW, RWR, d-RW-Dist",5,0.004
+amazon,"AB, NetSimile, RW, Transitivity, d-RW-Dist",5,0.004
+amazon,"AB, NetSimile, RW-Dist, RWR, d-RW-Dist",5,0.004
+amazon,"AB, NetSimile, RW-Dist, RWR-Dist, Transitivity",5,0.004
+amazon,"AB, NetSimile, RW-Dist, Transitivity, d-RW-Dist",5,0.004
+amazon,"AB, NetSimile, RWR, RWR-Dist, Transitivity",5,0.004
+amazon,"AB, RW, RW-Dist, RWR, Transitivity",5,0.004
+amazon,"BFS-Dist, NetSimile, RW, RWR-Dist, Transitivity",5,0.004
+amazon,"BFS-Dist, NetSimile, RW-Dist, RWR, Transitivity",5,0.004
+amazon,"BFS-Dist, NetSimile, RWR, Transitivity, d-RW-Dist",5,0.004
+amazon,"BFS-Dist, RW, RW-Dist, RWR, Transitivity",5,0.004
+amazon,"BFS-Dist, RW, RW-Dist, Transitivity, d-RW-Dist",5,0.004
+amazon,"NetSimile, RW, RWR, RWR-Dist, d-RW-Dist",5,0.004
+amazon,"RW, RW-Dist, RWR, Transitivity, d-RW-Dist",5,0.004
+amazon,"RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",5,0.004
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, Transitivity",5,0.003
+amazon,"AB, BFS-Dist, NetSimile, RWR, RWR-Dist",5,0.003
+amazon,"AB, BFS-Dist, NetSimile, RWR, Transitivity",5,0.003
+amazon,"AB, BFS-Dist, NetSimile, RWR-Dist, Transitivity",5,0.003
+amazon,"AB, BFS-Dist, RW, RW-Dist, RWR-Dist",5,0.003
+amazon,"AB, BFS-Dist, RW, RWR, d-RW-Dist",5,0.003
+amazon,"AB, BFS-Dist, RW, Transitivity, d-RW-Dist",5,0.003
+amazon,"AB, BFS-Dist, RW-Dist, RWR-Dist, Transitivity",5,0.003
+amazon,"AB, NetSimile, RW, RWR-Dist, Transitivity",5,0.003
+amazon,"AB, NetSimile, RWR, Transitivity, d-RW-Dist",5,0.003
+amazon,"AB, NetSimile, RWR-Dist, Transitivity, d-RW-Dist",5,0.003
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, RWR",5,0.003
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, Transitivity",5,0.003
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, d-RW-Dist",5,0.003
+amazon,"BFS-Dist, NetSimile, RW-Dist, RWR, d-RW-Dist",5,0.003
+amazon,"BFS-Dist, RW, RW-Dist, RWR, RWR-Dist",5,0.003
+amazon,"BFS-Dist, RW, RWR-Dist, Transitivity, d-RW-Dist",5,0.003
+amazon,"NetSimile, RW, RW-Dist, RWR, RWR-Dist",5,0.003
+amazon,"NetSimile, RW, RW-Dist, RWR, Transitivity",5,0.003
+amazon,"NetSimile, RW, RW-Dist, RWR-Dist, Transitivity",5,0.003
+amazon,"NetSimile, RW, RWR, Transitivity, d-RW-Dist",5,0.003
+amazon,"RW, RW-Dist, RWR, RWR-Dist, Transitivity",5,0.003
+amazon,"AB, BFS-Dist, RW, RWR, RWR-Dist",5,0.002
+amazon,"AB, BFS-Dist, RWR, Transitivity, d-RW-Dist",5,0.002
+amazon,"AB, BFS-Dist, RWR-Dist, Transitivity, d-RW-Dist",5,0.002
+amazon,"BFS-Dist, NetSimile, RW, RWR, Transitivity",5,0.002
+amazon,"BFS-Dist, NetSimile, RW, RWR-Dist, d-RW-Dist",5,0.002
+amazon,"BFS-Dist, RW-Dist, RWR, RWR-Dist, Transitivity",5,0.002
+amazon,"BFS-Dist, RW-Dist, RWR, Transitivity, d-RW-Dist",5,0.002
+amazon,"RW, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",5,0.002
+amazon,"AB, RW-Dist, RWR, RWR-Dist, d-RW-Dist",5,0.001
+amazon,"BFS-Dist, NetSimile, RW-Dist, RWR, RWR-Dist",5,0.001
+amazon,"BFS-Dist, NetSimile, RWR, RWR-Dist, d-RW-Dist",5,0.001
+amazon,"BFS-Dist, RW, RW-Dist, RWR-Dist, d-RW-Dist",5,0.001
+amazon,"NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity",5,0.001
+amazon,"BFS, Degree, Eigenvalues, IMKnown, NetSimile-Dist, NetSimileSVM",6,0.01
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, Transitivity, d-RW-Dist",6,0.01
+amazon,"AB, NetSimile, RW, RW-Dist, RWR-Dist, d-RW-Dist",6,0.009
+amazon,"AB-Dist, Degree, Density, Eigenvalues, LBD, NetSimileSVM",6,0.009
+amazon,"BFS-Dist, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",6,0.009
+amazon,"NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity",6,0.009
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, d-RW-Dist",6,0.008
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, RWR-Dist, d-RW-Dist",6,0.008
+amazon,"AB, BFS-Dist, RW-Dist, RWR, Transitivity, d-RW-Dist",6,0.008
+amazon,"BFS-Dist, NetSimile, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",6,0.008
+amazon,"RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",6,0.008
+amazon,"AB, BFS-Dist, NetSimile, RW, RWR-Dist, d-RW-Dist",6,0.007
+amazon,"AB, BFS-Dist, NetSimile, RWR-Dist, Transitivity, d-RW-Dist",6,0.007
+amazon,"AB, BFS-Dist, RW, RW-Dist, Transitivity, d-RW-Dist",6,0.007
+amazon,"AB, BFS-Dist, RW-Dist, RWR, RWR-Dist, d-RW-Dist",6,0.007
+amazon,"AB, NetSimile, RW, RW-Dist, RWR, RWR-Dist",6,0.007
+amazon,"AB, NetSimile, RW, RW-Dist, RWR, d-RW-Dist",6,0.007
+amazon,"AB, NetSimile, RW, RW-Dist, RWR-Dist, Transitivity",6,0.007
+amazon,"AB, NetSimile, RW, RWR, RWR-Dist, Transitivity",6,0.007
+amazon,"AB, NetSimile, RW, RWR, RWR-Dist, d-RW-Dist",6,0.007
+amazon,"AB, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",6,0.007
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, RWR-Dist, d-RW-Dist",6,0.007
+amazon,"BFS-Dist, NetSimile, RW, RWR, RWR-Dist, Transitivity",6,0.007
+amazon,"BFS-Dist, NetSimile, RW, RWR, RWR-Dist, d-RW-Dist",6,0.007
+amazon,"AB, BFS-Dist, NetSimile, RW, Transitivity, d-RW-Dist",6,0.006
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, RWR, Transitivity",6,0.006
+amazon,"AB, BFS-Dist, RW, RW-Dist, RWR, RWR-Dist",6,0.006
+amazon,"AB, BFS-Dist, RW, RW-Dist, RWR-Dist, d-RW-Dist",6,0.006
+amazon,"AB, BFS-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",6,0.006
+amazon,"AB, NetSimile, RW, RW-Dist, Transitivity, d-RW-Dist",6,0.006
+amazon,"AB, NetSimile, RW-Dist, RWR, Transitivity, d-RW-Dist",6,0.006
+amazon,"AB, NetSimile, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",6,0.006
+amazon,"AB, RW, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",6,0.006
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, RWR, Transitivity",6,0.006
+amazon,"BFS-Dist, NetSimile, RW, RWR-Dist, Transitivity, d-RW-Dist",6,0.006
+amazon,"BFS-Dist, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity",6,0.006
+amazon,"BFS-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity",6,0.006
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, RWR",6,0.005
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, RWR, d-RW-Dist",6,0.005
+amazon,"AB, BFS-Dist, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",6,0.005
+amazon,"AB, NetSimile, RW-Dist, RWR, RWR-Dist, d-RW-Dist",6,0.005
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, RWR, d-RW-Dist",6,0.005
+amazon,"BFS-Dist, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",6,0.005
+amazon,"NetSimile, RW, RWR, RWR-Dist, Transitivity, d-RW-Dist",6,0.005
+amazon,"AB, BFS-Dist, NetSimile, RW, RWR, RWR-Dist",6,0.004
+amazon,"AB, BFS-Dist, RW, RW-Dist, RWR, Transitivity",6,0.004
+amazon,"AB, BFS-Dist, RW, RW-Dist, RWR-Dist, Transitivity",6,0.004
+amazon,"AB, BFS-Dist, RW, RWR, RWR-Dist, Transitivity",6,0.004
+amazon,"AB, BFS-Dist, RW, RWR, RWR-Dist, d-RW-Dist",6,0.004
+amazon,"AB, BFS-Dist, RW, RWR-Dist, Transitivity, d-RW-Dist",6,0.004
+amazon,"AB, NetSimile, RW, RWR, Transitivity, d-RW-Dist",6,0.004
+amazon,"AB, NetSimile, RW, RWR-Dist, Transitivity, d-RW-Dist",6,0.004
+amazon,"AB, RW, RWR, RWR-Dist, Transitivity, d-RW-Dist",6,0.004
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, RWR, RWR-Dist",6,0.004
+amazon,"BFS-Dist, NetSimile, RW-Dist, RWR, RWR-Dist, d-RW-Dist",6,0.004
+amazon,"BFS-Dist, NetSimile, RW-Dist, RWR, Transitivity, d-RW-Dist",6,0.004
+amazon,"BFS-Dist, RW, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",6,0.004
+amazon,"BFS-Dist, RW, RWR, RWR-Dist, Transitivity, d-RW-Dist",6,0.004
+amazon,"NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",6,0.004
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, RWR-Dist",6,0.003
+amazon,"AB, BFS-Dist, NetSimile, RW, RWR, d-RW-Dist",6,0.003
+amazon,"AB, BFS-Dist, NetSimile, RW, RWR-Dist, Transitivity",6,0.003
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, RWR, RWR-Dist",6,0.003
+amazon,"AB, BFS-Dist, RW-Dist, RWR, RWR-Dist, Transitivity",6,0.003
+amazon,"AB, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity",6,0.003
+amazon,"AB, NetSimile, RWR, RWR-Dist, Transitivity, d-RW-Dist",6,0.003
+amazon,"AB, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",6,0.003
+amazon,"AB, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",6,0.003
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, RWR-Dist, Transitivity",6,0.003
+amazon,"BFS-Dist, NetSimile, RW, RWR, Transitivity, d-RW-Dist",6,0.003
+amazon,"BFS-Dist, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",6,0.003
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, Transitivity",6,0.002
+amazon,"AB, BFS-Dist, NetSimile, RW, RWR, Transitivity",6,0.002
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, RWR-Dist, Transitivity",6,0.002
+amazon,"AB, BFS-Dist, NetSimile, RWR, RWR-Dist, Transitivity",6,0.002
+amazon,"AB, BFS-Dist, NetSimile, RWR, RWR-Dist, d-RW-Dist",6,0.002
+amazon,"AB, BFS-Dist, RW, RWR, Transitivity, d-RW-Dist",6,0.002
+amazon,"AB, NetSimile, RW, RW-Dist, RWR, Transitivity",6,0.002
+amazon,"BFS-Dist, NetSimile, RWR, RWR-Dist, Transitivity, d-RW-Dist",6,0.002
+amazon,"NetSimile, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",6,0.002
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, Transitivity, d-RW-Dist",6,0.001
+amazon,"AB, BFS-Dist, NetSimile, RWR, Transitivity, d-RW-Dist",6,0.001
+amazon,"AB, BFS-Dist, RW, RW-Dist, RWR, d-RW-Dist",6,0.001
+amazon,"NetSimile, RW, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",6,0.001
+amazon,"AB, BFS-Dist, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",7,0.016
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, RWR, d-RW-Dist",7,0.015
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity",7,0.015
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",7,0.013
+amazon,"BFS-Dist, NetSimile, RW, RWR, RWR-Dist, Transitivity, d-RW-Dist",7,0.013
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",7,0.012
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",7,0.012
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity",7,0.011
+amazon,"AB, BFS-Dist, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",7,0.011
+amazon,"AB, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity",7,0.011
+amazon,"AB, NetSimile, RW, RWR, RWR-Dist, Transitivity, d-RW-Dist",7,0.011
+amazon,"AB-Dist, Degree, Density, Eigenvalues, IMKnown, LBD, NetSimileSVM",7,0.011
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, RWR-Dist, Transitivity",7,0.01
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, RWR-Dist, d-RW-Dist",7,0.01
+amazon,"BFS-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",7,0.01
+amazon,"NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",7,0.01
+amazon,"AB, NetSimile, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",7,0.009
+amazon,"AB, NetSimile, RW, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",7,0.009
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, Transitivity, d-RW-Dist",7,0.008
+amazon,"AB, BFS-Dist, RW, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",7,0.008
+amazon,"AB, BFS-Dist, RW, RWR, RWR-Dist, Transitivity, d-RW-Dist",7,0.008
+amazon,"AB, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",7,0.008
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",7,0.008
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, RWR, RWR-Dist",7,0.007
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, RWR, Transitivity",7,0.007
+amazon,"AB, BFS-Dist, NetSimile, RW, RWR, RWR-Dist, Transitivity",7,0.007
+amazon,"AB, BFS-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity",7,0.007
+amazon,"BFS-Dist, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",7,0.007
+amazon,"AB, NetSimile, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",7,0.006
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, RWR, RWR-Dist, d-RW-Dist",7,0.005
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, RWR, Transitivity, d-RW-Dist",7,0.005
+amazon,"AB, BFS-Dist, NetSimile, RWR, RWR-Dist, Transitivity, d-RW-Dist",7,0.005
+amazon,"AB, BFS-Dist, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",7,0.005
+amazon,"AB, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",7,0.005
+amazon,"AB, BFS-Dist, NetSimile, RW, RWR, Transitivity, d-RW-Dist",7,0.004
+amazon,"AB, BFS-Dist, NetSimile, RW, RWR-Dist, Transitivity, d-RW-Dist",7,0.004
+amazon,"AB, BFS-Dist, NetSimile, RW, RWR, RWR-Dist, d-RW-Dist",7,0.003
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",8,0.039
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",8,0.036
+amazon,"AB, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",8,0.035
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity",8,0.029
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",8,0.027
+amazon,"AB, BFS-Dist, NetSimile, RW, RWR, RWR-Dist, Transitivity, d-RW-Dist",8,0.026
+amazon,"BFS-Dist, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",8,0.025
+amazon,"AB, BFS-Dist, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",8,0.023
+amazon,"AB, BFS-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",8,0.023
+amazon,"AB-Dist, BFS, Degree, Density, Eigenvalues, LBD, NetSimile-Dist, NetSimileSVM",8,0.009
+amazon,"AB, BFS-Dist, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",9,1.0
+amazon,"AB-Dist, BFS, Degree, Density, Eigenvalues, IMKnown, LBD, NetSimile-Dist, NetSimileSVM",9,0.003
+amazon,"AB, BFS-Dist, IMIn&Known, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",10,0.356
+amazon,"AB, BFS-Dist, Eigenvalues, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",10,0.294
+amazon,"AB, BFS, BFS-Dist, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",11,0.35
+amazon,"AB, BFS-Dist, IMIn&Known, IMKnown, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",11,0.046
+amazon,"AB, BFS-Dist, IMIn, IMIn&Known, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",11,0.004
+amazon,"AB, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",12,0.416
+amazon,"AB, BFS, BFS-Dist, IMIn&Known, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",12,0.138
+amazon,"AB, BFS, BFS-Dist, Eigenvalues, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",12,0.081
+amazon,"AB, BFS-Dist, IMIn, IMIn&Known, IMKnown, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",12,0.017
+amazon,"AB, BFS, BFS-Dist, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",13,0.12
+amazon,"AB, BFS, BFS-Dist, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",13,0.055
+amazon,"AB, BFS, BFS-Dist, Degree, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",13,0.038
+amazon,"AB, BFS, BFS-Dist, IMIn, IMIn&Known, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",13,0.036
+amazon,"AB, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",13,0.006
+amazon,"AB, BFS, BFS-Dist, Degree, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",14,0.162
+amazon,"AB, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",14,0.134
+amazon,"AB, BFS, BFS-Dist, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",14,0.021
+amazon,"AB, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",15,0.064
+amazon,"AB, BFS, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",16,0.844
+amazon,"AB, BFS, BFS-Dist, Degree, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",17,0.535
+amazon,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",17,0.037
+amazon,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",19,0.396
+dblp,"AB, RW",2,1.0
+dblp,"Density, LBD",2,1.0
+dblp,"NetSimile-Dist, NetSimileSVM",2,1.0
+dblp,"IMIn&Known, IMKnown",2,0.239
+dblp,"BFS, IMIn&Known",2,0.237
+dblp,"IMKnown, d-RW-Dist",2,0.226
+dblp,"IMIn&Known, d-RW-Dist",2,0.224
+dblp,"BFS, IMKnown",2,0.21
+dblp,"BFS, d-RW-Dist",2,0.197
+dblp,"NetSimile, RW-Dist",2,0.158
+dblp,"RW-Dist, Transitivity",2,0.146
+dblp,"RW-Dist, RWR",2,0.145
+dblp,"AB-Dist, RWR-Dist",2,0.144
+dblp,"RWR, Transitivity",2,0.14
+dblp,"AB-Dist, Transitivity",2,0.137
+dblp,"AB-Dist, RWR",2,0.136
+dblp,"NetSimile, RWR-Dist",2,0.136
+dblp,"AB-Dist, NetSimile",2,0.133
+dblp,"NetSimile, RWR",2,0.13
+dblp,"RWR, RWR-Dist",2,0.127
+dblp,"RW-Dist, RWR-Dist",2,0.122
+dblp,"AB-Dist, RW-Dist",2,0.121
+dblp,"RWR-Dist, Transitivity",2,0.121
+dblp,"NetSimile, Transitivity",2,0.113
+dblp,"BFS-Dist, IMIn",2,0.096
+dblp,"BFS-Dist, Eigenvalues",2,0.022
+dblp,"Degree, NetSimile-Dist, NetSimileSVM",3,0.739
+dblp,"AB, Eigenvalues, RW",3,0.372
+dblp,"IMIn&Known, IMKnown, d-RW-Dist",3,0.201
+dblp,"BFS, IMIn&Known, IMKnown",3,0.179
+dblp,"BFS, IMIn&Known, d-RW-Dist",3,0.146
+dblp,"BFS, IMKnown, d-RW-Dist",3,0.141
+dblp,"AB-Dist, NetSimile, Transitivity",3,0.062
+dblp,"AB-Dist, RWR, RWR-Dist",3,0.059
+dblp,"NetSimile, RWR-Dist, Transitivity",3,0.053
+dblp,"RW-Dist, RWR, Transitivity",3,0.053
+dblp,"RW-Dist, RWR-Dist, Transitivity",3,0.053
+dblp,"AB-Dist, RW-Dist, RWR-Dist",3,0.052
+dblp,"AB-Dist, RWR, Transitivity",3,0.052
+dblp,"AB-Dist, NetSimile, RW-Dist",3,0.051
+dblp,"AB-Dist, RWR-Dist, Transitivity",3,0.051
+dblp,"NetSimile, RW-Dist, RWR-Dist",3,0.051
+dblp,"NetSimile, RWR, RWR-Dist",3,0.051
+dblp,"AB-Dist, RW-Dist, RWR",3,0.049
+dblp,"AB-Dist, NetSimile, RWR-Dist",3,0.048
+dblp,"NetSimile, RW-Dist, RWR",3,0.048
+dblp,"NetSimile, RW-Dist, Transitivity",3,0.048
+dblp,"RWR, RWR-Dist, Transitivity",3,0.048
+dblp,"NetSimile, RWR, Transitivity",3,0.046
+dblp,"RW-Dist, RWR, RWR-Dist",3,0.043
+dblp,"AB-Dist, NetSimile, RWR",3,0.037
+dblp,"AB-Dist, RW-Dist, Transitivity",3,0.037
+dblp,"BFS, IMIn&Known, IMKnown, d-RW-Dist",4,1.0
+dblp,"AB, NetSimile-Dist, NetSimileSVM, RW",4,0.261
+dblp,"Degree, IMIn, NetSimile-Dist, NetSimileSVM",4,0.1
+dblp,"AB-Dist, NetSimile, RWR, RWR-Dist",4,0.047
+dblp,"AB-Dist, NetSimile, RWR, Transitivity",4,0.046
+dblp,"AB-Dist, NetSimile, RWR-Dist, Transitivity",4,0.046
+dblp,"AB-Dist, NetSimile, RW-Dist, RWR-Dist",4,0.044
+dblp,"AB-Dist, RWR, RWR-Dist, Transitivity",4,0.044
+dblp,"AB-Dist, RW-Dist, RWR, Transitivity",4,0.042
+dblp,"NetSimile, RW-Dist, RWR, Transitivity",4,0.041
+dblp,"AB-Dist, NetSimile, RW-Dist, RWR",4,0.04
+dblp,"NetSimile, RW-Dist, RWR-Dist, Transitivity",4,0.04
+dblp,"NetSimile, RWR, RWR-Dist, Transitivity",4,0.039
+dblp,"AB-Dist, RW-Dist, RWR-Dist, Transitivity",4,0.037
+dblp,"RW-Dist, RWR, RWR-Dist, Transitivity",4,0.036
+dblp,"NetSimile, RW-Dist, RWR, RWR-Dist",4,0.033
+dblp,"AB-Dist, NetSimile, RW-Dist, Transitivity",4,0.031
+dblp,"AB-Dist, RW-Dist, RWR, RWR-Dist",4,0.03
+dblp,"BFS, BFS-Dist, IMIn&Known, IMKnown, d-RW-Dist",5,0.394
+dblp,"BFS, Eigenvalues, IMIn&Known, IMKnown, d-RW-Dist",5,0.292
+dblp,"Degree, Density, LBD, NetSimile-Dist, NetSimileSVM",5,0.248
+dblp,"AB, Degree, NetSimile-Dist, NetSimileSVM, RW",5,0.175
+dblp,"AB-Dist, NetSimile, RW-Dist, RWR, RWR-Dist",5,0.076
+dblp,"AB-Dist, NetSimile, RW-Dist, RWR, Transitivity",5,0.072
+dblp,"AB-Dist, RW-Dist, RWR, RWR-Dist, Transitivity",5,0.072
+dblp,"AB-Dist, NetSimile, RW-Dist, RWR-Dist, Transitivity",5,0.062
+dblp,"NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity",5,0.061
+dblp,"AB-Dist, NetSimile, RWR, RWR-Dist, Transitivity",5,0.06
+dblp,"AB, Eigenvalues, NetSimile-Dist, NetSimileSVM, RW",5,0.044
+dblp,"AB-Dist, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity",6,1.0
+dblp,"BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, d-RW-Dist",6,0.26
+dblp,"AB, Degree, Eigenvalues, NetSimile-Dist, NetSimileSVM, RW",6,0.172
+dblp,"BFS, BFS-Dist, IMIn, IMIn&Known, IMKnown, d-RW-Dist",6,0.119
+dblp,"AB, Degree, Density, LBD, NetSimile-Dist, NetSimileSVM, RW",7,0.175
+dblp,"BFS, BFS-Dist, Eigenvalues, IMIn, IMIn&Known, IMKnown, d-RW-Dist",7,0.154
+dblp,"AB-Dist, BFS-Dist, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity",7,0.021
+dblp,"AB-Dist, Eigenvalues, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity",7,0.019
+dblp,"AB, AB-Dist, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity",8,0.367
+dblp,"AB, Degree, Density, Eigenvalues, LBD, NetSimile-Dist, NetSimileSVM, RW",8,0.172
+dblp,"AB, AB-Dist, Eigenvalues, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity",9,0.166
+dblp,"AB-Dist, BFS, IMIn&Known, IMKnown, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",10,0.314
+dblp,"AB, AB-Dist, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity",10,0.036
+dblp,"AB-Dist, BFS, BFS-Dist, IMIn&Known, IMKnown, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",11,0.26
+dblp,"AB, AB-Dist, Degree, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity",11,0.154
+dblp,"AB-Dist, BFS, Eigenvalues, IMIn&Known, IMKnown, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",11,0.037
+dblp,"AB, AB-Dist, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity",11,0.014
+dblp,"AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",12,0.175
+dblp,"AB-Dist, BFS, BFS-Dist, IMIn, IMIn&Known, IMKnown, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",12,0.172
+dblp,"AB, AB-Dist, Degree, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity",12,0.119
+dblp,"AB, AB-Dist, BFS, Eigenvalues, IMIn&Known, IMKnown, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",13,0.207
+dblp,"AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",13,0.175
+dblp,"AB, AB-Dist, Degree, Density, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity",13,0.154
+dblp,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",14,0.284
+dblp,"AB, AB-Dist, Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity",14,0.119
+dblp,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",15,0.248
+dblp,"AB, AB-Dist, BFS, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",16,0.032
+dblp,"AB, AB-Dist, BFS, BFS-Dist, Degree, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",18,0.122
+dblp,"AB, AB-Dist, BFS, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",18,0.01
+email,"AB, AB-Dist",2,1.0
+email,"BFS, RWR",2,1.0
+email,"Degree, IMIn",2,1.0
+email,"Density, LBD",2,1.0
+email,"NetSimile-Dist, d-RW-Dist",2,1.0
+email,"IMIn&Known, NetSimile",2,0.176
+email,"IMIn&Known, RW-Dist",2,0.173
+email,"RW-Dist, RWR-Dist",2,0.171
+email,"IMKnown, RW-Dist",2,0.168
+email,"IMKnown, NetSimile",2,0.166
+email,"IMKnown, RWR-Dist",2,0.165
+email,"IMIn&Known, IMKnown",2,0.164
+email,"NetSimile, RWR-Dist",2,0.163
+email,"IMIn&Known, RWR-Dist",2,0.162
+email,"NetSimile, RW-Dist",2,0.153
+email,"NetSimile-Dist, NetSimileSVM, d-RW-Dist",3,0.758
+email,"BFS, RW, RWR",3,0.502
+email,"AB, AB-Dist, RW",3,0.498
+email,"Density, LBD, Transitivity",3,0.4
+email,"BFS-Dist, Density, LBD",3,0.393
+email,"AB, AB-Dist, BFS-Dist",3,0.311
+email,"BFS, BFS-Dist, RWR",3,0.296
+email,"IMKnown, NetSimile, RWR-Dist",3,0.093
+email,"IMIn&Known, RW-Dist, RWR-Dist",3,0.092
+email,"IMIn&Known, IMKnown, RWR-Dist",3,0.091
+email,"IMIn&Known, NetSimile, RWR-Dist",3,0.089
+email,"IMIn&Known, NetSimile, RW-Dist",3,0.088
+email,"IMIn&Known, IMKnown, NetSimile",3,0.085
+email,"IMIn&Known, IMKnown, RW-Dist",3,0.084
+email,"IMKnown, RW-Dist, RWR-Dist",3,0.076
+email,"NetSimile, RW-Dist, RWR-Dist",3,0.076
+email,"IMKnown, NetSimile, RW-Dist",3,0.074
+email,"BFS, RWR, Transitivity",3,0.062
+email,"IMKnown, NetSimile, RW-Dist, RWR-Dist",4,0.106
+email,"IMIn&Known, IMKnown, RW-Dist, RWR-Dist",4,0.099
+email,"BFS-Dist, Density, LBD, Transitivity",4,0.098
+email,"IMIn&Known, IMKnown, NetSimile, RWR-Dist",4,0.098
+email,"IMIn&Known, NetSimile, RW-Dist, RWR-Dist",4,0.096
+email,"IMIn&Known, IMKnown, NetSimile, RW-Dist",4,0.092
+email,"BFS, RW, RWR, Transitivity",4,0.082
+email,"AB, AB-Dist, NetSimileSVM, RW",4,0.066
+email,"BFS, NetSimileSVM, RW, RWR",4,0.048
+email,"IMIn&Known, IMKnown, NetSimile, RW-Dist, RWR-Dist",5,1.0
+email,"AB, AB-Dist, BFS-Dist, Density, LBD",5,0.189
+email,"BFS, BFS-Dist, Density, LBD, RWR",5,0.184
+email,"AB, AB-Dist, BFS, RW, RWR",5,0.165
+email,"AB, AB-Dist, NetSimile-Dist, RW, d-RW-Dist",5,0.069
+email,"Eigenvalues, IMIn&Known, IMKnown, NetSimile, RW-Dist, RWR-Dist",6,1.0
+email,"AB, AB-Dist, BFS, BFS-Dist, RW, RWR",6,0.4
+email,"AB, AB-Dist, NetSimile-Dist, NetSimileSVM, RW, d-RW-Dist",6,0.176
+email,"BFS, BFS-Dist, Density, LBD, RWR, Transitivity",6,0.176
+email,"AB, AB-Dist, BFS, NetSimileSVM, RW, RWR",6,0.059
+email,"AB, AB-Dist, BFS-Dist, Density, LBD, Transitivity",6,0.048
+email,"BFS, NetSimile-Dist, NetSimileSVM, RW, RWR, d-RW-Dist",6,0.034
+email,"AB, AB-Dist, BFS-Dist, Density, LBD, RW",6,0.019
+email,"Degree, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile, RW-Dist, RWR-Dist",8,0.685
+email,"AB, AB-Dist, BFS, BFS-Dist, Density, LBD, RW, RWR",8,0.177
+email,"AB, AB-Dist, BFS, NetSimile-Dist, NetSimileSVM, RW, RWR, d-RW-Dist",8,0.054
+email,"Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist, d-RW-Dist",8,0.032
+email,"AB, AB-Dist, BFS, BFS-Dist, Density, LBD, RW, RWR, Transitivity",9,0.551
+email,"Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, RWR-Dist, d-RW-Dist",9,0.283
+email,"AB, AB-Dist, BFS, BFS-Dist, NetSimile-Dist, NetSimileSVM, RW, RWR, d-RW-Dist",9,0.153
+email,"AB, AB-Dist, BFS, BFS-Dist, Density, LBD, NetSimileSVM, RW, RWR, Transitivity",10,0.032
+email,"Degree, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist, d-RW-Dist",10,0.032
+email,"Degree, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, RWR-Dist, d-RW-Dist",11,0.551
+email,"AB, AB-Dist, BFS, BFS-Dist, Density, LBD, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",12,0.417
+lj1,"Degree, Density",2,1.0
+lj1,"IMIn&Known, IMKnown",2,1.0
+lj1,"NetSimile-Dist, RW",2,1.0
+lj1,"RW-Dist, Transitivity",2,0.25
+lj1,"NetSimile, RWR-Dist",2,0.235
+lj1,"RW-Dist, RWR-Dist",2,0.235
+lj1,"NetSimile, Transitivity",2,0.218
+lj1,"NetSimile, RW-Dist",2,0.21
+lj1,"RWR-Dist, Transitivity",2,0.199
+lj1,"AB-Dist, BFS-Dist",2,0.127
+lj1,"BFS, RWR",2,0.125
+lj1,"AB, RWR",2,0.122
+lj1,"BFS, Eigenvalues",2,0.122
+lj1,"AB-Dist, BFS",2,0.119
+lj1,"AB-Dist, Eigenvalues",2,0.117
+lj1,"NetSimileSVM, RWR",2,0.117
+lj1,"AB, NetSimileSVM",2,0.116
+lj1,"BFS-Dist, Eigenvalues",2,0.113
+lj1,"Eigenvalues, NetSimileSVM",2,0.113
+lj1,"AB, BFS",2,0.112
+lj1,"Eigenvalues, RWR",2,0.112
+lj1,"AB, AB-Dist",2,0.111
+lj1,"AB, Eigenvalues",2,0.11
+lj1,"AB-Dist, NetSimileSVM",2,0.108
+lj1,"AB, BFS-Dist",2,0.106
+lj1,"BFS-Dist, RWR",2,0.106
+lj1,"BFS, BFS-Dist",2,0.104
+lj1,"BFS, NetSimileSVM",2,0.104
+lj1,"AB-Dist, RWR",2,0.092
+lj1,"BFS-Dist, NetSimileSVM",2,0.09
+lj1,"Degree, Density, d-RW-Dist",3,0.541
+lj1,"Degree, Density, LBD",3,0.354
+lj1,"NetSimile, RW-Dist, RWR-Dist",3,0.18
+lj1,"NetSimile, RW-Dist, Transitivity",3,0.161
+lj1,"NetSimile, RWR-Dist, Transitivity",3,0.156
+lj1,"RW-Dist, RWR-Dist, Transitivity",3,0.156
+lj1,"AB, BFS-Dist, NetSimileSVM",3,0.039
+lj1,"AB, Eigenvalues, NetSimileSVM",3,0.039
+lj1,"AB-Dist, Eigenvalues, NetSimileSVM",3,0.039
+lj1,"Eigenvalues, NetSimileSVM, RWR",3,0.039
+lj1,"AB, BFS, RWR",3,0.038
+lj1,"BFS, Eigenvalues, RWR",3,0.038
+lj1,"BFS-Dist, Eigenvalues, NetSimileSVM",3,0.038
+lj1,"IMIn, IMIn&Known, IMKnown",3,0.038
+lj1,"AB, AB-Dist, NetSimileSVM",3,0.037
+lj1,"AB, Eigenvalues, RWR",3,0.037
+lj1,"AB-Dist, BFS, NetSimileSVM",3,0.037
+lj1,"BFS, BFS-Dist, NetSimileSVM",3,0.037
+lj1,"BFS-Dist, NetSimileSVM, RWR",3,0.037
+lj1,"AB, AB-Dist, RWR",3,0.036
+lj1,"AB, BFS, Eigenvalues",3,0.036
+lj1,"AB-Dist, NetSimileSVM, RWR",3,0.035
+lj1,"BFS, BFS-Dist, RWR",3,0.035
+lj1,"AB, BFS, BFS-Dist",3,0.034
+lj1,"AB, NetSimileSVM, RWR",3,0.034
+lj1,"AB-Dist, BFS, BFS-Dist",3,0.033
+lj1,"BFS, Eigenvalues, NetSimileSVM",3,0.033
+lj1,"BFS-Dist, Eigenvalues, RWR",3,0.033
+lj1,"AB, AB-Dist, BFS",3,0.032
+lj1,"AB, BFS, NetSimileSVM",3,0.032
+lj1,"AB-Dist, BFS, Eigenvalues",3,0.032
+lj1,"AB-Dist, BFS-Dist, Eigenvalues",3,0.032
+lj1,"AB-Dist, BFS-Dist, RWR",3,0.032
+lj1,"BFS, BFS-Dist, Eigenvalues",3,0.032
+lj1,"AB-Dist, BFS-Dist, NetSimileSVM",3,0.031
+lj1,"AB, AB-Dist, Eigenvalues",3,0.03
+lj1,"AB, BFS-Dist, RWR",3,0.029
+lj1,"AB, AB-Dist, BFS-Dist",3,0.028
+lj1,"AB-Dist, Eigenvalues, RWR",3,0.028
+lj1,"AB, BFS-Dist, Eigenvalues",3,0.027
+lj1,"BFS, NetSimileSVM, RWR",3,0.027
+lj1,"AB-Dist, BFS, RWR",3,0.024
+lj1,"NetSimile, RW-Dist, RWR-Dist, Transitivity",4,1.0
+lj1,"IMIn&Known, IMKnown, NetSimile-Dist, RW",4,0.431
+lj1,"Degree, Density, LBD, d-RW-Dist",4,0.049
+lj1,"AB-Dist, BFS, BFS-Dist, RWR",4,0.028
+lj1,"BFS, BFS-Dist, NetSimileSVM, RWR",4,0.028
+lj1,"BFS, Eigenvalues, NetSimileSVM, RWR",4,0.028
+lj1,"AB, AB-Dist, BFS, BFS-Dist",4,0.027
+lj1,"AB-Dist, BFS, BFS-Dist, Eigenvalues",4,0.026
+lj1,"AB, BFS, NetSimileSVM, RWR",4,0.025
+lj1,"AB, BFS-Dist, Eigenvalues, RWR",4,0.025
+lj1,"AB-Dist, BFS, Eigenvalues, NetSimileSVM",4,0.025
+lj1,"AB, BFS, BFS-Dist, RWR",4,0.023
+lj1,"AB-Dist, BFS, Eigenvalues, RWR",4,0.023
+lj1,"AB-Dist, Eigenvalues, NetSimileSVM, RWR",4,0.023
+lj1,"AB, Eigenvalues, NetSimileSVM, RWR",4,0.022
+lj1,"AB-Dist, BFS, NetSimileSVM, RWR",4,0.022
+lj1,"AB, AB-Dist, BFS-Dist, NetSimileSVM",4,0.021
+lj1,"AB, BFS, Eigenvalues, RWR",4,0.021
+lj1,"AB-Dist, BFS-Dist, Eigenvalues, NetSimileSVM",4,0.021
+lj1,"AB-Dist, BFS-Dist, NetSimileSVM, RWR",4,0.021
+lj1,"BFS, BFS-Dist, Eigenvalues, NetSimileSVM",4,0.021
+lj1,"AB, AB-Dist, BFS, NetSimileSVM",4,0.018
+lj1,"AB, AB-Dist, NetSimileSVM, RWR",4,0.018
+lj1,"AB, AB-Dist, BFS, Eigenvalues",4,0.017
+lj1,"AB, AB-Dist, Eigenvalues, NetSimileSVM",4,0.016
+lj1,"BFS-Dist, Eigenvalues, NetSimileSVM, RWR",4,0.016
+lj1,"AB, AB-Dist, Eigenvalues, RWR",4,0.015
+lj1,"AB, BFS, BFS-Dist, NetSimileSVM",4,0.015
+lj1,"AB-Dist, BFS, BFS-Dist, NetSimileSVM",4,0.015
+lj1,"AB, AB-Dist, BFS, RWR",4,0.013
+lj1,"AB, BFS, Eigenvalues, NetSimileSVM",4,0.013
+lj1,"AB, BFS, BFS-Dist, Eigenvalues",4,0.012
+lj1,"AB, BFS-Dist, NetSimileSVM, RWR",4,0.012
+lj1,"AB, AB-Dist, BFS-Dist, Eigenvalues",4,0.011
+lj1,"AB-Dist, BFS-Dist, Eigenvalues, RWR",4,0.011
+lj1,"AB, AB-Dist, BFS-Dist, RWR",4,0.01
+lj1,"BFS, BFS-Dist, Eigenvalues, RWR",4,0.01
+lj1,"AB, BFS-Dist, Eigenvalues, NetSimileSVM",4,0.009
+lj1,"Degree, Density, IMIn, LBD",4,0.001
+lj1,"LBD, NetSimile, RW-Dist, RWR-Dist, Transitivity",5,0.344
+lj1,"IMIn, NetSimile, RW-Dist, RWR-Dist, Transitivity",5,0.135
+lj1,"IMIn, IMIn&Known, IMKnown, NetSimile-Dist, RW",5,0.06
+lj1,"AB, BFS, BFS-Dist, Eigenvalues, RWR",5,0.033
+lj1,"AB-Dist, BFS, BFS-Dist, Eigenvalues, NetSimileSVM",5,0.033
+lj1,"AB, AB-Dist, BFS, NetSimileSVM, RWR",5,0.031
+lj1,"BFS, BFS-Dist, Eigenvalues, NetSimileSVM, RWR",5,0.03
+lj1,"AB, AB-Dist, BFS-Dist, Eigenvalues, NetSimileSVM",5,0.029
+lj1,"AB, BFS, BFS-Dist, NetSimileSVM, RWR",5,0.027
+lj1,"AB-Dist, BFS, Eigenvalues, NetSimileSVM, RWR",5,0.026
+lj1,"AB, AB-Dist, BFS, BFS-Dist, NetSimileSVM",5,0.025
+lj1,"AB, BFS, Eigenvalues, NetSimileSVM, RWR",5,0.025
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues",5,0.024
+lj1,"AB-Dist, BFS, BFS-Dist, Eigenvalues, RWR",5,0.024
+lj1,"AB, AB-Dist, Eigenvalues, NetSimileSVM, RWR",5,0.023
+lj1,"AB, AB-Dist, BFS, BFS-Dist, RWR",5,0.022
+lj1,"AB-Dist, BFS, BFS-Dist, NetSimileSVM, RWR",5,0.022
+lj1,"AB, AB-Dist, BFS-Dist, Eigenvalues, RWR",5,0.018
+lj1,"AB, BFS-Dist, Eigenvalues, NetSimileSVM, RWR",5,0.018
+lj1,"AB, AB-Dist, BFS, Eigenvalues, NetSimileSVM",5,0.017
+lj1,"AB, BFS, BFS-Dist, Eigenvalues, NetSimileSVM",5,0.015
+lj1,"AB-Dist, BFS-Dist, Eigenvalues, NetSimileSVM, RWR",5,0.015
+lj1,"AB, AB-Dist, BFS, Eigenvalues, RWR",5,0.014
+lj1,"AB, AB-Dist, BFS-Dist, NetSimileSVM, RWR",5,0.013
+lj1,"NetSimile, NetSimile-Dist, RW, RW-Dist, RWR-Dist, Transitivity",6,0.318
+lj1,"IMIn, LBD, NetSimile, RW-Dist, RWR-Dist, Transitivity",6,0.073
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, RWR",6,0.058
+lj1,"AB, AB-Dist, BFS, Eigenvalues, NetSimileSVM, RWR",6,0.054
+lj1,"AB, BFS, BFS-Dist, Eigenvalues, NetSimileSVM, RWR",6,0.051
+lj1,"AB-Dist, BFS, BFS-Dist, Eigenvalues, NetSimileSVM, RWR",6,0.049
+lj1,"AB, AB-Dist, BFS-Dist, Eigenvalues, NetSimileSVM, RWR",6,0.043
+lj1,"AB, AB-Dist, BFS, BFS-Dist, NetSimileSVM, RWR",6,0.04
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, NetSimileSVM",6,0.034
+lj1,"IMIn&Known, IMKnown, NetSimile, RW-Dist, RWR-Dist, Transitivity",6,0.015
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, NetSimileSVM, RWR",7,1.0
+lj1,"Degree, Density, LBD, NetSimile, RW-Dist, RWR-Dist, Transitivity",7,0.095
+lj1,"IMIn, IMIn&Known, IMKnown, NetSimile, RW-Dist, RWR-Dist, Transitivity",7,0.003
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, NetSimileSVM, RWR, d-RW-Dist",8,0.377
+lj1,"IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR-Dist, Transitivity",8,0.357
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, LBD, NetSimileSVM, RWR",8,0.302
+lj1,"Degree, Density, LBD, NetSimile, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",8,0.036
+lj1,"Degree, Density, IMIn, LBD, NetSimile, RW-Dist, RWR-Dist, Transitivity",8,0.023
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, NetSimile-Dist, NetSimileSVM, RW, RWR",9,0.251
+lj1,"IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR-Dist, Transitivity",9,0.234
+lj1,"IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR-Dist, Transitivity",9,0.021
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, NetSimileSVM, RWR, d-RW-Dist",10,0.067
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, NetSimile-Dist, NetSimileSVM, RW, RWR, d-RW-Dist",10,0.027
+lj1,"IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR-Dist, Transitivity",10,0.025
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimileSVM, RWR, d-RW-Dist",11,0.463
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist, NetSimileSVM, RW, RWR",11,0.142
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, LBD, NetSimile, NetSimileSVM, RW-Dist, RWR, RWR-Dist, Transitivity",12,0.062
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist, NetSimileSVM, RW, RWR, d-RW-Dist",12,0.051
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile-Dist, NetSimileSVM, RW, RWR",12,0.018
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity",13,0.014
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimile-Dist, NetSimileSVM, RW, RWR, d-RW-Dist",13,0.004
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity",14,0.138
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist, NetSimileSVM, RW, RWR, d-RW-Dist",14,0.032
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimile, NetSimileSVM, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",15,0.1
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile-Dist, NetSimileSVM, RW, RWR, d-RW-Dist",15,0.057
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity",15,0.03
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity",16,0.123
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity",16,0.027
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",16,0.003
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity",17,0.088
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",17,0.077
+lj1,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",19,0.394
+lj2,"AB, RWR",2,1.0
+lj2,"Degree, Density",2,1.0
+lj2,"IMIn&Known, IMKnown",2,1.0
+lj2,"IMIn, Transitivity",2,0.219
+lj2,"RW, d-RW-Dist",2,0.188
+lj2,"AB-Dist, RWR-Dist",2,0.187
+lj2,"Eigenvalues, d-RW-Dist",2,0.184
+lj2,"BFS, Eigenvalues",2,0.181
+lj2,"NetSimile, RW-Dist",2,0.178
+lj2,"NetSimileSVM, RW",2,0.176
+lj2,"BFS, NetSimileSVM",2,0.175
+lj2,"NetSimile, NetSimile-Dist",2,0.175
+lj2,"Eigenvalues, NetSimileSVM",2,0.167
+lj2,"AB-Dist, NetSimile",2,0.164
+lj2,"AB-Dist, RW-Dist",2,0.164
+lj2,"NetSimile-Dist, RWR-Dist",2,0.164
+lj2,"AB-Dist, NetSimile-Dist",2,0.162
+lj2,"RW-Dist, RWR-Dist",2,0.161
+lj2,"NetSimile, RWR-Dist",2,0.16
+lj2,"BFS, RW",2,0.152
+lj2,"NetSimile-Dist, RW-Dist",2,0.152
+lj2,"NetSimileSVM, d-RW-Dist",2,0.149
+lj2,"BFS, d-RW-Dist",2,0.145
+lj2,"Eigenvalues, RW",2,0.145
+lj2,"BFS-Dist, Transitivity",2,0.075
+lj2,"Degree, Density, LBD",3,0.461
+lj2,"NetSimile, NetSimile-Dist, RW-Dist",3,0.104
+lj2,"Eigenvalues, RW, d-RW-Dist",3,0.102
+lj2,"BFS, Eigenvalues, d-RW-Dist",3,0.101
+lj2,"AB-Dist, NetSimile-Dist, RWR-Dist",3,0.095
+lj2,"NetSimileSVM, RW, d-RW-Dist",3,0.093
+lj2,"AB-Dist, NetSimile, RW-Dist",3,0.092
+lj2,"BFS, NetSimileSVM, RW",3,0.088
+lj2,"Eigenvalues, NetSimileSVM, RW",3,0.087
+lj2,"Eigenvalues, NetSimileSVM, d-RW-Dist",3,0.087
+lj2,"AB-Dist, NetSimile, RWR-Dist",3,0.086
+lj2,"AB-Dist, RW-Dist, RWR-Dist",3,0.084
+lj2,"NetSimile, RW-Dist, RWR-Dist",3,0.083
+lj2,"NetSimile, NetSimile-Dist, RWR-Dist",3,0.08
+lj2,"BFS, Eigenvalues, NetSimileSVM",3,0.078
+lj2,"BFS, Eigenvalues, RW",3,0.072
+lj2,"AB-Dist, NetSimile, NetSimile-Dist",3,0.071
+lj2,"NetSimile-Dist, RW-Dist, RWR-Dist",3,0.07
+lj2,"BFS, NetSimileSVM, d-RW-Dist",3,0.069
+lj2,"BFS, RW, d-RW-Dist",3,0.069
+lj2,"AB-Dist, NetSimile-Dist, RW-Dist",3,0.068
+lj2,"BFS-Dist, IMIn&Known, IMKnown",3,0.017
+lj2,"Degree, Density, Transitivity",3,0.015
+lj2,"IMIn&Known, IMKnown, Transitivity",3,0.013
+lj2,"Degree, Density, IMIn",3,0.012
+lj2,"IMIn, IMIn&Known, IMKnown",3,0.011
+lj2,"BFS-Dist, Degree, Density",3,0.009
+lj2,"AB, IMIn&Known, IMKnown, RWR",4,0.451
+lj2,"AB-Dist, NetSimile, NetSimile-Dist, RWR-Dist",4,0.114
+lj2,"Eigenvalues, NetSimileSVM, RW, d-RW-Dist",4,0.107
+lj2,"BFS, Eigenvalues, RW, d-RW-Dist",4,0.102
+lj2,"AB-Dist, NetSimile-Dist, RW-Dist, RWR-Dist",4,0.101
+lj2,"AB-Dist, NetSimile, NetSimile-Dist, RW-Dist",4,0.099
+lj2,"BFS, Eigenvalues, NetSimileSVM, RW",4,0.099
+lj2,"BFS, NetSimileSVM, RW, d-RW-Dist",4,0.096
+lj2,"AB-Dist, NetSimile, RW-Dist, RWR-Dist",4,0.093
+lj2,"NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist",4,0.093
+lj2,"BFS, Eigenvalues, NetSimileSVM, d-RW-Dist",4,0.088
+lj2,"Degree, Density, IMIn, LBD",4,0.051
+lj2,"Degree, Density, LBD, Transitivity",4,0.033
+lj2,"BFS-Dist, Degree, Density, LBD",4,0.018
+lj2,"Degree, Density, IMIn, Transitivity",4,0.012
+lj2,"IMIn, IMIn&Known, IMKnown, Transitivity",4,0.01
+lj2,"BFS-Dist, IMIn&Known, IMKnown, Transitivity",4,0.009
+lj2,"BFS-Dist, Degree, Density, Transitivity",4,0.004
+lj2,"AB-Dist, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist",5,1.0
+lj2,"BFS, Eigenvalues, NetSimileSVM, RW, d-RW-Dist",5,1.0
+lj2,"AB, IMIn, IMIn&Known, IMKnown, RWR",5,0.056
+lj2,"Degree, Density, IMIn, LBD, Transitivity",5,0.04
+lj2,"AB, IMIn&Known, IMKnown, RWR, Transitivity",5,0.034
+lj2,"AB, BFS-Dist, IMIn&Known, IMKnown, RWR",5,0.017
+lj2,"BFS-Dist, Degree, Density, LBD, Transitivity",5,0.007
+lj2,"BFS, BFS-Dist, Eigenvalues, NetSimileSVM, RW, d-RW-Dist",6,0.556
+lj2,"AB-Dist, LBD, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist",6,0.305
+lj2,"BFS, Eigenvalues, LBD, NetSimileSVM, RW, d-RW-Dist",6,0.234
+lj2,"AB-Dist, IMIn, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist",6,0.094
+lj2,"AB-Dist, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist, Transitivity",6,0.076
+lj2,"AB, IMIn, IMIn&Known, IMKnown, RWR, Transitivity",6,0.035
+lj2,"AB, BFS-Dist, IMIn&Known, IMKnown, RWR, Transitivity",6,0.007
+lj2,"AB, AB-Dist, NetSimile, NetSimile-Dist, RW-Dist, RWR, RWR-Dist",7,0.339
+lj2,"AB, BFS, Eigenvalues, NetSimileSVM, RW, RWR, d-RW-Dist",7,0.21
+lj2,"BFS, BFS-Dist, Eigenvalues, LBD, NetSimileSVM, RW, d-RW-Dist",7,0.095
+lj2,"AB-Dist, IMIn, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist, Transitivity",7,0.058
+lj2,"AB-Dist, Degree, Density, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist",7,0.023
+lj2,"AB-Dist, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist",7,0.019
+lj2,"AB-Dist, BFS-Dist, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist, Transitivity",7,0.006
+lj2,"AB-Dist, Degree, Density, LBD, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist",8,0.326
+lj2,"AB, BFS, BFS-Dist, Eigenvalues, NetSimileSVM, RW, RWR, d-RW-Dist",8,0.089
+lj2,"BFS, Degree, Density, Eigenvalues, LBD, NetSimileSVM, RW, d-RW-Dist",8,0.084
+lj2,"AB-Dist, Degree, Density, IMIn, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist",8,0.003
+lj2,"AB-Dist, Degree, Density, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist, Transitivity",8,0.003
+lj2,"AB-Dist, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist, Transitivity",8,0.003
+lj2,"AB-Dist, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist",8,0.003
+lj2,"AB, AB-Dist, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW-Dist, RWR, RWR-Dist",9,0.374
+lj2,"BFS, BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimileSVM, RW, d-RW-Dist",9,0.238
+lj2,"AB, BFS, Eigenvalues, IMIn&Known, IMKnown, NetSimileSVM, RW, RWR, d-RW-Dist",9,0.074
+lj2,"AB-Dist, Degree, Density, IMIn, LBD, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist",9,0.07
+lj2,"AB-Dist, Degree, Density, LBD, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist, Transitivity",9,0.032
+lj2,"AB-Dist, BFS-Dist, Degree, Density, LBD, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist",9,0.016
+lj2,"BFS, Degree, Density, Eigenvalues, IMIn, LBD, NetSimileSVM, RW, d-RW-Dist",9,0.012
+lj2,"AB-Dist, Degree, Density, IMIn, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist, Transitivity",9,0.006
+lj2,"AB-Dist, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist, Transitivity",9,0.006
+lj2,"BFS, Degree, Density, Eigenvalues, LBD, NetSimileSVM, RW, Transitivity, d-RW-Dist",9,0.005
+lj2,"AB, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimileSVM, RW, RWR, d-RW-Dist",10,0.219
+lj2,"BFS, BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimileSVM, RW, Transitivity, d-RW-Dist",10,0.068
+lj2,"AB, AB-Dist, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW-Dist, RWR, RWR-Dist",10,0.062
+lj2,"AB-Dist, Degree, Density, IMIn, LBD, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist, Transitivity",10,0.062
+lj2,"AB, AB-Dist, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW-Dist, RWR, RWR-Dist, Transitivity",10,0.044
+lj2,"AB, AB-Dist, BFS-Dist, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW-Dist, RWR, RWR-Dist",10,0.015
+lj2,"AB, BFS, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimileSVM, RW, RWR, d-RW-Dist",10,0.013
+lj2,"AB-Dist, BFS-Dist, Degree, Density, LBD, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist, Transitivity",10,0.012
+lj2,"AB, BFS, Eigenvalues, IMIn&Known, IMKnown, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",10,0.004
+lj2,"BFS, Degree, Density, Eigenvalues, IMIn, LBD, NetSimileSVM, RW, Transitivity, d-RW-Dist",10,0.001
+lj2,"AB, AB-Dist, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW-Dist, RWR, RWR-Dist, Transitivity",11,0.087
+lj2,"AB, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",11,0.063
+lj2,"AB, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimileSVM, RW, RWR, d-RW-Dist",11,0.021
+lj2,"AB-Dist, BFS, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR-Dist, d-RW-Dist",11,0.018
+lj2,"AB, BFS, BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimileSVM, RW, RWR, d-RW-Dist",11,0.015
+lj2,"AB, AB-Dist, BFS-Dist, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW-Dist, RWR, RWR-Dist, Transitivity",11,0.011
+lj2,"AB, BFS, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",11,0.005
+lj2,"AB, AB-Dist, BFS, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",12,0.012
+lj2,"AB, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",12,0.004
+lj2,"AB, BFS, BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",12,0.002
+lj2,"AB, AB-Dist, BFS, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",13,0.054
+lj2,"AB, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimileSVM, RW, RWR, d-RW-Dist",13,0.045
+lj2,"AB-Dist, BFS, Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR-Dist, d-RW-Dist",13,0.026
+lj2,"AB, BFS, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimileSVM, RW, RWR, d-RW-Dist",13,0.001
+lj2,"AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR-Dist, d-RW-Dist",14,0.119
+lj2,"AB, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",14,0.031
+lj2,"AB, AB-Dist, BFS, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",14,0.026
+lj2,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",14,0.009
+lj2,"AB-Dist, BFS, Degree, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR-Dist, d-RW-Dist",14,0.006
+lj2,"AB-Dist, BFS, Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",14,0.004
+lj2,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",15,0.153
+lj2,"AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",15,0.049
+lj2,"AB, AB-Dist, BFS, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",15,0.019
+lj2,"AB, AB-Dist, BFS, Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",15,0.017
+lj2,"AB-Dist, BFS, Degree, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",15,0.006
+lj2,"AB, AB-Dist, BFS, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",15,0.004
+lj2,"AB, AB-Dist, BFS, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",15,0.002
+lj2,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",16,0.062
+lj2,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",16,0.037
+lj2,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",16,0.034
+lj2,"AB, AB-Dist, BFS, Degree, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",16,0.009
+lj2,"AB, AB-Dist, BFS, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",16,0.002
+lj2,"AB, AB-Dist, BFS, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",16,0.002
+lj2,"AB, AB-Dist, BFS, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",16,0.002
+lj2,"AB, AB-Dist, BFS, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",17,0.016
+lj2,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",17,0.014
+lj2,"AB, AB-Dist, BFS, BFS-Dist, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",17,0.011
+lj2,"AB, AB-Dist, BFS, Degree, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",17,0.001
+lj2,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",18,0.218
+lj2,"AB, AB-Dist, BFS, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",18,0.028
+lj2,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",19,0.28
