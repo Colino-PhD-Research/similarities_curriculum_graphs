@@ -511,8 +511,11 @@ def match_similarity(F1, F2):
     Matching-based similarity (paper Sec. 3): least-cost pairing of F1's rows with F2's rows.
     Edge weight = Canberra distance; similarity = 1 - mean cost of the matched pairs.
     """
-    cost = scipy.spatial.distance.cdist(F1, F2, "canberra") # step 1: 300X300 cost matrix representing the bipartite graph of all possible pairings
-    rows, cols = scipy.optimize.linear_sum_assignment(cost)     # step 2: Hungarian algorithm finds the minimum-cost matching of rows to columns
+
+    # Step 1: creates a matrix of shape (len(F1), len(F2)) where each entry is the Canberra distance between a row in F1 and a row in F2 - represents the bipartite graph of costs for matching
+    cost = scipy.spatial.distance.cdist(F1, F2, "canberra")
+    # step 2:  algorithm finds the minimum-cost matching of rows to columns
+    rows, cols = scipy.optimize.linear_sum_assignment(cost)     
     return 1 - cost[rows, cols].mean()           # step 3: similarity = 1 - mean cost of the matched pairs, in [1 - d, 1] for d features (Canberra sums d terms each in [0, 1]); 1 = identical
 
 
@@ -551,7 +554,7 @@ class Similarity:
             return svm_similarity(F1, F2)
 
         if sim_type == "match":
-            return match_similarity(F1, F2)  # already in [0, 1]
+            return match_similarity(F1, F2)  # in [1 - d, 1] for d features per sample, not [0, 1]
 
         # canberra is in [0, len(F)]
         return 1 - canberra(F1, F2) # / len(F1) # divide by len to keep similarity in [0, 1]suggested by claude but not in paper

@@ -1,0 +1,11 @@
+reference,networks_ranked,method_pairs,n_significant,pct_significant,n_sig_positive,n_sig_negative
+replies-3day,11,190,47,24.7,38,9
+replies-7day,6,190,50,26.3,50,0
+replies-cumulative,31,190,190,100.0,190,0
+replies,31,190,59,31.1,52,7
+retweets-cumulative,6,190,137,72.1,137,0
+retweets,6,190,88,46.3,88,0
+yahoo-4day,8,190,73,38.4,73,0
+yahoo-7day,5,190,45,23.7,45,0
+yahoo-cumulative,29,190,190,100.0,190,0
+yahoo,29,190,140,73.7,137,3

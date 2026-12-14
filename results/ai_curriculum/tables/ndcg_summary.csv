@@ -1,0 +1,54 @@
+reference,networks_ranked,method_pairs,mean,sd,median,min,max
+Brigham Young University:Bachelor of Science in Machine Learning,54,105,0.92,0.032,0.92,0.851,0.991
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,54,105,0.919,0.032,0.925,0.842,0.986
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,54,105,0.899,0.047,0.907,0.754,0.975
+Dakota State University:Bachelor of Science in Artificial Intelligence,54,105,0.917,0.034,0.916,0.823,0.987
+Drake University:Artificial Intelligence Bachelor of Arts,54,105,0.913,0.032,0.916,0.811,0.978
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,54,105,0.905,0.041,0.912,0.759,0.976
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,54,105,0.905,0.043,0.905,0.79,0.982
+Ferris State University:Bachelor of Science in Artificial Intelligence,54,105,0.903,0.031,0.905,0.817,0.975
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,54,105,0.935,0.029,0.938,0.861,0.991
+Hallmark University:Bachelor of Science in Artificial Intelligence,54,105,0.948,0.027,0.949,0.87,0.989
+Harding University:Bachelor of Science in Artificial Intelligence,54,105,0.916,0.03,0.91,0.827,0.984
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,54,105,0.91,0.037,0.911,0.824,0.981
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,54,105,0.924,0.035,0.922,0.828,0.986
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,54,105,0.914,0.036,0.913,0.808,0.982
+Kean University:Bachelor of Science in Artificial Intelligence,54,105,0.907,0.039,0.908,0.781,0.983
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,54,105,0.896,0.034,0.895,0.805,0.982
+Long Island University:Bachelor of Science in Artificial Intelligence,54,105,0.924,0.054,0.939,0.787,0.993
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,54,105,0.9,0.041,0.902,0.794,0.973
+Marymount University:Bachelor of Science in Artificial Intelligence,54,105,0.932,0.03,0.93,0.859,0.991
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,54,105,0.908,0.042,0.914,0.808,0.983
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,54,105,0.928,0.029,0.927,0.842,0.985
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,54,105,0.937,0.025,0.937,0.868,0.988
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,54,105,0.926,0.033,0.928,0.808,0.985
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,54,105,0.911,0.035,0.908,0.827,0.983
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,54,105,0.912,0.043,0.92,0.82,0.992
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,54,105,0.948,0.03,0.955,0.859,0.994
+Northeastern University:Bachelor of Science in Artificial Intelligence,54,105,0.921,0.038,0.922,0.816,0.988
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,54,105,0.932,0.033,0.936,0.826,0.987
+Pace University:Bachelor of Science in Artificial Intelligence,54,105,0.92,0.03,0.92,0.842,0.986
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,54,105,0.941,0.033,0.953,0.85,0.994
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,54,105,0.934,0.036,0.941,0.85,0.994
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,54,105,0.911,0.04,0.916,0.791,0.981
+Rhode Island College:Bachelor of Science in Artificial Intelligence,54,105,0.913,0.036,0.919,0.808,0.984
+Rice University:Bachelor of Science in Artificial Intelligence,54,105,0.937,0.029,0.94,0.869,0.99
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,54,105,0.924,0.033,0.925,0.842,0.985
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,54,105,0.925,0.031,0.929,0.82,0.986
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,54,105,0.929,0.041,0.936,0.805,0.991
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,54,105,0.911,0.04,0.918,0.786,0.986
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,54,105,0.91,0.033,0.906,0.835,0.985
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,54,105,0.919,0.034,0.925,0.832,0.98
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,54,105,0.912,0.04,0.918,0.807,0.981
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,54,105,0.921,0.033,0.92,0.828,0.99
+University of New Haven:Bachelor of Science in Artificial Intelligence,54,105,0.909,0.031,0.91,0.829,0.976
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,54,105,0.911,0.027,0.914,0.848,0.983
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,54,105,0.907,0.043,0.913,0.78,0.985
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,54,105,0.901,0.046,0.908,0.796,0.979
+University of South Florida:Bachelor of Science in Artificial Intelligence,54,105,0.91,0.036,0.91,0.799,0.98
+University of Southern California:Bachelor of Science in Artificial Intelligence,54,105,0.923,0.035,0.925,0.834,0.981
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,54,105,0.919,0.033,0.919,0.833,0.99
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,54,105,0.923,0.034,0.927,0.838,0.989
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,54,105,0.926,0.039,0.935,0.796,0.991
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,54,105,0.905,0.06,0.921,0.775,0.991
+Xavier University:Bachelor of Arts in Artificial Intelligence,54,105,0.912,0.041,0.913,0.804,0.987

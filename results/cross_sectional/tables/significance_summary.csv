@@ -1,0 +1,6 @@
+reference,networks_ranked,method_pairs,n_significant,pct_significant,n_sig_positive,n_sig_negative
+amazon,6,190,120,63.2,120,0
+dblp,6,190,121,63.7,121,0
+email,6,190,53,27.9,53,0
+lj1,6,190,159,83.7,159,0
+lj2,6,190,144,75.8,144,0

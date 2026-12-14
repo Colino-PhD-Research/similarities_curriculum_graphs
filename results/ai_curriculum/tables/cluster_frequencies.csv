@@ -1,0 +1,708 @@
+reference,cluster,size,fraction_of_runs
+Brigham Young University:Bachelor of Science in Machine Learning,"Curricular, Curricular-Dist",2,1.0
+Brigham Young University:Bachelor of Science in Machine Learning,"Density-Dir, Reachability",2,1.0
+Brigham Young University:Bachelor of Science in Machine Learning,"LBD-Dir, Transitivity-Dir",2,1.0
+Brigham Young University:Bachelor of Science in Machine Learning,"LongestPath, StructComplexity",2,1.0
+Brigham Young University:Bachelor of Science in Machine Learning,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Brigham Young University:Bachelor of Science in Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+Brigham Young University:Bachelor of Science in Machine Learning,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Brigham Young University:Bachelor of Science in Machine Learning,"Density-Dir, Reachability, WWL",3,1.0
+Brigham Young University:Bachelor of Science in Machine Learning,"LongestPath, Portrait, StructComplexity",3,1.0
+Brigham Young University:Bachelor of Science in Machine Learning,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Brigham Young University:Bachelor of Science in Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+Brigham Young University:Bachelor of Science in Machine Learning,"Degree-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Transitivity-Dir",6,1.0
+Brigham Young University:Bachelor of Science in Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,1.0
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist",2,1.0
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,"LongestPath, StructComplexity",2,1.0
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Portrait",4,1.0
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,1.0
+Capitol Technology University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, Density-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity, Transitivity-Dir",14,1.0
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,"Degree-Dir, NetSimile-Dir-Dist",2,1.0
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,"Density-Dir, LBD-Dir",2,1.0
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,"LongestPath, Portrait",2,1.0
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,"Curricular-Dist, LongestPath, Portrait",3,1.0
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,"Degree-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",3,1.0
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability",3,1.0
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,"Curricular-Dist, Curricular-SVM, LongestPath, Portrait",4,1.0
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,"Density-Dir, LBD-Dir, NetSimile-Dir, Reachability",4,1.0
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,"Density-Dir, LBD-Dir, NetSimile-Dir, Reachability, WWL",5,1.0
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,"Density-Dir, LBD-Dir, NetSimile-Dir, Reachability, Transitivity-Dir, WWL",6,1.0
+Champlain College:Bachelor of Science in Data Science and Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",9,1.0
+Dakota State University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+Dakota State University:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath",2,1.0
+Dakota State University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir",2,1.0
+Dakota State University:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Dakota State University:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Dakota State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, NetSimile-Dir-Dist",3,1.0
+Dakota State University:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath, Portrait",3,1.0
+Dakota State University:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability, WWL",3,1.0
+Dakota State University:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath, Portrait, StructComplexity",4,1.0
+Dakota State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",5,1.0
+Dakota State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",6,1.0
+Dakota State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Degree-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Transitivity-Dir",8,1.0
+Dakota State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,1.0
+Drake University:Artificial Intelligence Bachelor of Arts,"Curricular, Curricular-Dist",2,1.0
+Drake University:Artificial Intelligence Bachelor of Arts,"Density-Dir, Reachability",2,1.0
+Drake University:Artificial Intelligence Bachelor of Arts,"LBD-Dir, Transitivity-Dir",2,1.0
+Drake University:Artificial Intelligence Bachelor of Arts,"LongestPath, StructComplexity",2,1.0
+Drake University:Artificial Intelligence Bachelor of Arts,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Drake University:Artificial Intelligence Bachelor of Arts,"Portrait, WWL",2,1.0
+Drake University:Artificial Intelligence Bachelor of Arts,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+Drake University:Artificial Intelligence Bachelor of Arts,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Drake University:Artificial Intelligence Bachelor of Arts,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Drake University:Artificial Intelligence Bachelor of Arts,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, StructComplexity",5,1.0
+Drake University:Artificial Intelligence Bachelor of Arts,"Degree-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Transitivity-Dir",6,1.0
+Drake University:Artificial Intelligence Bachelor of Arts,"Curricular, Curricular-Dist, Curricular-SVM, Density-Dir, LongestPath, Reachability, StructComplexity",7,1.0
+Drake University:Artificial Intelligence Bachelor of Arts,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, Density-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability, StructComplexity, Transitivity-Dir",13,1.0
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist",2,1.0
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Density-Dir, Reachability",2,1.0
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,"LBD-Dir, Transitivity-Dir",2,1.0
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,"LongestPath, Portrait",2,1.0
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Density-Dir, Reachability, WWL",3,1.0
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,"LBD-Dir, StructComplexity, Transitivity-Dir",3,1.0
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,"NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",3,1.0
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait",9,1.0
+Drexel University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,1.0
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,"Curricular-Dist, Curricular-SVM",2,1.0
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,"Density-Dir, LBD-Dir",2,1.0
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,"LongestPath, Portrait",2,1.0
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,"Curricular, LongestPath, Portrait",3,1.0
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,"Density-Dir, LBD-Dir, Reachability",3,1.0
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,"Degree-Dir, Density-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, Reachability",6,1.0
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, NetSimile-DirSVM, Portrait, StructComplexity",7,1.0
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,"Degree-Dir, Density-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, Reachability, Transitivity-Dir",7,1.0
+Farmingdale State College:Bachelor of Science in Artificial Intelligence Management,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, NetSimile-DirSVM, Portrait, StructComplexity, WWL",8,1.0
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Curricular, Portrait",2,1.0
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir",2,1.0
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Ferris State University:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Ferris State University:Bachelor of Science in Artificial Intelligence,"LongestPath, StructComplexity",2,1.0
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM, NetSimile-Dir-Dist",3,0.508
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability, WWL",3,0.508
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-SVM, Portrait",3,0.492
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist, NetSimile-DirSVM",3,0.492
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, LongestPath, NetSimile-Dir, StructComplexity",4,1.0
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM, NetSimile-Dir-Dist, NetSimile-DirSVM",4,0.508
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-SVM, Portrait, WWL",4,0.492
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, LBD-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Transitivity-Dir",5,0.492
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Curricular, Degree-Dir, LongestPath, NetSimile-Dir, Portrait, StructComplexity",6,0.508
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-SVM, Density-Dir, Portrait, Reachability, WWL",6,0.492
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Curricular, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, Portrait, StructComplexity, Transitivity-Dir",8,0.508
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, StructComplexity, Transitivity-Dir",9,0.492
+Ferris State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,0.508
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist",2,1.0
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath",2,1.0
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,"Portrait, StructComplexity",2,1.0
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath",4,1.0
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability",5,1.0
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, Density-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability",6,1.0
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LBD-Dir, LongestPath, Portrait, StructComplexity, Transitivity-Dir",8,1.0
+Grand Valley State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LBD-Dir, LongestPath, Portrait, StructComplexity, Transitivity-Dir, WWL",9,1.0
+Hallmark University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Portrait",2,1.0
+Hallmark University:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir",2,1.0
+Hallmark University:Bachelor of Science in Artificial Intelligence,"LongestPath, StructComplexity",2,1.0
+Hallmark University:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Hallmark University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Portrait",3,1.0
+Hallmark University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Hallmark University:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability",3,1.0
+Hallmark University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Portrait",4,1.0
+Hallmark University:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, Transitivity-Dir",4,1.0
+Hallmark University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-DirSVM, Portrait",5,1.0
+Hallmark University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, StructComplexity",5,1.0
+Hallmark University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+Hallmark University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, WWL",11,1.0
+Harding University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM",2,1.0
+Harding University:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Harding University:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Harding University:Bachelor of Science in Artificial Intelligence,"LongestPath, StructComplexity",2,1.0
+Harding University:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Harding University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+Harding University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Harding University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Portrait",4,1.0
+Harding University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Harding University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+Harding University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, Density-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability",6,1.0
+Harding University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LBD-Dir, LongestPath, Portrait, StructComplexity, Transitivity-Dir",8,1.0
+Harding University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LBD-Dir, LongestPath, Portrait, StructComplexity, Transitivity-Dir, WWL",9,1.0
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,"Curricular, Curricular-Dist",2,1.0
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,"Density-Dir, LBD-Dir",2,1.0
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,"LongestPath, Portrait",2,1.0
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,"Density-Dir, LBD-Dir, Reachability",3,1.0
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Transitivity-Dir",5,1.0
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,"Degree-Dir, Density-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability, Transitivity-Dir",8,1.0
+Hofstra University:Bachelor of Science in Data Science and Machine Learning,"Degree-Dir, Density-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability, Transitivity-Dir, WWL",9,1.0
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath",2,1.0
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir",2,1.0
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,"Portrait, StructComplexity",2,1.0
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, NetSimile-Dir-Dist",3,1.0
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-DirSVM",3,1.0
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath, Portrait, StructComplexity",4,1.0
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",6,1.0
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,1.0
+Illinois Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir, WWL",13,1.0
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,"Curricular, Curricular-Dist",2,1.0
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,"Density-Dir, Reachability",2,1.0
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,"LBD-Dir, Transitivity-Dir",2,1.0
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,"LongestPath, StructComplexity",2,1.0
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,"Density-Dir, Reachability, WWL",3,1.0
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,"Curricular, Curricular-Dist, Curricular-SVM, Portrait",4,1.0
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+Kansas State University:Bachelor of Science in Machine Learning and Autonomous Systems,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,1.0
+Kean University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM",2,1.0
+Kean University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, StructComplexity",2,1.0
+Kean University:Bachelor of Science in Artificial Intelligence,"Density-Dir, WWL",2,1.0
+Kean University:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Kean University:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Kean University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+Kean University:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",3,1.0
+Kean University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath",4,1.0
+Kean University:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability",4,1.0
+Kean University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+Kean University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability, StructComplexity",6,1.0
+Kean University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LBD-Dir, LongestPath, Portrait, Transitivity-Dir",7,1.0
+Kean University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity, Transitivity-Dir",13,1.0
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,"Curricular, Portrait",2,1.0
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,"LongestPath, StructComplexity",2,1.0
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,"NetSimile-Dir, NetSimile-DirSVM",2,1.0
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,"Curricular, Curricular-SVM, Portrait",3,1.0
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,"Degree-Dir, LBD-Dir, Transitivity-Dir",3,1.0
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,"NetSimile-Dir, NetSimile-DirSVM, WWL",3,1.0
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-Dir-Dist, Portrait",5,1.0
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,"Degree-Dir, Density-Dir, LBD-Dir, Reachability, Transitivity-Dir",5,1.0
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, NetSimile-Dir-Dist, Portrait, StructComplexity",7,1.0
+Lindenwood University:Bachelor of Arts in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, WWL",10,1.0
+Long Island University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-SVM",2,1.0
+Long Island University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+Long Island University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, StructComplexity",2,1.0
+Long Island University:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Long Island University:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Long Island University:Bachelor of Science in Artificial Intelligence,"LongestPath, Portrait",2,1.0
+Long Island University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist, NetSimile-DirSVM",3,1.0
+Long Island University:Bachelor of Science in Artificial Intelligence,"Density-Dir, NetSimile-Dir, Reachability",3,1.0
+Long Island University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-SVM, LongestPath, Portrait",4,1.0
+Long Island University:Bachelor of Science in Artificial Intelligence,"Density-Dir, NetSimile-Dir, Reachability, WWL",4,1.0
+Long Island University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait",7,1.0
+Long Island University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",9,1.0
+Long Island University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, Density-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity, WWL",13,1.0
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,"Curricular, NetSimile-Dir",2,1.0
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM",2,1.0
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,"LongestPath, StructComplexity",2,1.0
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir-Dist, NetSimile-DirSVM",2,1.0
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM, Portrait",3,1.0
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",3,1.0
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir, WWL",3,1.0
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,"Curricular, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",5,1.0
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",5,1.0
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, Transitivity-Dir, WWL",5,1.0
+Louisiana State University and Agricultural & Mechanical College:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+Marymount University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM",2,1.0
+Marymount University:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Marymount University:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Marymount University:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Marymount University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+Marymount University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Marymount University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Portrait",4,1.0
+Marymount University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Marymount University:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, Transitivity-Dir",4,1.0
+Marymount University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+Marymount University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, StructComplexity",5,1.0
+Marymount University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+Marymount University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, WWL",11,1.0
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,"Curricular, Curricular-Dist",2,1.0
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,"Curricular-SVM, Portrait",2,1.0
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,"Density-Dir, LBD-Dir",2,1.0
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,"Transitivity-Dir, WWL",2,1.0
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,"Curricular-SVM, LongestPath, Portrait",3,1.0
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,"Density-Dir, LBD-Dir, Reachability",3,1.0
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,"NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",3,1.0
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,"Curricular, Curricular-Dist, Density-Dir, LBD-Dir, Reachability",5,1.0
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,"Curricular, Curricular-Dist, Density-Dir, LBD-Dir, Reachability, StructComplexity",6,1.0
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,"Curricular, Curricular-Dist, Degree-Dir, Density-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability, StructComplexity",10,1.0
+Metropolitan State University of Denver:Bachelor of Science in Data Science and Machine Learning,"Curricular, Curricular-Dist, Degree-Dir, Density-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability, StructComplexity, Transitivity-Dir, WWL",12,1.0
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist",2,1.0
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath",2,1.0
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-DirSVM",2,1.0
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath, Portrait",3,1.0
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability",3,1.0
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, NetSimile-Dir, NetSimile-Dir-Dist",4,1.0
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath, Portrait, Transitivity-Dir",4,1.0
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, WWL",4,1.0
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, StructComplexity, WWL",5,1.0
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",6,1.0
+Miami University-Oxford:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Transitivity-Dir",10,1.0
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist",2,1.0
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,"Degree-Dir, NetSimile-Dir",2,1.0
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,"Density-Dir, WWL",2,1.0
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,"LongestPath, Portrait",2,1.0
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,"NetSimile-Dir-Dist, NetSimile-DirSVM",2,1.0
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,"LBD-Dir, StructComplexity, Transitivity-Dir",3,1.0
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, Reachability",6,1.0
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LBD-Dir, LongestPath, Portrait, Reachability, StructComplexity, Transitivity-Dir",9,1.0
+Middle Georgia State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity, Transitivity-Dir",13,1.0
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular, LongestPath",2,1.0
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM",2,1.0
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,"Degree-Dir, Reachability",2,1.0
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,"Density-Dir, WWL",2,1.0
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM, StructComplexity",3,1.0
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",3,1.0
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, StructComplexity",5,1.0
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,"LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Transitivity-Dir",5,1.0
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",11,1.0
+New Mexico State University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity, Transitivity-Dir",13,1.0
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Portrait",2,1.0
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular-SVM, NetSimile-DirSVM",2,1.0
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,"Degree-Dir, StructComplexity",2,1.0
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular-Dist, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,"LBD-Dir, LongestPath, Transitivity-Dir",3,1.0
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular-Dist, Curricular-SVM, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",5,1.0
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait",7,1.0
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, WWL",8,1.0
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Density-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, WWL",10,1.0
+North Carolina A & T State University:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, Density-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity, WWL",12,1.0
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Curricular, Portrait",2,1.0
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, StructComplexity",2,0.505
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, WWL",2,0.495
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-SVM, Portrait",3,1.0
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist, NetSimile-DirSVM",3,1.0
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"LBD-Dir, LongestPath, Transitivity-Dir",3,1.0
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-SVM, Portrait, StructComplexity",4,0.495
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, WWL",6,0.495
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait",7,0.505
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, WWL",8,0.505
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Degree-Dir, Density-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability, WWL",8,0.495
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Density-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, WWL",10,0.505
+North Carolina A & T State University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, Density-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity, WWL",12,1.0
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,"Curricular, Reachability",2,1.0
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,"Degree-Dir, NetSimile-DirSVM",2,1.0
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,"LBD-Dir, Transitivity-Dir",2,1.0
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,"LongestPath, Portrait",2,1.0
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,"Curricular-Dist, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,"LongestPath, Portrait, StructComplexity",3,1.0
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,"Curricular-Dist, Curricular-SVM, NetSimile-Dir, NetSimile-Dir-Dist",4,1.0
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,"Degree-Dir, LongestPath, NetSimile-DirSVM, Portrait, StructComplexity",5,1.0
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-Dir, NetSimile-Dir-Dist, Reachability",6,1.0
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,"Degree-Dir, LongestPath, NetSimile-DirSVM, Portrait, StructComplexity, WWL",6,1.0
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,"Curricular, Curricular-Dist, Curricular-SVM, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, Reachability, Transitivity-Dir",8,1.0
+Northeastern State University:Bachelor of Science in Artificial Intelligence and Data Analytics,"Curricular, Curricular-Dist, Curricular-SVM, Density-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, Reachability, Transitivity-Dir",9,1.0
+Northeastern University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+Northeastern University:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, NetSimile-DirSVM",2,1.0
+Northeastern University:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Northeastern University:Bachelor of Science in Artificial Intelligence,"LongestPath, Portrait",2,1.0
+Northeastern University:Bachelor of Science in Artificial Intelligence,"StructComplexity, WWL",2,1.0
+Northeastern University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Northeastern University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, LongestPath, Portrait",3,1.0
+Northeastern University:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability",3,1.0
+Northeastern University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, NetSimile-Dir, NetSimile-Dir-Dist",4,1.0
+Northeastern University:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, Transitivity-Dir",4,1.0
+Northeastern University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",6,1.0
+Northeastern University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait",9,1.0
+Northeastern University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, Density-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, Transitivity-Dir",13,1.0
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath",2,1.0
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir",2,1.0
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,"Density-Dir, WWL",2,1.0
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,"Portrait, StructComplexity",2,1.0
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, NetSimile-Dir-Dist",3,1.0
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-DirSVM",3,1.0
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, NetSimile-Dir-Dist, Portrait, StructComplexity",5,1.0
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, NetSimile-Dir-Dist, Portrait, StructComplexity",7,1.0
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LBD-Dir, LongestPath, NetSimile-Dir-Dist, Portrait, StructComplexity, Transitivity-Dir",9,1.0
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,1.0
+Ohio University-Main Campus:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity, Transitivity-Dir",13,1.0
+Pace University:Bachelor of Science in Artificial Intelligence,"Curricular, LongestPath",2,1.0
+Pace University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+Pace University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir",2,1.0
+Pace University:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Pace University:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Pace University:Bachelor of Science in Artificial Intelligence,"Portrait, StructComplexity",2,1.0
+Pace University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM, NetSimile-Dir-Dist",3,1.0
+Pace University:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability, WWL",3,1.0
+Pace University:Bachelor of Science in Artificial Intelligence,"Curricular, Degree-Dir, LongestPath, NetSimile-Dir",4,1.0
+Pace University:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Pace University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",8,1.0
+Pace University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Transitivity-Dir",10,1.0
+Pace University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,"Curricular, Curricular-Dist",2,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,"Curricular-SVM, LongestPath",2,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,"Density-Dir, Reachability",2,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,"LBD-Dir, Transitivity-Dir",2,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,"Portrait, StructComplexity",2,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,"LBD-Dir, Transitivity-Dir, WWL",3,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath",4,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,"Density-Dir, LBD-Dir, Reachability, Transitivity-Dir, WWL",5,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Engineering,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,"Curricular, Curricular-Dist",2,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,"Curricular-SVM, LongestPath",2,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,"Density-Dir, Reachability",2,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,"NetSimile-DirSVM, StructComplexity",2,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,"Curricular, Curricular-Dist, Portrait",3,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,"Density-Dir, LBD-Dir, Reachability",3,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,"Curricular-SVM, LongestPath, NetSimile-DirSVM, StructComplexity",4,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,"Density-Dir, LBD-Dir, Reachability, WWL",4,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,"Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, StructComplexity",7,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+Pennsylvania State University-Main Campus:Bachelor of Science in Artificial Intelligence Methods and Applications,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",11,1.0
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"Curricular, Curricular-Dist",2,1.0
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"Curricular-SVM, LongestPath",2,1.0
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"Degree-Dir, NetSimile-DirSVM",2,1.0
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"Density-Dir, Reachability",2,1.0
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"LBD-Dir, Transitivity-Dir",2,1.0
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"Curricular, Curricular-Dist, Portrait",3,1.0
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"Density-Dir, Reachability, WWL",3,1.0
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"Density-Dir, LBD-Dir, Reachability, Transitivity-Dir, WWL",5,0.496
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"Degree-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Transitivity-Dir",6,0.504
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"Degree-Dir, Density-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability, Transitivity-Dir, WWL",9,0.504
+Quinnipiac University:Bachelor of Science in Artificial Intelligence and Computing,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,0.496
+Rhode Island College:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist",2,1.0
+Rhode Island College:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Rhode Island College:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Rhode Island College:Bachelor of Science in Artificial Intelligence,"LongestPath, StructComplexity",2,1.0
+Rhode Island College:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Rhode Island College:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+Rhode Island College:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Rhode Island College:Bachelor of Science in Artificial Intelligence,"LongestPath, Portrait, StructComplexity",3,1.0
+Rhode Island College:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Rhode Island College:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, Transitivity-Dir",4,1.0
+Rhode Island College:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, Transitivity-Dir, WWL",5,1.0
+Rhode Island College:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+Rhode Island College:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+Rice University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist",2,1.0
+Rice University:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Rice University:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Rice University:Bachelor of Science in Artificial Intelligence,"LongestPath, StructComplexity",2,1.0
+Rice University:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+Rice University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Portrait",3,1.0
+Rice University:Bachelor of Science in Artificial Intelligence,"Degree-Dir, LongestPath, StructComplexity",3,1.0
+Rice University:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",3,1.0
+Rice University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Portrait",4,1.0
+Rice University:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, Transitivity-Dir",4,1.0
+Rice University:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, Transitivity-Dir, WWL",5,1.0
+Rice University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait",7,1.0
+Rice University:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir",2,1.0
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,"LongestPath, Portrait",2,1.0
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular, LongestPath, Portrait",3,1.0
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM, NetSimile-Dir-Dist",3,1.0
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, StructComplexity",3,1.0
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability, WWL",3,1.0
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-DirSVM, StructComplexity",4,1.0
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, NetSimile-Dir-Dist, Portrait",6,1.0
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+Rochester Institute of Technology:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,1.0
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Degree-Dir, NetSimile-Dir",2,1.0
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Density-Dir, Reachability",2,1.0
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"LBD-Dir, Transitivity-Dir",2,1.0
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"LongestPath, StructComplexity",2,1.0
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist",2,0.509
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Curricular-Dist, Curricular-SVM",2,0.491
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, StructComplexity",5,1.0
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Degree-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Transitivity-Dir",6,1.0
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity, WWL",7,1.0
+Tarleton State University:Bachelor of Science in Artificial Intelligence and Machine Learning,"Degree-Dir, Density-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability, Transitivity-Dir",8,1.0
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Portrait",2,1.0
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,"Curricular-SVM, NetSimile-DirSVM",2,1.0
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,"LongestPath, StructComplexity",2,1.0
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,"Curricular-Dist, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability",3,1.0
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, WWL",4,1.0
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, NetSimile-Dir, NetSimile-Dir-Dist, Portrait",5,1.0
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait",7,1.0
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Transitivity-Dir",8,1.0
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Transitivity-Dir",9,1.0
+The University of Tennessee-Knoxville:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, Density-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, Transitivity-Dir, WWL",13,1.0
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,"Curricular, Portrait",2,1.0
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir",2,1.0
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,"LongestPath, StructComplexity",2,1.0
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist, NetSimile-DirSVM",3,1.0
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability, WWL",3,1.0
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,"Degree-Dir, LongestPath, NetSimile-Dir, StructComplexity",4,1.0
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,"Curricular, Degree-Dir, LongestPath, NetSimile-Dir, Portrait, StructComplexity",6,1.0
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM, LBD-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Transitivity-Dir",6,1.0
+The University of Texas at El Paso:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,1.0
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,"Curricular, Portrait",2,1.0
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM",2,1.0
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-DirSVM",2,1.0
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, StructComplexity",2,1.0
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,"Curricular, LongestPath, Portrait",3,1.0
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability, WWL",3,1.0
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist, StructComplexity",3,1.0
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, StructComplexity",5,1.0
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,"Degree-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, StructComplexity, Transitivity-Dir",7,1.0
+University of California-San Diego:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Density-Dir, LongestPath, Portrait, Reachability, WWL",8,1.0
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,"Curricular, NetSimile-Dir-Dist",2,1.0
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,"Curricular-Dist, Portrait",2,1.0
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,"Curricular-SVM, LongestPath",2,1.0
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,"Degree-Dir, StructComplexity",2,1.0
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,"Density-Dir, Reachability",2,1.0
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,"LBD-Dir, Transitivity-Dir",2,1.0
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,"NetSimile-Dir, NetSimile-DirSVM",2,1.0
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,"Curricular-Dist, Portrait, WWL",3,1.0
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,"Curricular, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,"Curricular, Curricular-SVM, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",6,1.0
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, WWL",9,1.0
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,"Curricular, Curricular-Dist, Curricular-SVM, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Transitivity-Dir, WWL",11,1.0
+University of Delaware:Bachelor of Science in Artificial Intelligence Engineering,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir, WWL",13,1.0
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,"Curricular, NetSimile-Dir",2,1.0
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM",2,1.0
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,"LongestPath, StructComplexity",2,1.0
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,"Curricular, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM, Portrait",3,1.0
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability",3,1.0
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,"Curricular, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, WWL",4,1.0
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,"Curricular, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",5,1.0
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, Transitivity-Dir, WWL",5,1.0
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait",8,1.0
+University of Michigan-Flint:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath",2,1.0
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, NetSimile-Dir-Dist",3,1.0
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath, StructComplexity",3,1.0
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, NetSimile-Dir, NetSimile-Dir-Dist",4,1.0
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath, Portrait, StructComplexity",4,1.0
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",5,1.0
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",6,1.0
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Degree-Dir, Density-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Reachability",8,1.0
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, Density-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity",12,1.0
+University of Nebraska at Omaha:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, Density-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity, Transitivity-Dir",14,1.0
+University of New Haven:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist",2,1.0
+University of New Haven:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-DirSVM",2,1.0
+University of New Haven:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+University of New Haven:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+University of New Haven:Bachelor of Science in Artificial Intelligence,"LongestPath, StructComplexity",2,1.0
+University of New Haven:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+University of New Haven:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+University of New Haven:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability, WWL",3,1.0
+University of New Haven:Bachelor of Science in Artificial Intelligence,"LongestPath, Portrait, StructComplexity",3,1.0
+University of New Haven:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+University of New Haven:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+University of New Haven:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LBD-Dir, LongestPath, Portrait, StructComplexity, Transitivity-Dir",8,1.0
+University of New Haven:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,1.0
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,"Curricular, LongestPath",2,1.0
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, Curricular-SVM",2,1.0
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,"Degree-Dir, StructComplexity",2,1.0
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-DirSVM",2,1.0
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,"Curricular, LongestPath, Portrait",3,1.0
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir-Dist, StructComplexity",3,1.0
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir-Dist, StructComplexity, WWL",4,1.0
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, NetSimile-Dir, NetSimile-DirSVM, Portrait",7,1.0
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-DirSVM, Portrait, Transitivity-Dir",9,1.0
+University of North Carolina at Charlotte:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Density-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-DirSVM, Portrait, Reachability, Transitivity-Dir",11,1.0
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,"Curricular, LongestPath",2,1.0
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,"Degree-Dir, StructComplexity",2,1.0
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,"Curricular, LongestPath, Portrait",3,1.0
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",3,1.0
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-SVM, LongestPath, Portrait",4,1.0
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, StructComplexity",5,1.0
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, WWL",6,1.0
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,"Degree-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, StructComplexity, Transitivity-Dir",7,1.0
+University of Oklahoma-Norman Campus:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir, WWL",13,1.0
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,"Curricular, Portrait",2,1.0
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,"Curricular-Dist, Curricular-SVM",2,1.0
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,"Degree-Dir, NetSimile-Dir-Dist",2,1.0
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,"NetSimile-Dir, NetSimile-DirSVM",2,1.0
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,"Density-Dir, Reachability, WWL",3,1.0
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,"LBD-Dir, StructComplexity, Transitivity-Dir",3,1.0
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Portrait",4,1.0
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,"Degree-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, StructComplexity, Transitivity-Dir",7,1.0
+University of Pennsylvania:Bachelor of Science in Engineering in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Density-Dir, LongestPath, Portrait, Reachability, WWL",8,1.0
+University of South Florida:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist",2,1.0
+University of South Florida:Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath",2,1.0
+University of South Florida:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+University of South Florida:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+University of South Florida:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+University of South Florida:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability, WWL",3,1.0
+University of South Florida:Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",3,1.0
+University of South Florida:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath",4,1.0
+University of South Florida:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+University of South Florida:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+University of South Florida:Bachelor of Science in Artificial Intelligence,"Density-Dir, LBD-Dir, Reachability, Transitivity-Dir, WWL",5,1.0
+University of South Florida:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+University of South Florida:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+University of Southern California:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-SVM",2,1.0
+University of Southern California:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist",2,1.0
+University of Southern California:Bachelor of Science in Artificial Intelligence,"Degree-Dir, NetSimile-Dir",2,1.0
+University of Southern California:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+University of Southern California:Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+University of Southern California:Bachelor of Science in Artificial Intelligence,"LongestPath, StructComplexity",2,1.0
+University of Southern California:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-SVM, NetSimile-DirSVM",3,1.0
+University of Southern California:Bachelor of Science in Artificial Intelligence,"Curricular-Dist, NetSimile-Dir-Dist, Portrait",3,1.0
+University of Southern California:Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability, WWL",3,1.0
+University of Southern California:Bachelor of Science in Artificial Intelligence,"Degree-Dir, LongestPath, NetSimile-Dir, StructComplexity",4,1.0
+University of Southern California:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait",6,1.0
+University of Southern California:Bachelor of Science in Artificial Intelligence,"Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, StructComplexity, Transitivity-Dir",6,1.0
+University of Southern California:Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,1.0
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist",2,1.0
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,"LongestPath, Portrait",2,1.0
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM",3,1.0
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,"LBD-Dir, Transitivity-Dir, WWL",3,1.0
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, StructComplexity",4,1.0
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,"Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM",4,1.0
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait, StructComplexity",6,1.0
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,"Degree-Dir, LBD-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Transitivity-Dir, WWL",7,1.0
+University of Tulsa:Bachelor of Science in Applied Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Density-Dir, LongestPath, Portrait, Reachability, StructComplexity",8,1.0
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,"Curricular-Dist, Curricular-SVM",2,1.0
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,"Degree-Dir, NetSimile-DirSVM",2,1.0
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,"Density-Dir, Reachability",2,1.0
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,"LBD-Dir, Transitivity-Dir",2,1.0
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,"Curricular, NetSimile-Dir, NetSimile-Dir-Dist",3,1.0
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,"Curricular-Dist, Curricular-SVM, LongestPath",3,1.0
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,"LBD-Dir, Transitivity-Dir, WWL",3,1.0
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,"Curricular, NetSimile-Dir, NetSimile-Dir-Dist, StructComplexity",4,1.0
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,"Curricular-Dist, Curricular-SVM, LongestPath, Portrait",4,1.0
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, Portrait, StructComplexity",8,1.0
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+University of Wisconsin-Eau Claire:Artificial Intelligence Comprehensive Major,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, Density-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity",12,1.0
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist",2,1.0
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath",2,1.0
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Density-Dir, Reachability",2,1.0
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"NetSimile-Dir, NetSimile-Dir-Dist",2,1.0
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Portrait, StructComplexity",2,0.531
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Degree-Dir, StructComplexity",2,0.469
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LongestPath, Portrait",3,0.469
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, NetSimile-Dir, NetSimile-Dir-Dist",4,1.0
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LBD-Dir, LongestPath, Transitivity-Dir",4,0.531
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist",5,0.531
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Curricular-SVM, LBD-Dir, LongestPath, Portrait, Transitivity-Dir",5,0.469
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, StructComplexity",6,0.469
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, Portrait, StructComplexity",7,0.531
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, StructComplexity",7,0.469
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Degree-Dir, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",8,0.531
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity, Transitivity-Dir",12,1.0
+University of Wisconsin-Eau Claire:Bachelor of Arts or Bachelor of Science in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, Density-Dir, LBD-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity, Transitivity-Dir",14,1.0
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,"Curricular-Dist, Portrait",2,1.0
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,"Degree-Dir, StructComplexity",2,1.0
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,"Density-Dir, Reachability",2,1.0
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,"LBD-Dir, Transitivity-Dir",2,1.0
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,"NetSimile-Dir-Dist, NetSimile-DirSVM",2,1.0
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Portrait",3,1.0
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,"Degree-Dir, LongestPath, StructComplexity",3,1.0
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,"LBD-Dir, Transitivity-Dir, WWL",3,1.0
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, Portrait",4,1.0
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait",6,1.0
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait",7,1.0
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+Walsh College:Bachelor of Science in Information Technology Artificial Intelligence and Machine Learning,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, Density-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity",12,1.0
+Xavier University:Bachelor of Arts in Artificial Intelligence,"Degree-Dir, NetSimile-Dir",2,1.0
+Xavier University:Bachelor of Arts in Artificial Intelligence,"LBD-Dir, Transitivity-Dir",2,1.0
+Xavier University:Bachelor of Arts in Artificial Intelligence,"LongestPath, Portrait",2,1.0
+Xavier University:Bachelor of Arts in Artificial Intelligence,"NetSimile-Dir-Dist, NetSimile-DirSVM",2,1.0
+Xavier University:Bachelor of Arts in Artificial Intelligence,"Reachability, WWL",2,1.0
+Xavier University:Bachelor of Arts in Artificial Intelligence,"Curricular-Dist, LongestPath, Portrait",3,1.0
+Xavier University:Bachelor of Arts in Artificial Intelligence,"Density-Dir, Reachability, WWL",3,1.0
+Xavier University:Bachelor of Arts in Artificial Intelligence,"Curricular-Dist, Curricular-SVM, LongestPath, Portrait",4,1.0
+Xavier University:Bachelor of Arts in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, Portrait",5,1.0
+Xavier University:Bachelor of Arts in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait",7,1.0
+Xavier University:Bachelor of Arts in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, LongestPath, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",8,1.0
+Xavier University:Bachelor of Arts in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, StructComplexity",10,1.0
+Xavier University:Bachelor of Arts in Artificial Intelligence,"Curricular, Curricular-Dist, Curricular-SVM, Degree-Dir, Density-Dir, LongestPath, NetSimile-Dir, NetSimile-Dir-Dist, NetSimile-DirSVM, Portrait, Reachability, StructComplexity, WWL",13,1.0

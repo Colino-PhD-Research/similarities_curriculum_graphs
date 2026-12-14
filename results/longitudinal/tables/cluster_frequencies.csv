@@ -1,0 +1,1241 @@
+reference,cluster,size,fraction_of_runs
+replies,"AB, BFS",2,1.0
+replies,"AB-Dist, BFS-Dist",2,1.0
+replies,"Eigenvalues, d-RW-Dist",2,1.0
+replies,"IMIn&Known, IMKnown",2,1.0
+replies,"IMIn, RW",2,1.0
+replies,"LBD, Transitivity",2,1.0
+replies,"RW-Dist, RWR-Dist",2,1.0
+replies,"Degree, IMIn&Known, IMKnown",3,1.0
+replies,"Eigenvalues, NetSimileSVM, d-RW-Dist",3,1.0
+replies,"IMIn, RW, RWR",3,1.0
+replies,"LBD, NetSimile, Transitivity",3,1.0
+replies,"AB, AB-Dist, BFS, BFS-Dist",4,1.0
+replies,"Degree, IMIn&Known, IMKnown, NetSimile-Dist",4,1.0
+replies,"IMIn, RW, RW-Dist, RWR, RWR-Dist",5,1.0
+replies,"AB, AB-Dist, BFS, BFS-Dist, LBD, NetSimile, Transitivity",7,1.0
+replies,"Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist, NetSimileSVM, d-RW-Dist",7,1.0
+replies,"AB, AB-Dist, BFS, BFS-Dist, Density, LBD, NetSimile, Transitivity",8,1.0
+replies,"AB, AB-Dist, BFS, BFS-Dist, Density, IMIn, LBD, NetSimile, RW, RW-Dist, RWR, RWR-Dist, Transitivity",13,1.0
+replies-3day,"AB, BFS",2,1.0
+replies-3day,"AB-Dist, BFS-Dist",2,1.0
+replies-3day,"Density, Eigenvalues",2,1.0
+replies-3day,"IMIn&Known, IMKnown",2,1.0
+replies-3day,"LBD, Transitivity",2,1.0
+replies-3day,"IMIn, RW",2,0.492
+replies-3day,"NetSimile, RWR-Dist",2,0.492
+replies-3day,"NetSimile-Dist, RWR",2,0.12
+replies-3day,"AB, BFS, NetSimileSVM",3,1.0
+replies-3day,"Degree, IMIn&Known, IMKnown",3,1.0
+replies-3day,"AB-Dist, BFS-Dist, RWR-Dist",3,0.508
+replies-3day,"LBD, NetSimile, Transitivity",3,0.508
+replies-3day,"LBD, RW-Dist, Transitivity",3,0.492
+replies-3day,"Density, Eigenvalues, RW",3,0.259
+replies-3day,"Density, Eigenvalues, RWR",3,0.129
+replies-3day,"Degree, IMIn&Known, IMKnown, d-RW-Dist",4,1.0
+replies-3day,"AB-Dist, BFS-Dist, IMIn, RWR-Dist",4,0.508
+replies-3day,"LBD, NetSimile, RW-Dist, Transitivity",4,0.508
+replies-3day,"AB-Dist, BFS-Dist, NetSimile, RWR-Dist",4,0.492
+replies-3day,"Density, Eigenvalues, IMIn, RW",4,0.492
+replies-3day,"AB-Dist, BFS-Dist, NetSimile, NetSimile-Dist, RWR-Dist",5,0.492
+replies-3day,"AB-Dist, BFS-Dist, IMIn, NetSimile-Dist, RWR-Dist",5,0.259
+replies-3day,"Density, Eigenvalues, IMIn, RW, RWR",5,0.253
+replies-3day,"AB-Dist, BFS-Dist, IMIn, RW, RWR-Dist",5,0.249
+replies-3day,"LBD, NetSimile, NetSimile-Dist, RW-Dist, Transitivity",5,0.129
+replies-3day,"AB-Dist, BFS-Dist, IMIn, NetSimile-Dist, RWR, RWR-Dist",6,0.259
+replies-3day,"AB-Dist, BFS-Dist, NetSimile, NetSimile-Dist, RWR, RWR-Dist",6,0.239
+replies-3day,"Density, Eigenvalues, LBD, NetSimile, RW-Dist, Transitivity",6,0.12
+replies-3day,"Degree, IMIn&Known, IMKnown, LBD, RW-Dist, Transitivity, d-RW-Dist",7,0.239
+replies-3day,"AB-Dist, BFS-Dist, IMIn, NetSimile-Dist, RW, RWR, RWR-Dist",7,0.12
+replies-3day,"AB-Dist, BFS-Dist, LBD, NetSimile, NetSimile-Dist, RW-Dist, RWR-Dist, Transitivity",8,0.253
+replies-3day,"AB-Dist, BFS-Dist, Density, Eigenvalues, IMIn, RW, RWR, RWR-Dist",8,0.129
+replies-3day,"AB-Dist, BFS-Dist, Density, Eigenvalues, IMIn, NetSimile-Dist, RW, RWR, RWR-Dist",9,0.259
+replies-3day,"AB-Dist, BFS-Dist, Density, Eigenvalues, IMIn, NetSimile, NetSimile-Dist, RW, RWR, RWR-Dist",10,0.239
+replies-3day,"AB-Dist, BFS-Dist, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity",13,0.761
+replies-3day,"AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",17,1.0
+replies-7day,"Eigenvalues, LBD",2,1.0
+replies-7day,"IMIn&Known, IMKnown",2,1.0
+replies-7day,"NetSimile-Dist, RWR",2,1.0
+replies-7day,"BFS, RW",2,0.97
+replies-7day,"AB, NetSimile",2,0.723
+replies-7day,"BFS-Dist, IMIn",2,0.422
+replies-7day,"BFS-Dist, Density",2,0.394
+replies-7day,"AB-Dist, Transitivity",2,0.352
+replies-7day,"RWR-Dist, Transitivity",2,0.33
+replies-7day,"AB-Dist, RWR-Dist",2,0.318
+replies-7day,"Degree, IMIn",2,0.305
+replies-7day,"BFS, NetSimileSVM",2,0.016
+replies-7day,"BFS, d-RW-Dist",2,0.012
+replies-7day,"AB-Dist, RWR-Dist, Transitivity",3,1.0
+replies-7day,"IMIn&Known, IMKnown, RW-Dist",3,1.0
+replies-7day,"Density, NetSimile-Dist, RWR",3,0.606
+replies-7day,"BFS, NetSimileSVM, RW",3,0.471
+replies-7day,"Degree, IMIn, d-RW-Dist",3,0.305
+replies-7day,"AB, Eigenvalues, LBD",3,0.277
+replies-7day,"BFS-Dist, Density, IMIn",3,0.209
+replies-7day,"BFS-Dist, Degree, IMIn",3,0.199
+replies-7day,"BFS-Dist, Eigenvalues, LBD",3,0.184
+replies-7day,"BFS, NetSimileSVM, d-RW-Dist",3,0.01
+replies-7day,"IMIn&Known, IMKnown, NetSimileSVM, RW-Dist",4,0.504
+replies-7day,"Degree, IMIn&Known, IMKnown, RW-Dist",4,0.496
+replies-7day,"BFS-Dist, Degree, IMIn, d-RW-Dist",4,0.196
+replies-7day,"AB, Eigenvalues, LBD, NetSimile",4,0.159
+replies-7day,"BFS-Dist, Density, NetSimile-Dist, RWR",4,0.141
+replies-7day,"BFS-Dist, Eigenvalues, IMIn, LBD",4,0.064
+replies-7day,"AB-Dist, RW, RWR-Dist, Transitivity",4,0.03
+replies-7day,"AB-Dist, Eigenvalues, LBD, RWR-Dist, Transitivity",5,0.539
+replies-7day,"Degree, IMIn&Known, IMKnown, RW-Dist, d-RW-Dist",5,0.482
+replies-7day,"BFS-Dist, Density, IMIn, NetSimile-Dist, RWR",5,0.139
+replies-7day,"AB-Dist, NetSimile-Dist, RWR, RWR-Dist, Transitivity",5,0.091
+replies-7day,"AB, AB-Dist, NetSimile, RWR-Dist, Transitivity",5,0.018
+replies-7day,"AB-Dist, BFS-Dist, IMIn, RWR-Dist, Transitivity",5,0.015
+replies-7day,"Degree, IMIn&Known, IMKnown, NetSimileSVM, RW-Dist",5,0.004
+replies-7day,"BFS, BFS-Dist, Degree, IMIn, d-RW-Dist",5,0.001
+replies-7day,"BFS, IMIn&Known, IMKnown, NetSimileSVM, RW, RW-Dist",6,0.247
+replies-7day,"AB-Dist, BFS-Dist, Eigenvalues, LBD, RWR-Dist, Transitivity",6,0.12
+replies-7day,"AB, AB-Dist, Eigenvalues, LBD, RWR-Dist, Transitivity",6,0.118
+replies-7day,"AB-Dist, Density, NetSimile-Dist, RWR, RWR-Dist, Transitivity",6,0.035
+replies-7day,"BFS, IMIn&Known, IMKnown, NetSimileSVM, RW-Dist, d-RW-Dist",6,0.002
+replies-7day,"AB, AB-Dist, Eigenvalues, LBD, NetSimile, RWR-Dist, Transitivity",7,0.318
+replies-7day,"Degree, IMIn, IMIn&Known, IMKnown, NetSimileSVM, RW-Dist, d-RW-Dist",7,0.084
+replies-7day,"AB-Dist, BFS-Dist, Eigenvalues, IMIn, LBD, RWR-Dist, Transitivity",7,0.08
+replies-7day,"AB-Dist, Eigenvalues, LBD, NetSimile-Dist, RWR, RWR-Dist, Transitivity",7,0.053
+replies-7day,"AB-Dist, BFS-Dist, Density, NetSimile-Dist, RWR, RWR-Dist, Transitivity",7,0.044
+replies-7day,"BFS-Dist, Density, Eigenvalues, IMIn, LBD, NetSimile-Dist, RWR",7,0.035
+replies-7day,"BFS, Degree, IMIn&Known, IMKnown, NetSimileSVM, RW-Dist, d-RW-Dist",7,0.025
+replies-7day,"AB, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, RWR",7,0.005
+replies-7day,"BFS, Degree, IMIn&Known, IMKnown, NetSimileSVM, RW, RW-Dist, d-RW-Dist",8,0.224
+replies-7day,"AB-Dist, Density, Eigenvalues, LBD, NetSimile-Dist, RWR, RWR-Dist, Transitivity",8,0.093
+replies-7day,"AB-Dist, BFS-Dist, Density, IMIn, NetSimile-Dist, RWR, RWR-Dist, Transitivity",8,0.067
+replies-7day,"AB, AB-Dist, BFS-Dist, Eigenvalues, LBD, NetSimile, RWR-Dist, Transitivity",8,0.051
+replies-7day,"AB-Dist, BFS-Dist, Density, Eigenvalues, IMIn, LBD, RWR-Dist, Transitivity",8,0.038
+replies-7day,"AB, AB-Dist, BFS-Dist, Eigenvalues, IMIn, LBD, RWR-Dist, Transitivity",8,0.027
+replies-7day,"AB-Dist, IMIn&Known, IMKnown, NetSimileSVM, RW, RW-Dist, RWR-Dist, Transitivity",8,0.001
+replies-7day,"AB-Dist, BFS-Dist, Density, Eigenvalues, LBD, NetSimile-Dist, RWR, RWR-Dist, Transitivity",9,0.139
+replies-7day,"BFS, Degree, IMIn, IMIn&Known, IMKnown, NetSimileSVM, RW, RW-Dist, d-RW-Dist",9,0.083
+replies-7day,"AB, BFS-Dist, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, RWR",9,0.025
+replies-7day,"AB, AB-Dist, BFS-Dist, Density, Eigenvalues, IMIn, LBD, RWR-Dist, Transitivity",9,0.012
+replies-7day,"AB, AB-Dist, BFS-Dist, Eigenvalues, IMIn, LBD, NetSimile, RWR-Dist, Transitivity",9,0.012
+replies-7day,"AB-Dist, BFS-Dist, Density, Eigenvalues, IMIn, LBD, NetSimile-Dist, RWR, RWR-Dist, Transitivity",10,0.216
+replies-7day,"AB, AB-Dist, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, RWR, RWR-Dist, Transitivity",10,0.194
+replies-7day,"AB, AB-Dist, BFS-Dist, Density, Eigenvalues, IMIn, LBD, NetSimile, RWR-Dist, Transitivity",10,0.004
+replies-7day,"AB, BFS-Dist, Degree, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, RWR",10,0.003
+replies-7day,"AB-Dist, BFS, IMIn&Known, IMKnown, NetSimileSVM, RW, RW-Dist, RWR-Dist, Transitivity, d-RW-Dist",10,0.002
+replies-7day,"AB, AB-Dist, BFS-Dist, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, RWR, RWR-Dist, Transitivity",11,0.305
+replies-7day,"AB, AB-Dist, BFS-Dist, Density, Eigenvalues, IMIn, LBD, NetSimile-Dist, RWR, RWR-Dist, Transitivity",11,0.023
+replies-7day,"AB, AB-Dist, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, RW, RWR, RWR-Dist, Transitivity",11,0.002
+replies-7day,"AB, AB-Dist, BFS-Dist, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, RWR, RWR-Dist, Transitivity",12,0.471
+replies-7day,"AB, AB-Dist, BFS, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, RW, RWR, RWR-Dist, Transitivity",12,0.095
+replies-7day,"AB, AB-Dist, BFS, BFS-Dist, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, RW, RWR, RWR-Dist, Transitivity",13,0.158
+replies-7day,"AB, AB-Dist, BFS-Dist, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, RW, RWR, RWR-Dist, Transitivity",13,0.025
+replies-7day,"AB, AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",14,0.164
+replies-7day,"AB, AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, RW, RWR, RWR-Dist, Transitivity",14,0.001
+replies-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, RW, RWR, RWR-Dist, Transitivity, d-RW-Dist",16,0.17
+replies-7day,"AB, AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",17,0.247
+replies-cumulative,"AB, RW",2,1.0
+replies-cumulative,"AB-Dist, BFS-Dist",2,1.0
+replies-cumulative,"Density, IMIn",2,1.0
+replies-cumulative,"IMIn&Known, IMKnown",2,1.0
+replies-cumulative,"NetSimileSVM, RWR",2,1.0
+replies-cumulative,"NetSimile-Dist, d-RW-Dist",2,0.518
+replies-cumulative,"AB, BFS, RW",3,1.0
+replies-cumulative,"NetSimile-Dist, RW-Dist, d-RW-Dist",3,0.518
+replies-cumulative,"Density, Eigenvalues, IMIn",3,0.501
+replies-cumulative,"Density, IMIn, IMIn&Known, IMKnown",4,0.499
+replies-cumulative,"Density, Eigenvalues, IMIn, IMIn&Known, IMKnown",5,1.0
+replies-cumulative,"Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile",6,1.0
+replies-cumulative,"Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile",7,1.0
+replies-cumulative,"Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile",8,0.518
+replies-cumulative,"Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile, d-RW-Dist",8,0.482
+replies-cumulative,"Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, d-RW-Dist",9,0.482
+replies-cumulative,"Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW-Dist, d-RW-Dist",10,0.482
+replies-cumulative,"Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW-Dist, d-RW-Dist",11,1.0
+replies-cumulative,"Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, RWR, d-RW-Dist",13,1.0
+replies-cumulative,"Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, RWR, RWR-Dist, d-RW-Dist",14,1.0
+replies-cumulative,"AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, RWR, RWR-Dist, d-RW-Dist",16,1.0
+replies-cumulative,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist, d-RW-Dist",19,1.0
+retweets,"BFS-Dist, NetSimile-Dist",2,1.0
+retweets,"RW-Dist, RWR",2,0.698
+retweets,"BFS, RW",2,0.673
+retweets,"IMIn, d-RW-Dist",2,0.347
+retweets,"Transitivity, d-RW-Dist",2,0.339
+retweets,"IMIn, Transitivity",2,0.314
+retweets,"NetSimileSVM, RW",2,0.314
+retweets,"RWR, RWR-Dist",2,0.302
+retweets,"Degree, LBD",2,0.133
+retweets,"Density, IMKnown",2,0.125
+retweets,"Density, NetSimile",2,0.119
+retweets,"Eigenvalues, IMIn&Known",2,0.118
+retweets,"LBD, NetSimile",2,0.116
+retweets,"IMIn&Known, NetSimile",2,0.115
+retweets,"Degree, NetSimile",2,0.112
+retweets,"Eigenvalues, IMKnown",2,0.112
+retweets,"Eigenvalues, LBD",2,0.112
+retweets,"Degree, Density",2,0.111
+retweets,"Density, LBD",2,0.11
+retweets,"IMKnown, LBD",2,0.11
+retweets,"Density, Eigenvalues",2,0.108
+retweets,"Eigenvalues, NetSimile",2,0.108
+retweets,"Degree, IMKnown",2,0.107
+retweets,"IMIn&Known, LBD",2,0.104
+retweets,"IMKnown, NetSimile",2,0.104
+retweets,"Density, IMIn&Known",2,0.102
+retweets,"IMIn&Known, IMKnown",2,0.102
+retweets,"Degree, Eigenvalues",2,0.099
+retweets,"Degree, IMIn&Known",2,0.099
+retweets,"AB-Dist, RWR-Dist",2,0.072
+retweets,"AB-Dist, BFS",2,0.025
+retweets,"IMIn, Transitivity, d-RW-Dist",3,1.0
+retweets,"BFS, NetSimileSVM, RW",3,0.673
+retweets,"RW-Dist, RWR, RWR-Dist",3,0.302
+retweets,"Eigenvalues, IMKnown, NetSimile",3,0.047
+retweets,"Degree, IMKnown, NetSimile",3,0.043
+retweets,"Eigenvalues, IMIn&Known, NetSimile",3,0.043
+retweets,"Degree, Density, NetSimile",3,0.042
+retweets,"Degree, Eigenvalues, LBD",3,0.042
+retweets,"Density, Eigenvalues, NetSimile",3,0.041
+retweets,"Density, IMKnown, NetSimile",3,0.041
+retweets,"Eigenvalues, IMIn&Known, IMKnown",3,0.041
+retweets,"Eigenvalues, IMIn&Known, LBD",3,0.04
+retweets,"Degree, Density, IMIn&Known",3,0.039
+retweets,"Density, LBD, NetSimile",3,0.039
+retweets,"IMIn&Known, IMKnown, NetSimile",3,0.038
+retweets,"Degree, LBD, NetSimile",3,0.037
+retweets,"Density, Eigenvalues, IMKnown",3,0.037
+retweets,"Eigenvalues, IMKnown, LBD",3,0.037
+retweets,"Degree, Density, IMKnown",3,0.036
+retweets,"Degree, IMIn&Known, LBD",3,0.035
+retweets,"Degree, Density, Eigenvalues",3,0.034
+retweets,"Degree, IMIn&Known, NetSimile",3,0.034
+retweets,"Degree, Eigenvalues, IMIn&Known",3,0.033
+retweets,"Density, IMKnown, LBD",3,0.032
+retweets,"Degree, IMIn&Known, IMKnown",3,0.031
+retweets,"Density, Eigenvalues, LBD",3,0.031
+retweets,"Degree, IMKnown, LBD",3,0.03
+retweets,"Eigenvalues, LBD, NetSimile",3,0.03
+retweets,"Degree, Density, LBD",3,0.029
+retweets,"Degree, Eigenvalues, IMKnown",3,0.029
+retweets,"IMIn&Known, IMKnown, LBD",3,0.029
+retweets,"IMIn&Known, LBD, NetSimile",3,0.029
+retweets,"IMKnown, LBD, NetSimile",3,0.029
+retweets,"Density, Eigenvalues, IMIn&Known",3,0.028
+retweets,"Density, IMIn&Known, IMKnown",3,0.026
+retweets,"Density, IMIn&Known, LBD",3,0.026
+retweets,"Density, IMIn&Known, NetSimile",3,0.026
+retweets,"Degree, Eigenvalues, NetSimile",3,0.024
+retweets,"AB-Dist, BFS, RW",3,0.013
+retweets,"IMIn, RWR-Dist, Transitivity, d-RW-Dist",4,0.397
+retweets,"AB-Dist, IMIn, Transitivity, d-RW-Dist",4,0.365
+retweets,"NetSimileSVM, RW, RW-Dist, RWR",4,0.111
+retweets,"Degree, Density, IMKnown, NetSimile",4,0.027
+retweets,"Density, IMIn&Known, IMKnown, NetSimile",4,0.027
+retweets,"Degree, Eigenvalues, IMIn&Known, NetSimile",4,0.024
+retweets,"Degree, IMIn&Known, LBD, NetSimile",4,0.024
+retweets,"Degree, Density, IMIn&Known, IMKnown",4,0.023
+retweets,"Degree, Density, IMKnown, LBD",4,0.023
+retweets,"Degree, Eigenvalues, IMKnown, LBD",4,0.023
+retweets,"Degree, Eigenvalues, LBD, NetSimile",4,0.023
+retweets,"Degree, Density, Eigenvalues, IMKnown",4,0.021
+retweets,"Degree, Density, Eigenvalues, LBD",4,0.021
+retweets,"Degree, Density, IMIn&Known, LBD",4,0.021
+retweets,"Degree, IMIn&Known, IMKnown, NetSimile",4,0.021
+retweets,"Density, Eigenvalues, IMIn&Known, LBD",4,0.021
+retweets,"Eigenvalues, IMIn&Known, IMKnown, LBD",4,0.021
+retweets,"Eigenvalues, IMIn&Known, IMKnown, NetSimile",4,0.021
+retweets,"Degree, Eigenvalues, IMIn&Known, IMKnown",4,0.02
+retweets,"Density, Eigenvalues, IMIn&Known, IMKnown",4,0.02
+retweets,"Density, Eigenvalues, IMIn&Known, NetSimile",4,0.02
+retweets,"Density, IMIn&Known, LBD, NetSimile",4,0.02
+retweets,"Density, Eigenvalues, IMKnown, LBD",4,0.019
+retweets,"Degree, Density, LBD, NetSimile",4,0.018
+retweets,"Degree, IMIn&Known, IMKnown, LBD",4,0.018
+retweets,"Density, Eigenvalues, LBD, NetSimile",4,0.018
+retweets,"Eigenvalues, IMKnown, LBD, NetSimile",4,0.018
+retweets,"Degree, Density, Eigenvalues, IMIn&Known",4,0.017
+retweets,"Degree, Density, IMIn&Known, NetSimile",4,0.017
+retweets,"Density, IMIn&Known, IMKnown, LBD",4,0.017
+retweets,"Density, IMKnown, LBD, NetSimile",4,0.017
+retweets,"Degree, IMKnown, LBD, NetSimile",4,0.016
+retweets,"Density, Eigenvalues, IMKnown, NetSimile",4,0.016
+retweets,"Degree, Density, Eigenvalues, NetSimile",4,0.014
+retweets,"Degree, Eigenvalues, IMKnown, NetSimile",4,0.014
+retweets,"AB-Dist, BFS, NetSimileSVM, RW",4,0.013
+retweets,"Degree, Eigenvalues, IMIn&Known, LBD",4,0.013
+retweets,"Eigenvalues, IMIn&Known, LBD, NetSimile",4,0.013
+retweets,"IMIn&Known, IMKnown, LBD, NetSimile",4,0.012
+retweets,"AB-Dist, IMIn, RWR-Dist, Transitivity, d-RW-Dist",5,0.563
+retweets,"BFS, NetSimileSVM, RW, RW-Dist, RWR",5,0.235
+retweets,"NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist",5,0.042
+retweets,"Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile",5,0.034
+retweets,"Degree, Density, IMKnown, LBD, NetSimile",5,0.031
+retweets,"Degree, Eigenvalues, IMKnown, LBD, NetSimile",5,0.031
+retweets,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown",5,0.028
+retweets,"Degree, Density, Eigenvalues, IMIn&Known, NetSimile",5,0.028
+retweets,"Degree, Eigenvalues, IMIn&Known, LBD, NetSimile",5,0.028
+retweets,"Degree, Density, Eigenvalues, IMKnown, NetSimile",5,0.024
+retweets,"Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile",5,0.024
+retweets,"Degree, Density, Eigenvalues, LBD, NetSimile",5,0.022
+retweets,"Degree, Density, Eigenvalues, IMKnown, LBD",5,0.021
+retweets,"Degree, IMIn&Known, IMKnown, LBD, NetSimile",5,0.021
+retweets,"Degree, Density, Eigenvalues, IMIn&Known, LBD",5,0.02
+retweets,"Degree, Density, IMIn&Known, LBD, NetSimile",5,0.019
+retweets,"Degree, Eigenvalues, IMIn&Known, IMKnown, LBD",5,0.019
+retweets,"Density, Eigenvalues, IMIn&Known, LBD, NetSimile",5,0.018
+retweets,"Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile",5,0.018
+retweets,"Density, Eigenvalues, IMKnown, LBD, NetSimile",5,0.017
+retweets,"Density, Eigenvalues, IMIn&Known, IMKnown, LBD",5,0.016
+retweets,"Degree, Density, IMIn&Known, IMKnown, LBD",5,0.015
+retweets,"Degree, Density, IMIn&Known, IMKnown, NetSimile",5,0.015
+retweets,"Density, IMIn&Known, IMKnown, LBD, NetSimile",5,0.014
+retweets,"BFS, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist",6,0.094
+retweets,"Degree, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile",6,0.055
+retweets,"Degree, Density, Eigenvalues, IMKnown, LBD, NetSimile",6,0.051
+retweets,"Degree, Density, Eigenvalues, IMIn&Known, LBD, NetSimile",6,0.047
+retweets,"Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile",6,0.047
+retweets,"Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile",6,0.043
+retweets,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile",6,0.042
+retweets,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD",6,0.04
+retweets,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile",7,1.0
+retweets,"AB-Dist, BFS, NetSimileSVM, RW, RW-Dist, RWR, RWR-Dist",7,0.008
+retweets,"BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist",9,0.762
+retweets,"Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, Transitivity, d-RW-Dist",10,0.238
+retweets,"AB-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, Transitivity, d-RW-Dist",11,0.067
+retweets,"Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, RWR-Dist, Transitivity, d-RW-Dist",11,0.044
+retweets,"BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, Transitivity, d-RW-Dist",12,0.1
+retweets,"AB-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, RWR-Dist, Transitivity, d-RW-Dist",12,0.09
+retweets,"AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, Transitivity, d-RW-Dist",13,0.277
+retweets,"AB, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, Transitivity, d-RW-Dist",13,0.025
+retweets,"AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RWR-Dist, Transitivity, d-RW-Dist",14,0.698
+retweets,"AB, AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, Transitivity, d-RW-Dist",14,0.19
+retweets,"AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, Transitivity, d-RW-Dist",14,0.087
+retweets,"AB, AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RWR-Dist, Transitivity, d-RW-Dist",15,0.483
+retweets,"AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RWR-Dist, Transitivity, d-RW-Dist",15,0.215
+retweets,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, Transitivity, d-RW-Dist",15,0.099
+retweets,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RWR-Dist, Transitivity, d-RW-Dist",16,0.215
+retweets,"AB, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",16,0.005
+retweets,"AB, AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",17,0.344
+retweets,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",18,0.161
+retweets-cumulative,"BFS, NetSimileSVM",2,1.0
+retweets-cumulative,"RWR, d-RW-Dist",2,1.0
+retweets-cumulative,"BFS-Dist, RWR-Dist",2,0.29
+retweets-cumulative,"IMIn, RW-Dist",2,0.245
+retweets-cumulative,"AB, AB-Dist",2,0.234
+retweets-cumulative,"RWR-Dist, Transitivity",2,0.231
+retweets-cumulative,"AB, RW-Dist",2,0.227
+retweets-cumulative,"AB-Dist, IMIn",2,0.218
+retweets-cumulative,"AB-Dist, RW-Dist",2,0.213
+retweets-cumulative,"AB, IMIn",2,0.205
+retweets-cumulative,"Degree, Density",2,0.105
+retweets-cumulative,"LBD, NetSimile-Dist",2,0.103
+retweets-cumulative,"Degree, Eigenvalues",2,0.102
+retweets-cumulative,"NetSimile-Dist, RW",2,0.097
+retweets-cumulative,"Density, IMKnown",2,0.093
+retweets-cumulative,"Density, RW",2,0.092
+retweets-cumulative,"IMKnown, LBD",2,0.092
+retweets-cumulative,"Eigenvalues, NetSimile",2,0.091
+retweets-cumulative,"IMIn&Known, RW",2,0.091
+retweets-cumulative,"IMKnown, NetSimile",2,0.091
+retweets-cumulative,"IMIn&Known, LBD",2,0.09
+retweets-cumulative,"Density, IMIn&Known",2,0.086
+retweets-cumulative,"IMIn&Known, NetSimile-Dist",2,0.086
+retweets-cumulative,"Eigenvalues, RW",2,0.085
+retweets-cumulative,"Degree, RW",2,0.084
+retweets-cumulative,"IMIn&Known, NetSimile",2,0.084
+retweets-cumulative,"LBD, RW",2,0.083
+retweets-cumulative,"Degree, LBD",2,0.082
+retweets-cumulative,"Eigenvalues, NetSimile-Dist",2,0.082
+retweets-cumulative,"Degree, IMIn&Known",2,0.081
+retweets-cumulative,"IMIn&Known, IMKnown",2,0.081
+retweets-cumulative,"NetSimile, NetSimile-Dist",2,0.081
+retweets-cumulative,"Eigenvalues, IMIn&Known",2,0.08
+retweets-cumulative,"Eigenvalues, LBD",2,0.08
+retweets-cumulative,"Degree, NetSimile",2,0.079
+retweets-cumulative,"Density, Eigenvalues",2,0.079
+retweets-cumulative,"Density, NetSimile",2,0.078
+retweets-cumulative,"Degree, IMKnown",2,0.075
+retweets-cumulative,"LBD, NetSimile",2,0.073
+retweets-cumulative,"NetSimile, RW",2,0.072
+retweets-cumulative,"Density, LBD",2,0.071
+retweets-cumulative,"IMKnown, NetSimile-Dist",2,0.071
+retweets-cumulative,"Degree, NetSimile-Dist",2,0.07
+retweets-cumulative,"Density, NetSimile-Dist",2,0.07
+retweets-cumulative,"IMKnown, RW",2,0.069
+retweets-cumulative,"Eigenvalues, IMKnown",2,0.066
+retweets-cumulative,"BFS-Dist, Transitivity",2,0.053
+retweets-cumulative,"AB, IMIn, RW-Dist",3,0.177
+retweets-cumulative,"AB-Dist, IMIn, RW-Dist",3,0.165
+retweets-cumulative,"AB, AB-Dist, RW-Dist",3,0.164
+retweets-cumulative,"AB, AB-Dist, IMIn",3,0.152
+retweets-cumulative,"BFS-Dist, RWR-Dist, Transitivity",3,0.12
+retweets-cumulative,"BFS, NetSimileSVM, RWR-Dist",3,0.109
+retweets-cumulative,"Degree, LBD, RW",3,0.025
+retweets-cumulative,"NetSimile, NetSimile-Dist, RW",3,0.025
+retweets-cumulative,"Degree, IMIn&Known, NetSimile-Dist",3,0.024
+retweets-cumulative,"Density, IMKnown, LBD",3,0.024
+retweets-cumulative,"Eigenvalues, IMKnown, LBD",3,0.024
+retweets-cumulative,"Degree, Density, Eigenvalues",3,0.023
+retweets-cumulative,"Degree, Density, NetSimile",3,0.023
+retweets-cumulative,"Degree, NetSimile, NetSimile-Dist",3,0.023
+retweets-cumulative,"Density, Eigenvalues, RW",3,0.023
+retweets-cumulative,"Eigenvalues, IMIn&Known, NetSimile",3,0.023
+retweets-cumulative,"Degree, IMIn&Known, NetSimile",3,0.022
+retweets-cumulative,"Density, IMIn&Known, NetSimile",3,0.022
+retweets-cumulative,"Eigenvalues, IMIn&Known, LBD",3,0.022
+retweets-cumulative,"Eigenvalues, IMIn&Known, RW",3,0.022
+retweets-cumulative,"IMIn&Known, IMKnown, LBD",3,0.022
+retweets-cumulative,"IMKnown, LBD, NetSimile-Dist",3,0.022
+retweets-cumulative,"LBD, NetSimile, RW",3,0.022
+retweets-cumulative,"Degree, Density, IMIn&Known",3,0.021
+retweets-cumulative,"Degree, Density, IMKnown",3,0.021
+retweets-cumulative,"Degree, Eigenvalues, RW",3,0.021
+retweets-cumulative,"Density, NetSimile-Dist, RW",3,0.021
+retweets-cumulative,"Degree, Eigenvalues, NetSimile",3,0.02
+retweets-cumulative,"Degree, IMIn&Known, IMKnown",3,0.02
+retweets-cumulative,"Degree, NetSimile, RW",3,0.02
+retweets-cumulative,"Density, IMIn&Known, NetSimile-Dist",3,0.02
+retweets-cumulative,"Density, IMKnown, NetSimile",3,0.02
+retweets-cumulative,"Density, LBD, RW",3,0.02
+retweets-cumulative,"Eigenvalues, NetSimile, RW",3,0.02
+retweets-cumulative,"IMIn&Known, NetSimile, RW",3,0.02
+retweets-cumulative,"Degree, LBD, NetSimile",3,0.019
+retweets-cumulative,"Density, IMIn&Known, LBD",3,0.019
+retweets-cumulative,"Density, IMKnown, NetSimile-Dist",3,0.019
+retweets-cumulative,"Density, NetSimile, NetSimile-Dist",3,0.019
+retweets-cumulative,"Eigenvalues, IMKnown, NetSimile-Dist",3,0.019
+retweets-cumulative,"IMIn&Known, LBD, NetSimile-Dist",3,0.019
+retweets-cumulative,"IMIn&Known, LBD, RW",3,0.019
+retweets-cumulative,"IMKnown, NetSimile, NetSimile-Dist",3,0.019
+retweets-cumulative,"IMKnown, NetSimile, RW",3,0.019
+retweets-cumulative,"LBD, NetSimile-Dist, RW",3,0.019
+retweets-cumulative,"Degree, IMKnown, RW",3,0.018
+retweets-cumulative,"Degree, LBD, NetSimile-Dist",3,0.018
+retweets-cumulative,"Degree, NetSimile-Dist, RW",3,0.018
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known",3,0.018
+retweets-cumulative,"Density, IMIn&Known, IMKnown",3,0.018
+retweets-cumulative,"Eigenvalues, LBD, NetSimile",3,0.018
+retweets-cumulative,"Eigenvalues, LBD, RW",3,0.018
+retweets-cumulative,"RWR, RWR-Dist, d-RW-Dist",3,0.018
+retweets-cumulative,"Degree, Eigenvalues, LBD",3,0.017
+retweets-cumulative,"Density, Eigenvalues, IMKnown",3,0.017
+retweets-cumulative,"Density, Eigenvalues, NetSimile-Dist",3,0.017
+retweets-cumulative,"Eigenvalues, IMIn&Known, NetSimile-Dist",3,0.017
+retweets-cumulative,"Eigenvalues, LBD, NetSimile-Dist",3,0.017
+retweets-cumulative,"Eigenvalues, NetSimile, NetSimile-Dist",3,0.017
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known",3,0.016
+retweets-cumulative,"Degree, IMIn&Known, RW",3,0.016
+retweets-cumulative,"Degree, IMKnown, NetSimile",3,0.016
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown",3,0.016
+retweets-cumulative,"IMIn&Known, IMKnown, RW",3,0.016
+retweets-cumulative,"IMIn&Known, NetSimile, NetSimile-Dist",3,0.016
+retweets-cumulative,"IMIn&Known, NetSimile-Dist, RW",3,0.016
+retweets-cumulative,"Degree, Density, RW",3,0.015
+retweets-cumulative,"Degree, Eigenvalues, NetSimile-Dist",3,0.015
+retweets-cumulative,"Density, Eigenvalues, NetSimile",3,0.015
+retweets-cumulative,"Density, IMKnown, RW",3,0.015
+retweets-cumulative,"IMKnown, LBD, RW",3,0.015
+retweets-cumulative,"Degree, Density, LBD",3,0.014
+retweets-cumulative,"Degree, IMKnown, LBD",3,0.014
+retweets-cumulative,"Density, LBD, NetSimile-Dist",3,0.014
+retweets-cumulative,"Eigenvalues, IMKnown, NetSimile",3,0.014
+retweets-cumulative,"Eigenvalues, NetSimile-Dist, RW",3,0.014
+retweets-cumulative,"IMKnown, LBD, NetSimile",3,0.014
+retweets-cumulative,"Degree, Density, NetSimile-Dist",3,0.013
+retweets-cumulative,"Degree, IMKnown, NetSimile-Dist",3,0.013
+retweets-cumulative,"Density, IMIn&Known, RW",3,0.013
+retweets-cumulative,"Eigenvalues, IMKnown, RW",3,0.013
+retweets-cumulative,"LBD, NetSimile, NetSimile-Dist",3,0.013
+retweets-cumulative,"Degree, Eigenvalues, IMKnown",3,0.012
+retweets-cumulative,"Degree, IMIn&Known, LBD",3,0.012
+retweets-cumulative,"Density, LBD, NetSimile",3,0.012
+retweets-cumulative,"Density, NetSimile, RW",3,0.012
+retweets-cumulative,"IMIn&Known, LBD, NetSimile",3,0.012
+retweets-cumulative,"IMIn&Known, IMKnown, NetSimile-Dist",3,0.011
+retweets-cumulative,"IMIn&Known, IMKnown, NetSimile",3,0.01
+retweets-cumulative,"Density, Eigenvalues, LBD",3,0.008
+retweets-cumulative,"IMKnown, NetSimile-Dist, RW",3,0.007
+retweets-cumulative,"AB, AB-Dist, IMIn, RW-Dist",4,1.0
+retweets-cumulative,"BFS, NetSimileSVM, RWR, d-RW-Dist",4,0.045
+retweets-cumulative,"BFS, NetSimileSVM, RWR-Dist, Transitivity",4,0.04
+retweets-cumulative,"BFS-Dist, RWR, RWR-Dist, d-RW-Dist",4,0.019
+retweets-cumulative,"Degree, Eigenvalues, LBD, NetSimile",4,0.017
+retweets-cumulative,"Degree, Density, LBD, RW",4,0.014
+retweets-cumulative,"Eigenvalues, IMKnown, LBD, RW",4,0.013
+retweets-cumulative,"RWR, RWR-Dist, Transitivity, d-RW-Dist",4,0.013
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown",4,0.012
+retweets-cumulative,"Degree, Density, IMKnown, NetSimile",4,0.012
+retweets-cumulative,"IMIn&Known, LBD, NetSimile-Dist, RW",4,0.012
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown",4,0.011
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, RW",4,0.011
+retweets-cumulative,"Eigenvalues, IMIn&Known, LBD, NetSimile-Dist",4,0.011
+retweets-cumulative,"Eigenvalues, IMIn&Known, LBD, RW",4,0.011
+retweets-cumulative,"Eigenvalues, IMKnown, NetSimile, NetSimile-Dist",4,0.011
+retweets-cumulative,"IMIn&Known, IMKnown, NetSimile, RW",4,0.011
+retweets-cumulative,"Degree, Density, NetSimile, RW",4,0.01
+retweets-cumulative,"Degree, IMIn&Known, LBD, NetSimile",4,0.01
+retweets-cumulative,"Degree, IMKnown, LBD, RW",4,0.01
+retweets-cumulative,"Degree, LBD, NetSimile, RW",4,0.01
+retweets-cumulative,"Density, Eigenvalues, NetSimile, NetSimile-Dist",4,0.01
+retweets-cumulative,"Density, IMIn&Known, IMKnown, LBD",4,0.01
+retweets-cumulative,"Density, IMIn&Known, NetSimile-Dist, RW",4,0.01
+retweets-cumulative,"Density, LBD, NetSimile, NetSimile-Dist",4,0.01
+retweets-cumulative,"Eigenvalues, IMIn&Known, NetSimile, NetSimile-Dist",4,0.01
+retweets-cumulative,"Degree, Density, Eigenvalues, LBD",4,0.009
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, LBD",4,0.009
+retweets-cumulative,"Density, Eigenvalues, IMKnown, NetSimile",4,0.009
+retweets-cumulative,"Density, Eigenvalues, NetSimile-Dist, RW",4,0.009
+retweets-cumulative,"Density, IMKnown, NetSimile-Dist, RW",4,0.009
+retweets-cumulative,"Density, LBD, NetSimile-Dist, RW",4,0.009
+retweets-cumulative,"Density, NetSimile, NetSimile-Dist, RW",4,0.009
+retweets-cumulative,"Eigenvalues, IMIn&Known, NetSimile-Dist, RW",4,0.009
+retweets-cumulative,"Eigenvalues, LBD, NetSimile, RW",4,0.009
+retweets-cumulative,"IMIn&Known, NetSimile, NetSimile-Dist, RW",4,0.009
+retweets-cumulative,"LBD, NetSimile, NetSimile-Dist, RW",4,0.009
+retweets-cumulative,"Degree, Density, IMIn&Known, LBD",4,0.008
+retweets-cumulative,"Degree, Density, IMIn&Known, NetSimile",4,0.008
+retweets-cumulative,"Degree, Density, IMIn&Known, NetSimile-Dist",4,0.008
+retweets-cumulative,"Degree, Density, IMIn&Known, RW",4,0.008
+retweets-cumulative,"Degree, IMIn&Known, LBD, RW",4,0.008
+retweets-cumulative,"Degree, IMKnown, NetSimile, RW",4,0.008
+retweets-cumulative,"Degree, LBD, NetSimile, NetSimile-Dist",4,0.008
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, NetSimile",4,0.008
+retweets-cumulative,"Density, Eigenvalues, IMKnown, RW",4,0.008
+retweets-cumulative,"Density, Eigenvalues, NetSimile, RW",4,0.008
+retweets-cumulative,"Density, IMIn&Known, LBD, NetSimile",4,0.008
+retweets-cumulative,"Density, IMIn&Known, LBD, NetSimile-Dist",4,0.008
+retweets-cumulative,"Density, IMIn&Known, NetSimile, RW",4,0.008
+retweets-cumulative,"Density, IMKnown, LBD, NetSimile-Dist",4,0.008
+retweets-cumulative,"Density, IMKnown, LBD, RW",4,0.008
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, NetSimile",4,0.008
+retweets-cumulative,"Eigenvalues, IMIn&Known, LBD, NetSimile",4,0.008
+retweets-cumulative,"Eigenvalues, IMKnown, LBD, NetSimile",4,0.008
+retweets-cumulative,"Eigenvalues, IMKnown, LBD, NetSimile-Dist",4,0.008
+retweets-cumulative,"Eigenvalues, LBD, NetSimile-Dist, RW",4,0.008
+retweets-cumulative,"IMIn&Known, IMKnown, LBD, RW",4,0.008
+retweets-cumulative,"IMIn&Known, LBD, NetSimile, RW",4,0.008
+retweets-cumulative,"IMKnown, NetSimile, NetSimile-Dist, RW",4,0.008
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known",4,0.007
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, LBD",4,0.007
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, LBD",4,0.007
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, RW",4,0.007
+retweets-cumulative,"Degree, Eigenvalues, NetSimile-Dist, RW",4,0.007
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, NetSimile",4,0.007
+retweets-cumulative,"Degree, IMIn&Known, LBD, NetSimile-Dist",4,0.007
+retweets-cumulative,"Degree, IMIn&Known, NetSimile-Dist, RW",4,0.007
+retweets-cumulative,"Degree, IMKnown, LBD, NetSimile",4,0.007
+retweets-cumulative,"Density, Eigenvalues, IMKnown, LBD",4,0.007
+retweets-cumulative,"Density, IMIn&Known, IMKnown, RW",4,0.007
+retweets-cumulative,"Density, IMKnown, LBD, NetSimile",4,0.007
+retweets-cumulative,"Density, IMKnown, NetSimile, NetSimile-Dist",4,0.007
+retweets-cumulative,"Density, LBD, NetSimile, RW",4,0.007
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, RW",4,0.007
+retweets-cumulative,"Degree, Density, Eigenvalues, NetSimile-Dist",4,0.006
+retweets-cumulative,"Degree, Density, IMKnown, NetSimile-Dist",4,0.006
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, NetSimile",4,0.006
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, NetSimile",4,0.006
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, NetSimile-Dist",4,0.006
+retweets-cumulative,"Degree, Eigenvalues, LBD, RW",4,0.006
+retweets-cumulative,"Degree, Eigenvalues, NetSimile, NetSimile-Dist",4,0.006
+retweets-cumulative,"Degree, Eigenvalues, NetSimile, RW",4,0.006
+retweets-cumulative,"Degree, IMKnown, NetSimile, NetSimile-Dist",4,0.006
+retweets-cumulative,"Degree, LBD, NetSimile-Dist, RW",4,0.006
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, NetSimile-Dist",4,0.006
+retweets-cumulative,"Density, IMIn&Known, IMKnown, NetSimile",4,0.006
+retweets-cumulative,"Density, IMIn&Known, IMKnown, NetSimile-Dist",4,0.006
+retweets-cumulative,"Density, IMKnown, NetSimile, RW",4,0.006
+retweets-cumulative,"Eigenvalues, IMIn&Known, NetSimile, RW",4,0.006
+retweets-cumulative,"IMIn&Known, IMKnown, LBD, NetSimile-Dist",4,0.006
+retweets-cumulative,"IMKnown, LBD, NetSimile-Dist, RW",4,0.006
+retweets-cumulative,"Degree, Density, Eigenvalues, NetSimile",4,0.005
+retweets-cumulative,"Degree, Density, Eigenvalues, RW",4,0.005
+retweets-cumulative,"Degree, Density, LBD, NetSimile",4,0.005
+retweets-cumulative,"Degree, Density, NetSimile-Dist, RW",4,0.005
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown",4,0.005
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, NetSimile-Dist",4,0.005
+retweets-cumulative,"Degree, Eigenvalues, LBD, NetSimile-Dist",4,0.005
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, NetSimile-Dist",4,0.005
+retweets-cumulative,"Degree, IMKnown, LBD, NetSimile-Dist",4,0.005
+retweets-cumulative,"Degree, IMKnown, NetSimile-Dist, RW",4,0.005
+retweets-cumulative,"Degree, NetSimile, NetSimile-Dist, RW",4,0.005
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown",4,0.005
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, RW",4,0.005
+retweets-cumulative,"Density, Eigenvalues, IMKnown, NetSimile-Dist",4,0.005
+retweets-cumulative,"Density, Eigenvalues, LBD, RW",4,0.005
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, LBD",4,0.005
+retweets-cumulative,"Eigenvalues, IMKnown, NetSimile, RW",4,0.005
+retweets-cumulative,"IMIn&Known, IMKnown, LBD, NetSimile",4,0.005
+retweets-cumulative,"IMIn&Known, IMKnown, NetSimile, NetSimile-Dist",4,0.005
+retweets-cumulative,"IMIn&Known, IMKnown, NetSimile-Dist, RW",4,0.005
+retweets-cumulative,"IMKnown, LBD, NetSimile, RW",4,0.005
+retweets-cumulative,"Degree, Density, IMKnown, LBD",4,0.004
+retweets-cumulative,"Degree, Density, IMKnown, RW",4,0.004
+retweets-cumulative,"Degree, Density, LBD, NetSimile-Dist",4,0.004
+retweets-cumulative,"Degree, Density, NetSimile, NetSimile-Dist",4,0.004
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, RW",4,0.004
+retweets-cumulative,"Degree, IMIn&Known, NetSimile, NetSimile-Dist",4,0.004
+retweets-cumulative,"Degree, IMIn&Known, NetSimile, RW",4,0.004
+retweets-cumulative,"Density, IMIn&Known, NetSimile, NetSimile-Dist",4,0.004
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist",4,0.004
+retweets-cumulative,"Eigenvalues, NetSimile, NetSimile-Dist, RW",4,0.004
+retweets-cumulative,"Density, Eigenvalues, LBD, NetSimile",4,0.003
+retweets-cumulative,"Density, Eigenvalues, LBD, NetSimile-Dist",4,0.003
+retweets-cumulative,"Eigenvalues, IMKnown, NetSimile-Dist, RW",4,0.003
+retweets-cumulative,"Eigenvalues, LBD, NetSimile, NetSimile-Dist",4,0.003
+retweets-cumulative,"IMIn&Known, LBD, NetSimile, NetSimile-Dist",4,0.003
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, LBD",4,0.002
+retweets-cumulative,"Density, IMIn&Known, LBD, RW",4,0.002
+retweets-cumulative,"IMKnown, LBD, NetSimile, NetSimile-Dist",4,0.001
+retweets-cumulative,"AB, AB-Dist, IMIn, RW-Dist, Transitivity",5,0.38
+retweets-cumulative,"AB, AB-Dist, BFS-Dist, IMIn, RW-Dist",5,0.365
+retweets-cumulative,"BFS, NetSimileSVM, RWR, RWR-Dist, d-RW-Dist",5,0.015
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, LBD, NetSimile",5,0.012
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, NetSimile",5,0.01
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, LBD, RW",5,0.01
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, NetSimile",5,0.009
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, LBD",5,0.009
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile",5,0.009
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, LBD, RW",5,0.009
+retweets-cumulative,"Density, Eigenvalues, IMKnown, NetSimile-Dist, RW",5,0.009
+retweets-cumulative,"Density, IMIn&Known, IMKnown, LBD, NetSimile",5,0.009
+retweets-cumulative,"Degree, Density, IMIn&Known, LBD, RW",5,0.008
+retweets-cumulative,"Degree, Density, IMKnown, LBD, NetSimile",5,0.008
+retweets-cumulative,"Degree, Density, IMKnown, NetSimile, RW",5,0.008
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, LBD, NetSimile-Dist",5,0.008
+retweets-cumulative,"Degree, IMIn&Known, LBD, NetSimile-Dist, RW",5,0.008
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, LBD, NetSimile",5,0.008
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, LBD, NetSimile-Dist",5,0.008
+retweets-cumulative,"Density, Eigenvalues, IMKnown, NetSimile, NetSimile-Dist",5,0.008
+retweets-cumulative,"Density, IMKnown, LBD, NetSimile, NetSimile-Dist",5,0.008
+retweets-cumulative,"IMIn&Known, LBD, NetSimile, NetSimile-Dist, RW",5,0.008
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, NetSimile-Dist",5,0.007
+retweets-cumulative,"Degree, Density, NetSimile, NetSimile-Dist, RW",5,0.007
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, LBD",5,0.007
+retweets-cumulative,"Degree, Eigenvalues, LBD, NetSimile, RW",5,0.007
+retweets-cumulative,"Degree, IMKnown, LBD, NetSimile, NetSimile-Dist",5,0.007
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, NetSimile, NetSimile-Dist",5,0.007
+retweets-cumulative,"Density, IMIn&Known, IMKnown, LBD, NetSimile-Dist",5,0.007
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, LBD",5,0.006
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, NetSimile",5,0.006
+retweets-cumulative,"Degree, Density, IMIn&Known, NetSimile, RW",5,0.006
+retweets-cumulative,"Degree, Density, IMKnown, LBD, NetSimile-Dist",5,0.006
+retweets-cumulative,"Degree, Density, LBD, NetSimile, RW",5,0.006
+retweets-cumulative,"Degree, Density, LBD, NetSimile-Dist, RW",5,0.006
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, LBD, NetSimile",5,0.006
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, NetSimile-Dist, RW",5,0.006
+retweets-cumulative,"Degree, Eigenvalues, LBD, NetSimile-Dist, RW",5,0.006
+retweets-cumulative,"Degree, Eigenvalues, NetSimile, NetSimile-Dist, RW",5,0.006
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist",5,0.006
+retweets-cumulative,"Degree, IMIn&Known, LBD, NetSimile, NetSimile-Dist",5,0.006
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, LBD",5,0.006
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, NetSimile-Dist, RW",5,0.006
+retweets-cumulative,"Density, Eigenvalues, IMKnown, LBD, NetSimile",5,0.006
+retweets-cumulative,"Density, IMIn&Known, IMKnown, LBD, RW",5,0.006
+retweets-cumulative,"Density, IMIn&Known, IMKnown, NetSimile-Dist, RW",5,0.006
+retweets-cumulative,"Eigenvalues, IMKnown, LBD, NetSimile, NetSimile-Dist",5,0.006
+retweets-cumulative,"Eigenvalues, LBD, NetSimile, NetSimile-Dist, RW",5,0.006
+retweets-cumulative,"IMKnown, LBD, NetSimile, NetSimile-Dist, RW",5,0.006
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, RW",5,0.005
+retweets-cumulative,"Degree, Density, Eigenvalues, NetSimile-Dist, RW",5,0.005
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, NetSimile-Dist",5,0.005
+retweets-cumulative,"Degree, Density, IMIn&Known, LBD, NetSimile",5,0.005
+retweets-cumulative,"Degree, Density, IMIn&Known, LBD, NetSimile-Dist",5,0.005
+retweets-cumulative,"Degree, Density, IMIn&Known, NetSimile, NetSimile-Dist",5,0.005
+retweets-cumulative,"Degree, Density, IMKnown, NetSimile-Dist, RW",5,0.005
+retweets-cumulative,"Degree, Eigenvalues, LBD, NetSimile, NetSimile-Dist",5,0.005
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, LBD, NetSimile",5,0.005
+retweets-cumulative,"Degree, IMKnown, LBD, NetSimile, RW",5,0.005
+retweets-cumulative,"Density, Eigenvalues, IMKnown, LBD, RW",5,0.005
+retweets-cumulative,"Density, Eigenvalues, LBD, NetSimile, RW",5,0.005
+retweets-cumulative,"Density, IMIn&Known, NetSimile, NetSimile-Dist, RW",5,0.005
+retweets-cumulative,"Density, IMKnown, NetSimile, NetSimile-Dist, RW",5,0.005
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile-Dist",5,0.005
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist",5,0.005
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist, RW",5,0.005
+retweets-cumulative,"Eigenvalues, IMKnown, LBD, NetSimile-Dist, RW",5,0.005
+retweets-cumulative,"Eigenvalues, IMKnown, NetSimile, NetSimile-Dist, RW",5,0.005
+retweets-cumulative,"IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW",5,0.005
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, RW",5,0.004
+retweets-cumulative,"Degree, Density, Eigenvalues, LBD, NetSimile",5,0.004
+retweets-cumulative,"Degree, Density, IMIn&Known, NetSimile-Dist, RW",5,0.004
+retweets-cumulative,"Degree, Density, IMKnown, LBD, RW",5,0.004
+retweets-cumulative,"Degree, Density, IMKnown, NetSimile, NetSimile-Dist",5,0.004
+retweets-cumulative,"Degree, Density, LBD, NetSimile, NetSimile-Dist",5,0.004
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist",5,0.004
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, NetSimile, NetSimile-Dist",5,0.004
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, NetSimile, RW",5,0.004
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, LBD, RW",5,0.004
+retweets-cumulative,"Degree, IMIn&Known, LBD, NetSimile, RW",5,0.004
+retweets-cumulative,"Degree, IMIn&Known, NetSimile, NetSimile-Dist, RW",5,0.004
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile",5,0.004
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, LBD, RW",5,0.004
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, NetSimile, RW",5,0.004
+retweets-cumulative,"Density, Eigenvalues, IMKnown, LBD, NetSimile-Dist",5,0.004
+retweets-cumulative,"Density, Eigenvalues, IMKnown, NetSimile, RW",5,0.004
+retweets-cumulative,"Density, Eigenvalues, LBD, NetSimile-Dist, RW",5,0.004
+retweets-cumulative,"Density, Eigenvalues, NetSimile, NetSimile-Dist, RW",5,0.004
+retweets-cumulative,"Density, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist",5,0.004
+retweets-cumulative,"Density, IMIn&Known, LBD, NetSimile, NetSimile-Dist",5,0.004
+retweets-cumulative,"Density, IMIn&Known, LBD, NetSimile-Dist, RW",5,0.004
+retweets-cumulative,"Density, LBD, NetSimile, NetSimile-Dist, RW",5,0.004
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown",5,0.003
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, LBD",5,0.003
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, NetSimile-Dist",5,0.003
+retweets-cumulative,"Degree, Density, Eigenvalues, LBD, NetSimile-Dist",5,0.003
+retweets-cumulative,"Degree, Density, Eigenvalues, NetSimile, NetSimile-Dist",5,0.003
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, RW",5,0.003
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, RW",5,0.003
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, LBD, NetSimile-Dist",5,0.003
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, LBD, RW",5,0.003
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, NetSimile, NetSimile-Dist",5,0.003
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, NetSimile, RW",5,0.003
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, RW",5,0.003
+retweets-cumulative,"Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist",5,0.003
+retweets-cumulative,"Density, IMIn&Known, IMKnown, NetSimile, RW",5,0.003
+retweets-cumulative,"Density, IMIn&Known, LBD, NetSimile, RW",5,0.003
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile",5,0.003
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, NetSimile, RW",5,0.003
+retweets-cumulative,"Eigenvalues, IMIn&Known, LBD, NetSimile-Dist, RW",5,0.003
+retweets-cumulative,"Eigenvalues, IMKnown, LBD, NetSimile, RW",5,0.003
+retweets-cumulative,"IMIn&Known, IMKnown, LBD, NetSimile, RW",5,0.003
+retweets-cumulative,"Degree, Density, Eigenvalues, LBD, RW",5,0.002
+retweets-cumulative,"Degree, Density, Eigenvalues, NetSimile, RW",5,0.002
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, NetSimile-Dist, RW",5,0.002
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, NetSimile-Dist, RW",5,0.002
+retweets-cumulative,"Degree, IMKnown, LBD, NetSimile-Dist, RW",5,0.002
+retweets-cumulative,"Degree, LBD, NetSimile, NetSimile-Dist, RW",5,0.002
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist",5,0.002
+retweets-cumulative,"Density, IMKnown, LBD, NetSimile, RW",5,0.002
+retweets-cumulative,"Density, IMKnown, LBD, NetSimile-Dist, RW",5,0.002
+retweets-cumulative,"Eigenvalues, IMIn&Known, LBD, NetSimile, NetSimile-Dist",5,0.002
+retweets-cumulative,"IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist",5,0.002
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, NetSimile, RW",5,0.001
+retweets-cumulative,"Degree, IMKnown, NetSimile, NetSimile-Dist, RW",5,0.001
+retweets-cumulative,"IMIn&Known, IMKnown, LBD, NetSimile-Dist, RW",5,0.001
+retweets-cumulative,"AB, AB-Dist, BFS-Dist, IMIn, RW-Dist, Transitivity",6,0.387
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile-Dist",6,0.011
+retweets-cumulative,"BFS, NetSimileSVM, RWR, RWR-Dist, Transitivity, d-RW-Dist",6,0.01
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, LBD, RW",6,0.01
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, LBD, NetSimile, RW",6,0.01
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD",6,0.009
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, NetSimile, NetSimile-Dist",6,0.009
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, NetSimile, NetSimile-Dist, RW",6,0.009
+retweets-cumulative,"Density, Eigenvalues, IMKnown, LBD, NetSimile, RW",6,0.009
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile",6,0.008
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, RW",6,0.008
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, LBD, NetSimile, NetSimile-Dist",6,0.008
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, LBD, NetSimile, RW",6,0.008
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist",6,0.008
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, NetSimile, RW",6,0.007
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, LBD, NetSimile-Dist",6,0.007
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, NetSimile, RW",6,0.007
+retweets-cumulative,"Degree, Density, IMKnown, NetSimile, NetSimile-Dist, RW",6,0.007
+retweets-cumulative,"Degree, Density, LBD, NetSimile, NetSimile-Dist, RW",6,0.007
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile",6,0.007
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, LBD, NetSimile-Dist, RW",6,0.007
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, NetSimile, NetSimile-Dist, RW",6,0.007
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, LBD, NetSimile-Dist, RW",6,0.007
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist",6,0.007
+retweets-cumulative,"Density, IMIn&Known, IMKnown, LBD, NetSimile-Dist, RW",6,0.007
+retweets-cumulative,"Density, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",6,0.007
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile-Dist, RW",6,0.007
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist",6,0.006
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, NetSimile, NetSimile-Dist",6,0.006
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, NetSimile, RW",6,0.006
+retweets-cumulative,"Degree, Density, Eigenvalues, NetSimile, NetSimile-Dist, RW",6,0.006
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile-Dist",6,0.006
+retweets-cumulative,"Degree, Density, IMKnown, LBD, NetSimile, RW",6,0.006
+retweets-cumulative,"Degree, Density, IMKnown, LBD, NetSimile-Dist, RW",6,0.006
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, RW",6,0.006
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, LBD, NetSimile, RW",6,0.006
+retweets-cumulative,"Degree, Eigenvalues, LBD, NetSimile, NetSimile-Dist, RW",6,0.006
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist, RW",6,0.006
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, LBD, NetSimile, NetSimile-Dist",6,0.006
+retweets-cumulative,"Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist",6,0.006
+retweets-cumulative,"Density, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW",6,0.006
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, RW",6,0.006
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, LBD, NetSimile-Dist",6,0.005
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, LBD, NetSimile",6,0.005
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, LBD, RW",6,0.005
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist",6,0.005
+retweets-cumulative,"Degree, Density, IMIn&Known, LBD, NetSimile, NetSimile-Dist",6,0.005
+retweets-cumulative,"Degree, Density, IMIn&Known, LBD, NetSimile-Dist, RW",6,0.005
+retweets-cumulative,"Degree, Density, IMIn&Known, NetSimile, NetSimile-Dist, RW",6,0.005
+retweets-cumulative,"Degree, Density, IMKnown, LBD, NetSimile, NetSimile-Dist",6,0.005
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, LBD, RW",6,0.005
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist",6,0.005
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, LBD, NetSimile-Dist, RW",6,0.005
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, LBD, NetSimile, RW",6,0.005
+retweets-cumulative,"IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",6,0.005
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, LBD, NetSimile",6,0.004
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, LBD, RW",6,0.004
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, NetSimile-Dist, RW",6,0.004
+retweets-cumulative,"Degree, Density, Eigenvalues, LBD, NetSimile-Dist, RW",6,0.004
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, NetSimile-Dist, RW",6,0.004
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile-Dist",6,0.004
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, LBD, NetSimile, NetSimile-Dist",6,0.004
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, NetSimile, NetSimile-Dist, RW",6,0.004
+retweets-cumulative,"Degree, IMIn&Known, LBD, NetSimile, NetSimile-Dist, RW",6,0.004
+retweets-cumulative,"Degree, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",6,0.004
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist",6,0.004
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile, RW",6,0.004
+retweets-cumulative,"Density, Eigenvalues, IMKnown, NetSimile, NetSimile-Dist, RW",6,0.004
+retweets-cumulative,"Density, IMIn&Known, IMKnown, LBD, NetSimile, RW",6,0.004
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW",6,0.004
+retweets-cumulative,"Eigenvalues, IMIn&Known, LBD, NetSimile, NetSimile-Dist, RW",6,0.004
+retweets-cumulative,"Degree, Density, Eigenvalues, LBD, NetSimile, RW",6,0.003
+retweets-cumulative,"Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, RW",6,0.003
+retweets-cumulative,"Eigenvalues, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",6,0.003
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, NetSimile-Dist, RW",6,0.002
+retweets-cumulative,"Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist",6,0.002
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile",6,0.002
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW",6,0.002
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile",6,0.002
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, LBD, RW",6,0.002
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, LBD, NetSimile-Dist, RW",6,0.002
+retweets-cumulative,"Density, Eigenvalues, IMKnown, LBD, NetSimile, NetSimile-Dist",6,0.002
+retweets-cumulative,"Density, Eigenvalues, IMKnown, LBD, NetSimile-Dist, RW",6,0.002
+retweets-cumulative,"Density, IMIn&Known, LBD, NetSimile, NetSimile-Dist, RW",6,0.002
+retweets-cumulative,"Degree, Density, IMIn&Known, LBD, NetSimile, RW",6,0.001
+retweets-cumulative,"AB, AB-Dist, BFS-Dist, IMIn, RW-Dist, RWR-Dist, Transitivity",7,0.387
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, RW",7,0.015
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile, RW",7,0.013
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, LBD, NetSimile, NetSimile-Dist, RW",7,0.013
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile, RW",7,0.012
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile",7,0.011
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, LBD, NetSimile, NetSimile-Dist",7,0.011
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, NetSimile, NetSimile-Dist, RW",7,0.011
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist",7,0.011
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist",7,0.01
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, LBD, NetSimile, RW",7,0.01
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, RW",7,0.01
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW",7,0.01
+retweets-cumulative,"Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",7,0.01
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, LBD, NetSimile, NetSimile-Dist",7,0.009
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, RW",7,0.009
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, LBD, NetSimile, NetSimile-Dist, RW",7,0.009
+retweets-cumulative,"Density, Eigenvalues, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",7,0.009
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, LBD, NetSimile-Dist, RW",7,0.008
+retweets-cumulative,"Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, RW",7,0.008
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile-Dist, RW",7,0.008
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW",7,0.008
+retweets-cumulative,"Degree, Density, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",7,0.008
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, LBD, NetSimile-Dist, RW",7,0.007
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist",7,0.007
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile-Dist",7,0.006
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist, RW",7,0.006
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, LBD, NetSimile, RW",7,0.006
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist",7,0.006
+retweets-cumulative,"Degree, Density, IMIn&Known, LBD, NetSimile, NetSimile-Dist, RW",7,0.006
+retweets-cumulative,"Degree, Eigenvalues, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",7,0.006
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile-Dist, RW",7,0.006
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, NetSimile, NetSimile-Dist, RW",7,0.005
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW",7,0.005
+retweets-cumulative,"Degree, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",7,0.005
+retweets-cumulative,"Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",7,0.005
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile-Dist, RW",7,0.003
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, LBD, NetSimile, NetSimile-Dist, RW",8,0.037
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, RW",8,0.033
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile-Dist, RW",8,0.032
+retweets-cumulative,"Degree, Density, Eigenvalues, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",8,0.032
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist",8,0.031
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, RW",8,0.028
+retweets-cumulative,"Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",8,0.028
+retweets-cumulative,"Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",8,0.027
+retweets-cumulative,"Degree, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",8,0.02
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW",9,1.0
+retweets-cumulative,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RWR, d-RW-Dist",11,0.745
+retweets-cumulative,"AB, AB-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist",13,0.255
+retweets-cumulative,"BFS, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, d-RW-Dist",13,0.216
+retweets-cumulative,"AB, AB-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist, Transitivity",14,0.075
+retweets-cumulative,"AB, AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist",14,0.045
+retweets-cumulative,"AB, AB-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, d-RW-Dist",15,0.12
+retweets-cumulative,"AB, AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist, Transitivity",15,0.054
+retweets-cumulative,"AB, AB-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",16,0.112
+retweets-cumulative,"AB, AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, d-RW-Dist",16,0.079
+retweets-cumulative,"AB, AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR-Dist, Transitivity",16,0.031
+retweets-cumulative,"AB, AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",17,0.207
+retweets-cumulative,"AB, AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RW, RW-Dist, RWR, RWR-Dist, Transitivity, d-RW-Dist",18,0.579
+yahoo,"AB, AB-Dist",2,1.0
+yahoo,"BFS, BFS-Dist",2,1.0
+yahoo,"IMIn&Known, IMKnown",2,1.0
+yahoo,"IMIn, Transitivity",2,1.0
+yahoo,"LBD, RW-Dist",2,1.0
+yahoo,"RWR, d-RW-Dist",2,1.0
+yahoo,"Degree, IMIn&Known, IMKnown",3,1.0
+yahoo,"IMIn, RWR-Dist, Transitivity",3,1.0
+yahoo,"RW, RWR, d-RW-Dist",3,1.0
+yahoo,"AB, AB-Dist, BFS, BFS-Dist",4,1.0
+yahoo,"Degree, Density, IMIn&Known, IMKnown",4,1.0
+yahoo,"Degree, Density, IMIn&Known, IMKnown, NetSimile",5,1.0
+yahoo,"Degree, Density, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist",6,1.0
+yahoo,"AB, AB-Dist, BFS, BFS-Dist, RW, RWR, d-RW-Dist",7,1.0
+yahoo,"Degree, Density, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM",7,1.0
+yahoo,"Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist",9,1.0
+yahoo,"AB, AB-Dist, BFS, BFS-Dist, IMIn, RW, RWR, RWR-Dist, Transitivity, d-RW-Dist",10,1.0
+yahoo,"Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist",10,1.0
+yahoo-4day,"AB-Dist, Density",2,1.0
+yahoo-4day,"LBD, RWR",2,1.0
+yahoo-4day,"NetSimile, NetSimileSVM",2,1.0
+yahoo-4day,"RW-Dist, RWR-Dist",2,0.837
+yahoo-4day,"BFS, BFS-Dist",2,0.661
+yahoo-4day,"IMIn, IMIn&Known",2,0.509
+yahoo-4day,"IMIn&Known, IMKnown",2,0.491
+yahoo-4day,"AB, RW",2,0.329
+yahoo-4day,"IMIn, RW",2,0.251
+yahoo-4day,"Degree, RW",2,0.213
+yahoo-4day,"BFS-Dist, RW",2,0.207
+yahoo-4day,"AB, RWR-Dist",2,0.163
+yahoo-4day,"RW-Dist, d-RW-Dist",2,0.163
+yahoo-4day,"AB, Degree",2,0.111
+yahoo-4day,"AB, Eigenvalues",2,0.059
+yahoo-4day,"BFS, Eigenvalues",2,0.008
+yahoo-4day,"AB-Dist, Density, Transitivity",3,0.987
+yahoo-4day,"RW-Dist, RWR-Dist, d-RW-Dist",3,0.837
+yahoo-4day,"IMIn, IMIn&Known, IMKnown",3,0.749
+yahoo-4day,"NetSimile, NetSimile-Dist, NetSimileSVM",3,0.572
+yahoo-4day,"Degree, NetSimile, NetSimileSVM",3,0.428
+yahoo-4day,"AB, Degree, RW",3,0.284
+yahoo-4day,"BFS-Dist, IMIn, RW",3,0.132
+yahoo-4day,"BFS, BFS-Dist, Eigenvalues",3,0.124
+yahoo-4day,"Eigenvalues, RW-Dist, d-RW-Dist",3,0.079
+yahoo-4day,"AB, Eigenvalues, RWR-Dist",3,0.066
+yahoo-4day,"AB, LBD, RWR",3,0.051
+yahoo-4day,"IMIn&Known, IMKnown, NetSimile-Dist",3,0.046
+yahoo-4day,"AB, Degree, Eigenvalues",3,0.037
+yahoo-4day,"BFS-Dist, Degree, RW",3,0.022
+yahoo-4day,"AB, IMIn, RW",3,0.003
+yahoo-4day,"AB, RWR-Dist, Transitivity",3,0.001
+yahoo-4day,"Eigenvalues, RW-Dist, RWR-Dist, d-RW-Dist",4,0.617
+yahoo-4day,"Degree, NetSimile, NetSimile-Dist, NetSimileSVM",4,0.537
+yahoo-4day,"AB, LBD, RW, RWR",4,0.15
+yahoo-4day,"IMIn, IMIn&Known, IMKnown, RW",4,0.08
+yahoo-4day,"AB, LBD, RWR, RWR-Dist",4,0.033
+yahoo-4day,"BFS, BFS-Dist, IMIn, RW",4,0.032
+yahoo-4day,"AB, Degree, LBD, RWR",4,0.026
+yahoo-4day,"AB, BFS-Dist, Degree, RW",4,0.011
+yahoo-4day,"AB, Degree, IMIn, RW",4,0.011
+yahoo-4day,"AB, Degree, NetSimile, NetSimileSVM",4,0.01
+yahoo-4day,"BFS, IMIn, IMIn&Known, IMKnown",4,0.01
+yahoo-4day,"AB-Dist, BFS, Density, Transitivity",4,0.007
+yahoo-4day,"AB, BFS, BFS-Dist, Eigenvalues",4,0.005
+yahoo-4day,"AB, BFS-Dist, IMIn, RW",4,0.005
+yahoo-4day,"BFS, BFS-Dist, Degree, RW",4,0.004
+yahoo-4day,"AB, BFS, Eigenvalues, RWR-Dist",4,0.001
+yahoo-4day,"BFS, BFS-Dist, IMIn, IMIn&Known, IMKnown",5,0.389
+yahoo-4day,"BFS-Dist, IMIn, IMIn&Known, IMKnown, RW",5,0.261
+yahoo-4day,"AB, Degree, LBD, RW, RWR",5,0.16
+yahoo-4day,"AB, Eigenvalues, RW-Dist, RWR-Dist, d-RW-Dist",5,0.142
+yahoo-4day,"IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM",5,0.049
+yahoo-4day,"LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR",5,0.041
+yahoo-4day,"AB, Degree, NetSimile, NetSimile-Dist, NetSimileSVM",5,0.034
+yahoo-4day,"AB, BFS, BFS-Dist, Eigenvalues, RWR-Dist",5,0.013
+yahoo-4day,"AB-Dist, Density, IMIn&Known, IMKnown, NetSimile-Dist",5,0.013
+yahoo-4day,"AB, BFS-Dist, Degree, IMIn, RW",5,0.011
+yahoo-4day,"IMIn, IMIn&Known, IMKnown, NetSimile-Dist, RW",5,0.009
+yahoo-4day,"Degree, IMIn, NetSimile, NetSimileSVM, RW",5,0.007
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, Eigenvalues",5,0.004
+yahoo-4day,"BFS, Eigenvalues, RW-Dist, RWR-Dist, d-RW-Dist",5,0.004
+yahoo-4day,"BFS, BFS-Dist, Eigenvalues, IMIn, RW",5,0.003
+yahoo-4day,"BFS, BFS-Dist, Degree, Eigenvalues, RW",5,0.002
+yahoo-4day,"AB, Degree, Eigenvalues, NetSimile, NetSimileSVM",5,0.001
+yahoo-4day,"AB, IMIn, LBD, RW, RWR",5,0.001
+yahoo-4day,"Degree, LBD, NetSimile, NetSimileSVM, RWR",5,0.001
+yahoo-4day,"BFS, BFS-Dist, IMIn, IMIn&Known, IMKnown, RW",6,0.29
+yahoo-4day,"IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM",6,0.165
+yahoo-4day,"Degree, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR",6,0.149
+yahoo-4day,"AB, Degree, NetSimile, NetSimile-Dist, NetSimileSVM, RW",6,0.078
+yahoo-4day,"BFS, BFS-Dist, Eigenvalues, RW-Dist, RWR-Dist, d-RW-Dist",6,0.055
+yahoo-4day,"AB, Degree, Eigenvalues, RW-Dist, RWR-Dist, d-RW-Dist",6,0.016
+yahoo-4day,"Degree, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM",6,0.012
+yahoo-4day,"AB, Degree, LBD, NetSimile, NetSimileSVM, RWR",6,0.008
+yahoo-4day,"BFS-Dist, IMIn, IMIn&Known, IMKnown, NetSimile-Dist, RW",6,0.008
+yahoo-4day,"AB, Degree, IMIn, LBD, RW, RWR",6,0.007
+yahoo-4day,"BFS, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM",6,0.005
+yahoo-4day,"AB, BFS-Dist, Degree, LBD, RW, RWR",6,0.004
+yahoo-4day,"AB, Degree, IMIn, NetSimile, NetSimileSVM, RW",6,0.004
+yahoo-4day,"AB, BFS-Dist, IMIn, LBD, RW, RWR",6,0.003
+yahoo-4day,"AB-Dist, BFS, Density, IMIn&Known, IMKnown, NetSimile-Dist",6,0.001
+yahoo-4day,"BFS-Dist, Degree, NetSimile, NetSimile-Dist, NetSimileSVM, RW",6,0.001
+yahoo-4day,"AB, Degree, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR",7,0.062
+yahoo-4day,"IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW",7,0.027
+yahoo-4day,"IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR",7,0.013
+yahoo-4day,"AB, BFS, BFS-Dist, Eigenvalues, RW-Dist, RWR-Dist, d-RW-Dist",7,0.009
+yahoo-4day,"AB-Dist, Density, IMIn&Known, IMKnown, LBD, NetSimile-Dist, RWR",7,0.007
+yahoo-4day,"BFS, BFS-Dist, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM",7,0.007
+yahoo-4day,"BFS, BFS-Dist, IMIn, IMIn&Known, IMKnown, NetSimile-Dist, RW",7,0.007
+yahoo-4day,"AB-Dist, BFS, BFS-Dist, Density, IMIn, RW, Transitivity",7,0.006
+yahoo-4day,"AB, BFS-Dist, Degree, IMIn, LBD, RW, RWR",7,0.005
+yahoo-4day,"AB, Degree, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM",7,0.005
+yahoo-4day,"AB-Dist, BFS, Density, IMIn, IMIn&Known, IMKnown, Transitivity",7,0.003
+yahoo-4day,"BFS, BFS-Dist, Degree, IMIn, IMIn&Known, IMKnown, RW",7,0.003
+yahoo-4day,"BFS, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM",7,0.003
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, Eigenvalues, RW, RWR-Dist",7,0.002
+yahoo-4day,"AB, BFS-Dist, Degree, NetSimile, NetSimile-Dist, NetSimileSVM, RW",7,0.002
+yahoo-4day,"AB-Dist, BFS, BFS-Dist, Density, IMIn&Known, IMKnown, NetSimile-Dist",7,0.002
+yahoo-4day,"BFS, BFS-Dist, Degree, IMIn, NetSimile, NetSimileSVM, RW",7,0.002
+yahoo-4day,"BFS, Degree, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM",7,0.002
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, Eigenvalues, IMIn, RW",7,0.001
+yahoo-4day,"AB, BFS, BFS-Dist, Eigenvalues, IMIn, RW, RWR-Dist",7,0.001
+yahoo-4day,"AB, BFS-Dist, Degree, IMIn, NetSimile, NetSimileSVM, RW",7,0.001
+yahoo-4day,"Degree, IMIn, LBD, NetSimile, NetSimileSVM, RW, RWR",7,0.001
+yahoo-4day,"AB, Degree, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",8,0.212
+yahoo-4day,"BFS, BFS-Dist, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM",8,0.125
+yahoo-4day,"AB-Dist, BFS, BFS-Dist, Density, IMIn, IMIn&Known, IMKnown, Transitivity",8,0.093
+yahoo-4day,"Degree, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW",8,0.044
+yahoo-4day,"IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR",8,0.044
+yahoo-4day,"AB-Dist, Density, IMIn&Known, IMKnown, LBD, NetSimile-Dist, RWR, Transitivity",8,0.005
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, IMIn, NetSimile, NetSimileSVM, RW",8,0.004
+yahoo-4day,"Degree, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR",8,0.004
+yahoo-4day,"AB, Degree, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR, RWR-Dist",8,0.003
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, Eigenvalues, RW-Dist, RWR-Dist, d-RW-Dist",8,0.002
+yahoo-4day,"AB, Degree, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR",8,0.001
+yahoo-4day,"AB, Degree, IMIn, LBD, NetSimile, NetSimileSVM, RW, RWR",8,0.001
+yahoo-4day,"BFS, BFS-Dist, Degree, Eigenvalues, IMIn, NetSimile, NetSimileSVM, RW",8,0.001
+yahoo-4day,"BFS, BFS-Dist, Degree, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM",9,0.116
+yahoo-4day,"AB-Dist, BFS, BFS-Dist, Density, IMIn, IMIn&Known, IMKnown, RW, Transitivity",9,0.076
+yahoo-4day,"AB, Degree, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW",9,0.043
+yahoo-4day,"BFS, BFS-Dist, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW",9,0.042
+yahoo-4day,"AB, Degree, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR",9,0.011
+yahoo-4day,"BFS-Dist, Degree, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW",9,0.006
+yahoo-4day,"IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",9,0.006
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, Eigenvalues, IMIn, NetSimile, NetSimileSVM, RW",9,0.003
+yahoo-4day,"AB, BFS-Dist, Degree, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",9,0.003
+yahoo-4day,"AB-Dist, BFS, BFS-Dist, Density, IMIn, IMIn&Known, IMKnown, NetSimile-Dist, RW",9,0.003
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, Eigenvalues, RW, RW-Dist, RWR-Dist, d-RW-Dist",9,0.002
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, IMIn, NetSimile, NetSimileSVM, RW, RWR-Dist",9,0.001
+yahoo-4day,"AB, BFS-Dist, Degree, IMIn, LBD, NetSimile, NetSimileSVM, RW, RWR",9,0.001
+yahoo-4day,"BFS, BFS-Dist, Degree, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW",10,0.145
+yahoo-4day,"Degree, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",10,0.019
+yahoo-4day,"AB, BFS-Dist, Degree, IMIn, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW",10,0.003
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, Eigenvalues, IMIn, NetSimile, NetSimileSVM, RW, RWR-Dist",10,0.002
+yahoo-4day,"AB, Degree, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR, RWR-Dist",10,0.001
+yahoo-4day,"AB-Dist, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR, Transitivity",10,0.001
+yahoo-4day,"AB, Degree, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",11,0.111
+yahoo-4day,"BFS, BFS-Dist, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",11,0.03
+yahoo-4day,"AB-Dist, Density, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR, Transitivity",11,0.002
+yahoo-4day,"BFS-Dist, Degree, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",11,0.002
+yahoo-4day,"AB, Degree, Eigenvalues, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, RWR, RWR-Dist, d-RW-Dist",11,0.001
+yahoo-4day,"AB-Dist, Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR, Transitivity",11,0.001
+yahoo-4day,"BFS, BFS-Dist, Degree, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",12,0.117
+yahoo-4day,"AB, BFS-Dist, Degree, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",12,0.013
+yahoo-4day,"AB, AB-Dist, Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RWR, Transitivity",12,0.002
+yahoo-4day,"AB-Dist, Density, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity",12,0.002
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, Eigenvalues, IMIn, NetSimile, NetSimileSVM, RW, RW-Dist, RWR-Dist, d-RW-Dist",12,0.001
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",13,0.474
+yahoo-4day,"AB-Dist, Degree, Density, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity",13,0.009
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",14,0.079
+yahoo-4day,"AB, AB-Dist, Degree, Density, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity",14,0.055
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, RWR-Dist",14,0.051
+yahoo-4day,"AB-Dist, BFS, BFS-Dist, Density, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity",14,0.016
+yahoo-4day,"AB-Dist, BFS, BFS-Dist, Degree, Density, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",14,0.002
+yahoo-4day,"AB-Dist, BFS, BFS-Dist, Degree, Density, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity",15,0.142
+yahoo-4day,"AB, BFS, BFS-Dist, Degree, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, RWR-Dist",15,0.008
+yahoo-4day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",15,0.006
+yahoo-4day,"AB, AB-Dist, BFS-Dist, Degree, Density, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity",15,0.004
+yahoo-4day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity",16,0.617
+yahoo-4day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity",17,0.084
+yahoo-4day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, RWR-Dist, Transitivity",17,0.056
+yahoo-4day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, RWR-Dist, Transitivity",18,0.011
+yahoo-7day,"BFS-Dist, Degree",2,1.0
+yahoo-7day,"RW, RWR",2,1.0
+yahoo-7day,"Density, LBD",2,0.609
+yahoo-7day,"IMIn, RWR-Dist",2,0.56
+yahoo-7day,"LBD, d-RW-Dist",2,0.391
+yahoo-7day,"BFS, NetSimile",2,0.349
+yahoo-7day,"NetSimile, NetSimileSVM",2,0.329
+yahoo-7day,"BFS, NetSimileSVM",2,0.322
+yahoo-7day,"IMIn&Known, IMKnown",2,0.244
+yahoo-7day,"AB, Transitivity",2,0.243
+yahoo-7day,"AB-Dist, RW-Dist",2,0.237
+yahoo-7day,"AB, IMKnown",2,0.222
+yahoo-7day,"IMIn&Known, Transitivity",2,0.218
+yahoo-7day,"IMKnown, Transitivity",2,0.21
+yahoo-7day,"AB, IMIn&Known",2,0.203
+yahoo-7day,"Eigenvalues, RWR-Dist",2,0.013
+yahoo-7day,"BFS, NetSimile, NetSimileSVM",3,1.0
+yahoo-7day,"Density, LBD, d-RW-Dist",3,0.548
+yahoo-7day,"BFS-Dist, Degree, NetSimile-Dist",3,0.524
+yahoo-7day,"IMIn, RW, RWR",3,0.44
+yahoo-7day,"Eigenvalues, RW, RWR",3,0.246
+yahoo-7day,"AB, IMIn&Known, Transitivity",3,0.173
+yahoo-7day,"AB, IMIn&Known, IMKnown",3,0.169
+yahoo-7day,"AB, IMKnown, Transitivity",3,0.162
+yahoo-7day,"IMIn&Known, IMKnown, Transitivity",3,0.156
+yahoo-7day,"AB-Dist, RW, RWR",3,0.154
+yahoo-7day,"BFS-Dist, Degree, Eigenvalues",3,0.047
+yahoo-7day,"Density, LBD, RW-Dist",3,0.035
+yahoo-7day,"AB-Dist, Eigenvalues, RW-Dist",3,0.005
+yahoo-7day,"Eigenvalues, IMIn, RWR-Dist",3,0.001
+yahoo-7day,"AB, IMIn&Known, IMKnown, Transitivity",4,1.0
+yahoo-7day,"AB-Dist, BFS, NetSimile, NetSimileSVM",4,0.476
+yahoo-7day,"BFS, NetSimile, NetSimile-Dist, NetSimileSVM",4,0.307
+yahoo-7day,"IMIn, RW, RWR, RWR-Dist",4,0.262
+yahoo-7day,"BFS-Dist, Degree, Eigenvalues, NetSimile-Dist",4,0.152
+yahoo-7day,"AB-Dist, Eigenvalues, RW, RWR",4,0.13
+yahoo-7day,"IMIn, RW, RW-Dist, RWR",4,0.11
+yahoo-7day,"Density, LBD, RW-Dist, d-RW-Dist",4,0.069
+yahoo-7day,"BFS-Dist, Degree, Density, NetSimile-Dist",4,0.007
+yahoo-7day,"AB-Dist, Density, LBD, RW-Dist",4,0.004
+yahoo-7day,"AB, IMIn&Known, IMKnown, Transitivity, d-RW-Dist",5,0.357
+yahoo-7day,"AB-Dist, BFS, NetSimile, NetSimileSVM, RW-Dist",5,0.173
+yahoo-7day,"AB-Dist, BFS, NetSimile, NetSimile-Dist, NetSimileSVM",5,0.171
+yahoo-7day,"AB-Dist, IMIn, RW, RW-Dist, RWR",5,0.071
+yahoo-7day,"Eigenvalues, IMIn, RW, RWR, RWR-Dist",5,0.047
+yahoo-7day,"AB-Dist, Eigenvalues, RW, RW-Dist, RWR",5,0.036
+yahoo-7day,"IMIn, RW, RW-Dist, RWR, RWR-Dist",5,0.03
+yahoo-7day,"AB-Dist, Density, LBD, RW-Dist, d-RW-Dist",5,0.023
+yahoo-7day,"BFS-Dist, Degree, Eigenvalues, RW, RWR",5,0.011
+yahoo-7day,"BFS, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM",5,0.008
+yahoo-7day,"BFS, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist",5,0.005
+yahoo-7day,"BFS-Dist, Degree, Density, Eigenvalues, NetSimile-Dist",5,0.002
+yahoo-7day,"AB, BFS-Dist, Degree, IMIn&Known, IMKnown, Transitivity",6,0.358
+yahoo-7day,"AB-Dist, BFS, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist",6,0.055
+yahoo-7day,"AB-Dist, BFS, NetSimile, NetSimileSVM, RW, RWR",6,0.039
+yahoo-7day,"BFS, BFS-Dist, Degree, NetSimile, NetSimile-Dist, NetSimileSVM",6,0.029
+yahoo-7day,"AB-Dist, IMIn, RW, RW-Dist, RWR, RWR-Dist",6,0.022
+yahoo-7day,"AB-Dist, BFS, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM",6,0.02
+yahoo-7day,"Density, IMIn, LBD, RW, RW-Dist, RWR",6,0.02
+yahoo-7day,"AB, IMIn&Known, IMKnown, LBD, Transitivity, d-RW-Dist",6,0.018
+yahoo-7day,"AB, IMIn&Known, IMKnown, RW, RWR, Transitivity",6,0.015
+yahoo-7day,"AB-Dist, BFS-Dist, Degree, Eigenvalues, RW, RWR",6,0.011
+yahoo-7day,"AB-Dist, Eigenvalues, IMIn, RW, RW-Dist, RWR",6,0.01
+yahoo-7day,"BFS-Dist, Degree, Eigenvalues, NetSimile-Dist, RW, RWR",6,0.009
+yahoo-7day,"AB-Dist, BFS, Eigenvalues, NetSimile, NetSimileSVM, RW-Dist",6,0.005
+yahoo-7day,"BFS-Dist, Degree, Density, LBD, NetSimile-Dist, d-RW-Dist",6,0.002
+yahoo-7day,"BFS, Density, LBD, NetSimile, NetSimile-Dist, NetSimileSVM",6,0.001
+yahoo-7day,"AB, BFS, IMIn&Known, IMKnown, NetSimile, NetSimileSVM, Transitivity",7,0.217
+yahoo-7day,"AB, Density, IMIn&Known, IMKnown, LBD, Transitivity, d-RW-Dist",7,0.138
+yahoo-7day,"AB, BFS-Dist, Degree, IMIn&Known, IMKnown, Transitivity, d-RW-Dist",7,0.102
+yahoo-7day,"AB, BFS-Dist, Degree, IMIn&Known, IMKnown, NetSimile-Dist, Transitivity",7,0.099
+yahoo-7day,"AB-Dist, BFS, BFS-Dist, Degree, NetSimile, NetSimile-Dist, NetSimileSVM",7,0.055
+yahoo-7day,"AB, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, Transitivity",7,0.033
+yahoo-7day,"AB, IMIn&Known, IMKnown, RW, RWR, Transitivity, d-RW-Dist",7,0.028
+yahoo-7day,"Density, IMIn, LBD, RW, RW-Dist, RWR, d-RW-Dist",7,0.02
+yahoo-7day,"AB-Dist, BFS, NetSimile, NetSimileSVM, RW, RW-Dist, RWR",7,0.019
+yahoo-7day,"AB-Dist, BFS, Density, LBD, NetSimile, NetSimileSVM, RW-Dist",7,0.014
+yahoo-7day,"AB-Dist, Eigenvalues, IMIn, RW, RW-Dist, RWR, RWR-Dist",7,0.01
+yahoo-7day,"AB, Eigenvalues, IMIn&Known, IMKnown, RW, RWR, Transitivity",7,0.008
+yahoo-7day,"BFS, BFS-Dist, Degree, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM",7,0.006
+yahoo-7day,"AB-Dist, BFS, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist",7,0.004
+yahoo-7day,"AB-Dist, BFS-Dist, Degree, Eigenvalues, RW, RW-Dist, RWR",7,0.004
+yahoo-7day,"BFS-Dist, Degree, Density, Eigenvalues, LBD, NetSimile-Dist, d-RW-Dist",7,0.004
+yahoo-7day,"AB-Dist, BFS, Eigenvalues, NetSimile, NetSimileSVM, RW, RWR",7,0.003
+yahoo-7day,"BFS, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",7,0.002
+yahoo-7day,"AB, BFS-Dist, Degree, IMIn&Known, IMKnown, NetSimile-Dist, Transitivity, d-RW-Dist",8,0.068
+yahoo-7day,"AB, AB-Dist, BFS, IMIn&Known, IMKnown, NetSimile, NetSimileSVM, Transitivity",8,0.067
+yahoo-7day,"AB, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist, Transitivity",8,0.06
+yahoo-7day,"AB-Dist, BFS, BFS-Dist, Degree, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM",8,0.024
+yahoo-7day,"AB, BFS, IMIn&Known, IMKnown, NetSimile, NetSimileSVM, Transitivity, d-RW-Dist",8,0.017
+yahoo-7day,"AB, Density, IMIn&Known, IMKnown, LBD, RW-Dist, Transitivity, d-RW-Dist",8,0.014
+yahoo-7day,"AB-Dist, BFS, Density, LBD, NetSimile, NetSimileSVM, RW-Dist, d-RW-Dist",8,0.014
+yahoo-7day,"AB-Dist, BFS, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",8,0.01
+yahoo-7day,"AB, BFS-Dist, Degree, IMIn&Known, IMKnown, RW, RWR, Transitivity",8,0.009
+yahoo-7day,"AB-Dist, Density, IMIn, LBD, RW, RW-Dist, RWR, d-RW-Dist",8,0.009
+yahoo-7day,"AB-Dist, BFS, Eigenvalues, NetSimile, NetSimileSVM, RW, RW-Dist, RWR",8,0.005
+yahoo-7day,"AB, AB-Dist, IMIn&Known, IMKnown, RW, RWR, Transitivity, d-RW-Dist",8,0.004
+yahoo-7day,"AB-Dist, BFS, Density, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist",8,0.002
+yahoo-7day,"AB, Eigenvalues, IMIn&Known, IMKnown, RW, RWR, Transitivity, d-RW-Dist",8,0.001
+yahoo-7day,"AB-Dist, BFS-Dist, Degree, Eigenvalues, IMIn, RW, RW-Dist, RWR",8,0.001
+yahoo-7day,"BFS, BFS-Dist, Degree, Density, LBD, NetSimile, NetSimile-Dist, NetSimileSVM",8,0.001
+yahoo-7day,"AB, BFS-Dist, Degree, Density, IMIn&Known, IMKnown, LBD, Transitivity, d-RW-Dist",9,0.067
+yahoo-7day,"AB, AB-Dist, BFS, IMIn&Known, IMKnown, NetSimile, NetSimileSVM, Transitivity, d-RW-Dist",9,0.037
+yahoo-7day,"AB-Dist, BFS, BFS-Dist, Degree, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist",9,0.027
+yahoo-7day,"AB, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, RW, RWR, Transitivity",9,0.022
+yahoo-7day,"AB, BFS, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity, d-RW-Dist",9,0.014
+yahoo-7day,"AB, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist, Transitivity, d-RW-Dist",9,0.014
+yahoo-7day,"AB-Dist, BFS, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR",9,0.006
+yahoo-7day,"AB-Dist, BFS, Density, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, d-RW-Dist",9,0.004
+yahoo-7day,"AB, AB-Dist, BFS, IMIn&Known, IMKnown, NetSimile, NetSimileSVM, RW-Dist, Transitivity",9,0.003
+yahoo-7day,"AB, BFS-Dist, Degree, IMIn&Known, IMKnown, RW, RWR, Transitivity, d-RW-Dist",9,0.003
+yahoo-7day,"BFS, BFS-Dist, Degree, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",9,0.003
+yahoo-7day,"AB, AB-Dist, Eigenvalues, IMIn&Known, IMKnown, RW, RWR, Transitivity, d-RW-Dist",9,0.002
+yahoo-7day,"AB, AB-Dist, Density, IMIn&Known, IMKnown, LBD, RW-Dist, Transitivity, d-RW-Dist",9,0.001
+yahoo-7day,"AB-Dist, BFS, Density, LBD, NetSimile, NetSimileSVM, RW, RW-Dist, RWR",9,0.001
+yahoo-7day,"BFS, BFS-Dist, Degree, Density, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist",9,0.001
+yahoo-7day,"AB, BFS, BFS-Dist, Degree, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity",10,0.27
+yahoo-7day,"AB, BFS-Dist, Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile-Dist, Transitivity, d-RW-Dist",10,0.028
+yahoo-7day,"AB, AB-Dist, BFS, IMIn&Known, IMKnown, NetSimile, NetSimileSVM, RW, RWR, Transitivity",10,0.023
+yahoo-7day,"AB-Dist, BFS, BFS-Dist, Degree, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR",10,0.023
+yahoo-7day,"AB, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist, RW, RWR, Transitivity",10,0.011
+yahoo-7day,"AB, AB-Dist, BFS-Dist, Degree, IMIn&Known, IMKnown, RW, RWR, Transitivity, d-RW-Dist",10,0.008
+yahoo-7day,"AB, AB-Dist, BFS, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity, d-RW-Dist",10,0.007
+yahoo-7day,"AB, BFS-Dist, Degree, Density, IMIn&Known, IMKnown, LBD, RW-Dist, Transitivity, d-RW-Dist",10,0.007
+yahoo-7day,"AB, BFS, IMIn&Known, IMKnown, NetSimile, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",10,0.004
+yahoo-7day,"AB, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, Transitivity, d-RW-Dist",10,0.003
+yahoo-7day,"AB, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, RW, RWR, Transitivity, d-RW-Dist",10,0.003
+yahoo-7day,"AB-Dist, BFS, Density, LBD, NetSimile, NetSimileSVM, RW, RW-Dist, RWR, d-RW-Dist",10,0.002
+yahoo-7day,"AB, BFS, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimileSVM, Transitivity, d-RW-Dist",10,0.001
+yahoo-7day,"AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist",10,0.001
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity",11,0.091
+yahoo-7day,"AB, BFS, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity",11,0.048
+yahoo-7day,"AB, BFS, BFS-Dist, Degree, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity, d-RW-Dist",11,0.043
+yahoo-7day,"AB, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile-Dist, Transitivity, d-RW-Dist",11,0.036
+yahoo-7day,"AB, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile-Dist, RW, RWR, Transitivity, d-RW-Dist",11,0.022
+yahoo-7day,"AB, AB-Dist, BFS, IMIn&Known, IMKnown, NetSimile, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",11,0.017
+yahoo-7day,"AB-Dist, BFS, BFS-Dist, Degree, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR",11,0.015
+yahoo-7day,"AB, BFS, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity, d-RW-Dist",11,0.013
+yahoo-7day,"AB, AB-Dist, BFS, IMIn&Known, IMKnown, NetSimile, NetSimileSVM, RW, RW-Dist, RWR, Transitivity",11,0.012
+yahoo-7day,"AB, Density, IMIn, IMIn&Known, IMKnown, LBD, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",11,0.008
+yahoo-7day,"AB, AB-Dist, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, RW, RWR, Transitivity, d-RW-Dist",11,0.003
+yahoo-7day,"AB, AB-Dist, BFS-Dist, Degree, Density, IMIn&Known, IMKnown, LBD, RW-Dist, Transitivity, d-RW-Dist",11,0.001
+yahoo-7day,"AB-Dist, BFS, BFS-Dist, Degree, Density, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, d-RW-Dist",11,0.001
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity, d-RW-Dist",12,0.084
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity",12,0.08
+yahoo-7day,"AB, AB-Dist, BFS, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimileSVM, RW-Dist, Transitivity, d-RW-Dist",12,0.016
+yahoo-7day,"AB, BFS, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity, d-RW-Dist",12,0.008
+yahoo-7day,"AB, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, RW, RWR, Transitivity, d-RW-Dist",12,0.008
+yahoo-7day,"AB, AB-Dist, Density, IMIn, IMIn&Known, IMKnown, LBD, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",12,0.002
+yahoo-7day,"AB, AB-Dist, BFS, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimileSVM, RW, RW-Dist, RWR, Transitivity",12,0.001
+yahoo-7day,"AB, BFS, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, Transitivity, d-RW-Dist",12,0.001
+yahoo-7day,"AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR",12,0.001
+yahoo-7day,"AB, BFS, BFS-Dist, Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity, d-RW-Dist",13,0.161
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity, d-RW-Dist",13,0.069
+yahoo-7day,"AB, BFS, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity",13,0.048
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, Transitivity",13,0.037
+yahoo-7day,"AB, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile-Dist, RW, RWR, Transitivity, d-RW-Dist",13,0.012
+yahoo-7day,"AB, BFS-Dist, Degree, Density, IMIn, IMIn&Known, IMKnown, LBD, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",13,0.008
+yahoo-7day,"AB, AB-Dist, BFS, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, Transitivity, d-RW-Dist",13,0.006
+yahoo-7day,"AB, AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, RW, RWR, Transitivity, d-RW-Dist",13,0.001
+yahoo-7day,"AB, BFS, BFS-Dist, Degree, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",13,0.001
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity",14,0.127
+yahoo-7day,"AB, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity, d-RW-Dist",14,0.048
+yahoo-7day,"AB, BFS, BFS-Dist, Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, Transitivity, d-RW-Dist",14,0.025
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, Transitivity, d-RW-Dist",14,0.016
+yahoo-7day,"AB, BFS, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",14,0.012
+yahoo-7day,"AB, AB-Dist, BFS, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimileSVM, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",14,0.008
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",14,0.006
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",15,0.086
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, Transitivity, d-RW-Dist",15,0.081
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, Transitivity",15,0.07
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, Transitivity, d-RW-Dist",15,0.062
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW-Dist, Transitivity, d-RW-Dist",16,0.243
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Eigenvalues, IMIn&Known, IMKnown, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",16,0.048
+yahoo-7day,"AB, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",16,0.033
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RWR, Transitivity, d-RW-Dist",17,0.09
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",17,0.001
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",18,0.528
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",18,0.007
+yahoo-7day,"AB, AB-Dist, BFS, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, NetSimileSVM, RW, RW-Dist, RWR, Transitivity, d-RW-Dist",19,0.112
+yahoo-cumulative,"AB, RWR",2,1.0
+yahoo-cumulative,"BFS, NetSimileSVM",2,1.0
+yahoo-cumulative,"IMIn&Known, IMKnown",2,1.0
+yahoo-cumulative,"NetSimile, NetSimile-Dist",2,1.0
+yahoo-cumulative,"Degree, Eigenvalues",2,0.501
+yahoo-cumulative,"RW, RW-Dist",2,0.5
+yahoo-cumulative,"Degree, Density",2,0.499
+yahoo-cumulative,"IMIn, Transitivity",2,0.482
+yahoo-cumulative,"Eigenvalues, LBD",2,0.248
+yahoo-cumulative,"AB-Dist, IMIn&Known, IMKnown",3,1.0
+yahoo-cumulative,"Degree, Density, Eigenvalues",3,0.501
+yahoo-cumulative,"LBD, NetSimile, NetSimile-Dist",3,0.501
+yahoo-cumulative,"AB, RW, RWR",3,0.5
+yahoo-cumulative,"Eigenvalues, NetSimile, NetSimile-Dist",3,0.251
+yahoo-cumulative,"AB, RW, RW-Dist, RWR",4,1.0
+yahoo-cumulative,"Eigenvalues, LBD, NetSimile, NetSimile-Dist",4,0.499
+yahoo-cumulative,"AB, BFS, NetSimileSVM, RW, RW-Dist, RWR",6,1.0
+yahoo-cumulative,"Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist",6,1.0
+yahoo-cumulative,"Degree, Density, Eigenvalues, LBD, NetSimile, NetSimile-Dist, Transitivity",7,0.518
+yahoo-cumulative,"Degree, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, Transitivity",8,1.0
+yahoo-cumulative,"BFS-Dist, Degree, Density, Eigenvalues, IMIn, LBD, NetSimile, NetSimile-Dist, Transitivity",9,1.0
+yahoo-cumulative,"AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, Transitivity",12,1.0
+yahoo-cumulative,"AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RWR-Dist, Transitivity",13,1.0
+yahoo-cumulative,"AB-Dist, BFS-Dist, Degree, Density, Eigenvalues, IMIn, IMIn&Known, IMKnown, LBD, NetSimile, NetSimile-Dist, RWR-Dist, Transitivity, d-RW-Dist",14,1.0

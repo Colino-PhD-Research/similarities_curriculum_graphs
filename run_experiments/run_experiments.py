@@ -61,7 +61,9 @@ from clustering.clustering import CompleteLinkageClustering
 from clustering.utils import plot_dendrogram
 from load_data.load_data import load_cross_sectional_network, longitudinal_networks, snapshots
 from rankings.ranking_comparisons import (consensus_distance_table, consensus_table,
-                                          cross_sectional_reference, plot_heatmap,
+                                          cross_sectional_reference, pair_summary,
+                                          significance_summary, plot_consensus_distance,
+                                          average_matrix, plot_heatmap,
                                           plot_significance)
 from load_data.load_data import load_ai_major_networks
 from run_experiments.methods import METHOD_ORDER, METHOD_SETS, PAPER
@@ -405,6 +407,10 @@ def write_tables(results, out_dir, alpha, names=CROSS_SECTIONAL_TABLES):
         names["consensus"]: consensus_table(results, n=5),
         # Figure 7 / 22: methods x references, Kendall-Tau distance of each method from the consensus
         names["distance"]: consensus_distance_table(results),
+        # one row per reference: mean / sd / median / min / max over all method pairs
+        "kendall_distance_summary": pair_summary(results, "kendall").round(3),
+        "ndcg_summary": pair_summary(results, "ndcg").round(3),
+        "significance_summary": significance_summary(results, alpha).round(1),
     }
     os.makedirs(os.path.join(out_dir, "tables"), exist_ok=True)
     for name, df in tables.items():
@@ -450,6 +456,30 @@ def write_heatmaps(results, out_dir, alpha, method_order=METHOD_ORDER):
         ]:
             ax.figure.savefig(os.path.join(fig_dir, f"{kind}_{safe_name(ref)}.png"), dpi=150)
             plt.close(ax.figure)   # free memory; otherwise every figure stays open
+
+
+def write_consensus_figure(results, out_dir, name, n_top=5):
+    """Methods sorted by distance to the consensus, one dot per reference, as figures/<name>.png."""
+    distance = consensus_distance_table(results)
+    top = pd.Series([m for r in results.values() for m in r.closest_to_consensus(n_top)]).value_counts()
+    ax = plot_consensus_distance(distance, top, n_top)
+    os.makedirs(os.path.join(out_dir, "figures"), exist_ok=True)
+    ax.figure.savefig(os.path.join(out_dir, "figures", f"{name}.png"), dpi=200, facecolor="white")
+    plt.close(ax.figure)
+
+
+def write_average_kendall(results, out_dir, method_order=METHOD_ORDER):
+    """Method x method Kendall-Tau distance averaged over every reference: a CSV, and a heatmap
+    drawn the same way as the per-reference kendall_<ref>.png figures."""
+    avg = average_matrix(results, "kendall")
+    os.makedirs(os.path.join(out_dir, "tables"), exist_ok=True)
+    avg.round(4).to_csv(os.path.join(out_dir, "tables", "kendall_average.csv"))
+    order = [m for m in method_order if m in avg.index]
+    ax = plot_heatmap(avg, f"average over {len(results)} references: Kendall-Tau distance",
+                      order=order, cmap="jet_r")
+    os.makedirs(os.path.join(out_dir, "figures"), exist_ok=True)
+    ax.figure.savefig(os.path.join(out_dir, "figures", "kendall_average.png"), dpi=150)
+    plt.close(ax.figure)
 
 
 def cluster(results, out_dir, runs, min_refs, table_name="table4_recurring_clusters",
@@ -577,6 +607,8 @@ def analyze(results, out_dir, alpha, runs, min_refs, names=CROSS_SECTIONAL_TABLE
     write_tables(results, out_dir, alpha, names)          # CSVs, Table 5, Figure 7 / 22
     log("drawing heatmaps")
     write_heatmaps(results, out_dir, alpha, method_order) # PNG heatmaps
+    write_consensus_figure(results, out_dir, names["distance"])  # Figure 7 / 22 as a plot
+    write_average_kendall(results, out_dir, method_order) # Kendall-Tau averaged over references
     log(f"clustering ({runs} runs per reference)")
     cluster(results, out_dir, runs, min_refs, table_name=names["clusters"],
             min_freq=min_freq, seed=seed)                 # Table 4, modal and frequent
